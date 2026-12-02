@@ -1,0 +1,255 @@
+{
+  "updated": "2026-12-02",
+  "papers": [
+    {
+      "id": "sage",
+      "track": "spatial_omics",
+      "family": "SAGE",
+      "title": "SAGE: Spatially Aware Gene Selection and Dual-View Embedding Fusion for Domain Identification in Spatial Transcriptomics",
+      "display_authors": [
+        "Yi He",
+        "Yunpei Xu",
+        "Liqing Ding",
+        "Hong-Dong Li",
+        "Yaohang Li",
+        "Shaokai Wang"
+      ],
+      "status": "Published",
+      "venue": "Advanced Science",
+      "year": 2026,
+      "summary_en": "Task-directed gene selection and dual-view graph representation learning for interpretable spatial domain identification.",
+      "public_links": {
+        "paper": "https://doi.org/10.1002/advs.202520333",
+        "code": "https://github.com/yihe-csu/SAGE"
+      },
+      "relation": null
+    },
+    {
+      "id": "stedge",
+      "track": "spatial_omics",
+      "family": "stEDGE",
+      "title": "stEDGE enables edge-guided multiscale reconstruction of hierarchical spatial domains and transition interfaces in spatial transcriptomics",
+      "display_authors": [
+        "Yi He",
+        "Shuqi Chen",
+        "Liqing Ding",
+        "Ruimin He",
+        "Xiaoqing Peng",
+        "Guihua Duan",
+        "Honglin Zhu",
+        "Hong-Dong Li",
+        "Shaokai Wang",
+        "Jianxin Wang"
+      ],
+      "status": "Preprint",
+      "venue": "bioRxiv",
+      "year": 2026,
+      "summary_en": "Boundary-guided reconstruction of spatial domain hierarchies, transition interfaces and multiscale gene programs.",
+      "public_links": {
+        "paper": "https://doi.org/10.64898/2026.09.15.751915",
+        "code": "https://github.com/yihe-csu/stEDGE",
+        "docs": "https://stedge-tutorials.readthedocs.io/en/latest/"
+      },
+      "relation": null
+    },
+    {
+      "id": "coprojnet",
+      "track": "spatial_omics",
+      "family": "CoProjNet",
+      "title": "CoProjNet: Co-projection-aware learning for transcriptome-based neuronal projection prediction",
+      "display_authors": [
+        "Yi He et al."
+      ],
+      "status": "Preparing for submission",
+      "venue": null,
+      "year": null,
+      "summary_en": "Co-projection-aware learning from gene expression and anatomical position for multi-target neuronal projection prediction.",
+      "public_links": {},
+      "relation": null
+    },
+    {
+      "id": "clb",
+      "track": "datacenter_networks",
+      "family": "CLB",
+      "title": "A Novel Load Balancing Scheme Based on PFC Prediction in Lossless Datacenter Networks",
+      "display_authors": [
+        "Jin Wang",
+        "Yi He",
+        "Wangqing Luo",
+        "Shuying Rao",
+        "Jinbin Hu"
+      ],
+      "status": "Published",
+      "venue": "Human-centric Computing and Information Sciences",
+      "year": 2024,
+      "summary_en": "PFC prediction and coflow-aware load balancing for reducing completion delays in lossless datacenter networks.",
+      "public_links": {
+        "paper": "https://doi.org/10.22967/HCIS.2024.14.059"
+      },
+      "relation": null
+    },
+    {
+      "id": "rlb_icpp",
+      "track": "datacenter_networks",
+      "family": "RLB",
+      "title": "RLB: Reordering-Robust Load Balancing in Lossless Datacenter Networks",
+      "display_authors": [
+        "Jinbin Hu",
+        "Yi He",
+        "Jin Wang",
+        "Wangqing Luo",
+        "Jiawei Huang"
+      ],
+      "status": "Published",
+      "venue": "ICPP",
+      "year": 2023,
+      "summary_en": "PFC-aware rerouting and packet recirculation for reordering-robust load balancing in lossless networks.",
+      "public_links": {
+        "paper": "https://doi.org/10.1145/3605573.3605617"
+      },
+      "relation": {
+        "type": "conference_version",
+        "journal_extension_id": "rlb_ton"
+      }
+    },
+    {
+      "id": "rlb_ton",
+      "track": "datacenter_networks",
+      "family": "RLB",
+      "title": "Enhancing Load Balancing With In-Network Recirculation to Prevent Packet Reordering in Lossless Data Centers",
+      "display_authors": [
+        "Jinbin Hu",
+        "Yi He",
+        "Wangqing Luo",
+        "Jiawei Huang",
+        "Jin Wang"
+      ],
+      "status": "Published",
+      "venue": "IEEE/ACM Transactions on Networking",
+      "year": 2024,
+      "summary_en": "An extended RLB design using in-network recirculation to mitigate packet reordering in lossless data centers.",
+      "public_links": {
+        "paper": "https://doi.org/10.1109/TNET.2024.3403671",
+        "publisher": "https://ieeexplore.ieee.org/document/10539004/"
+      },
+      "relation": {
+        "type": "journal_extension",
+        "conference_version_id": "rlb_icpp"
+      }
+    },
+    {
+      "id": "talb_iwqos",
+      "track": "datacenter_networks",
+      "family": "TaLB",
+      "title": "TaLB: Tensor-aware Load Balancing for Distributed DNN Training Acceleration",
+      "display_authors": [
+        "Jinbin Hu",
+        "Yi He",
+        "Wangqing Luo",
+        "Jiawei Huang",
+        "Jianxin Wang",
+        "Jin Wang"
+      ],
+      "status": "Published",
+      "venue": "IEEE/ACM IWQoS",
+      "year": 2024,
+      "summary_en": "Tensor-aware load balancing that incorporates tensor integrity and priority to accelerate distributed DNN training.",
+      "public_links": {
+        "paper": "https://ieeexplore.ieee.org/document/10682910/"
+      },
+      "relation": {
+        "type": "conference_version",
+        "journal_extension_id": "talb_ton"
+      }
+    },
+    {
+      "id": "talb_ton",
+      "track": "datacenter_networks",
+      "family": "TaLB",
+      "title": "Enhanced Tensor-aware Load Balancing with BRT-driven Bandwidth Allocation to Accelerate Distributed DNN Training",
+      "display_authors": [
+        "Jinbin Hu",
+        "Yi He",
+        "Wangqing Luo",
+        "Jiawei Huang",
+        "Jianxin Wang",
+        "Jin Wang"
+      ],
+      "status": "Under review (second round)",
+      "venue": "IEEE/ACM Transactions on Networking",
+      "year": null,
+      "summary_en": "Tensor-aware load balancing extended with BRT-driven bandwidth allocation for heterogeneous distributed training.",
+      "public_links": {},
+      "relation": {
+        "type": "journal_extension",
+        "conference_version_id": "talb_iwqos"
+      }
+    },
+    {
+      "id": "quietpath",
+      "track": "datacenter_networks",
+      "family": "QuietPath",
+      "title": "QuietPath: Synchronization-Aware Path Exposure Control for Distributed Training",
+      "display_authors": [
+        "Yi He et al."
+      ],
+      "status": "Under review",
+      "venue": null,
+      "year": null,
+      "summary_en": "Synchronization-aware path exposure control for reducing tail amplification in distributed training.",
+      "public_links": {},
+      "relation": null
+    },
+    {
+      "id": "iterapred",
+      "track": "datacenter_networks",
+      "family": "IteraPred",
+      "title": "IteraPred: Iteration-Aware Predictive Load Balancing for Distributed DNN Training",
+      "display_authors": [
+        "Yi He et al."
+      ],
+      "status": "Under review",
+      "venue": null,
+      "year": null,
+      "summary_en": "Iteration-aware predictive load balancing that incorporates training periodicity, gradient importance and bounded loss tolerance.",
+      "public_links": {},
+      "relation": null
+    },
+    {
+      "id": "stepstagger",
+      "track": "datacenter_networks",
+      "family": "StepStagger",
+      "title": "StepStagger: Proactive Sender-side Burst Shaping for Synchronous Distributed Training",
+      "display_authors": [
+        "Yi He et al."
+      ],
+      "status": "Under review",
+      "venue": null,
+      "year": null,
+      "summary_en": "Proactive sender-side burst shaping at collective launch for synchronous distributed training.",
+      "public_links": {},
+      "relation": null
+    },
+    {
+      "id": "colb",
+      "track": "datacenter_networks",
+      "family": "CoLB",
+      "title": "CoLB: Collective-Aware Load Balancing for RDMA Networks",
+      "display_authors": [
+        "Wangqing Luo",
+        "Jinbin Hu",
+        "Yi He",
+        "Pradip Kumar Sharma",
+        "Jin Wang"
+      ],
+      "status": "Accepted",
+      "venue": "ISPA 2026 — ANS Special Session",
+      "year": 2026,
+      "summary_en": "Collective-aware initial QP path assignment with cost-aware admission and exact template reuse for RDMA networks.",
+      "public_links": {
+        "acceptance": "https://ieee-ai-for-science.org/2026/ispa/ISPA_Accepted_Paper_List.php"
+      },
+      "relation": null
+    }
+  ]
+}

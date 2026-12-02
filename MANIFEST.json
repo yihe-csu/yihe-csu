@@ -1,0 +1,56 @@
+{
+  "snapshot_date": "2026-12-02",
+  "local_review_directory_excluded": "_local/",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 41,
+      "sha256": "d510e42fb64a28346289f3ff57abb20932db8506b8b6722456af8d2d0e090f8c"
+    },
+    {
+      "path": "assets/research/coprojnet-full.webp",
+      "bytes": 66042,
+      "sha256": "3cd34b56222e6e0b0e083171b596a7efad36dbb8027efdef1c41a3b5f176cdcd"
+    },
+    {
+      "path": "assets/research/coprojnet.webp",
+      "bytes": 25398,
+      "sha256": "9a74cd2b31decaa9c04b9fcaa270ac6e5b7b2587392debcfd0b46ae563fb6204"
+    },
+    {
+      "path": "assets/research/sage-full.webp",
+      "bytes": 78090,
+      "sha256": "e3b2a9a3e9443579e40b552dc77eb2ae6eef09dd32ffc7fee9f70e572c9ce887"
+    },
+    {
+      "path": "assets/research/sage.webp",
+      "bytes": 30890,
+      "sha256": "97f2672800085b6de2a4d3103050240f46975a0fdece9e44f3c40e7ff0b784bd"
+    },
+    {
+      "path": "assets/research/stedge-full.webp",
+      "bytes": 115556,
+      "sha256": "63ef6777dc54c9091111474fa58c94ba9f9d2e429189ff2c668ebfc9a80d45e3"
+    },
+    {
+      "path": "assets/research/stedge.webp",
+      "bytes": 33354,
+      "sha256": "f08367fa69a3751421fa75951e3868c4c94be69277f20022388eb3afa3615af7"
+    },
+    {
+      "path": "data/papers.json",
+      "bytes": 8754,
+      "sha256": "1497a4d57bcbcbbcb898a87abda312d750b3dd6d5b4634c6b283e613d31c481b"
+    },
+    {
+      "path": "EDITING.md",
+      "bytes": 2212,
+      "sha256": "61ebc6deba42fff87b08dd2fb5b92aecd06a4f7830d8d3d19263120a077b5f5e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8285,
+      "sha256": "726c2f1133fba615e4611eb49a7f546e18babdd7b6f0e7c1ac4b39ff4ba291d3"
+    }
+  ]
+}
