@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Yi He · 何熠 — Computational methods &amp; research software" src="./assets/header-light.svg" width="100%">
-</picture>
+# Yi He (何熠)
 
 Ph.D. student at **Central South University**. I develop interpretable computational methods for spatial transcriptomics and work on datacenter networking and communication optimization for distributed training.
 
