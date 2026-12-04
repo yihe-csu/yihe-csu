@@ -291,6 +291,49 @@ class AnalyticsTests(unittest.TestCase):
         self.assertIn("zero views", block)
         self.assertNotIn("awaits 28", block)
 
+    def test_rows_sorted_by_views_with_missing_last_and_names_breaking_ties(self):
+        history = {"repositories": {
+            "SAGE": {"windows": {"views": {"count": 10}}},
+            "stEDGE": {"windows": {"views": {"count": 10}}},
+            "GravityHUD": {"windows": {"views": {"count": 25}}},
+            "AgentBar": {"windows": {"views": {"count": 0}}},
+            "CoProjNet": {"windows": {"views": {"count": 10}}}}}
+        block = self.r.render_block(history, NOW)
+        import re
+        names = re.findall(r"^\| \[([^]]+)\]", block, re.M)
+        self.assertEqual(names, ["GravityHUD", "CoProjNet", "SAGE", "stEDGE", "AgentBar", "AgentNotifier", "CodexHUD"])
+
+    def test_stale_views_keep_the_last_successful_value_for_sorting(self):
+        history = {"repositories": {
+            "SAGE": {"windows": {"views": {"count": 99}}, "errors": {"views": "HTTP 403"}},
+            "GravityHUD": {"windows": {"views": {"count": 3}}}}}
+        import re
+        block = self.r.render_block(history, NOW)
+        self.assertEqual(re.findall(r"^\| \[([^]]+)\]", block, re.M)[:2], ["SAGE", "GravityHUD"])
+        self.assertIn("99 / — †", block)
+
+    def test_chart_does_not_connect_across_missing_dates(self):
+        import xml.etree.ElementTree as ET
+        dates = {"2026-11-30": 2, "2026-12-01": 3, "2026-12-03": 0}
+        history = {"repositories": {name: {"daily": {date: {"views": value, "views_observed_at": "2026-12-04T10:00:00Z"} for date, value in dates.items()}}
+                                    for name, category in self.a.REPOS if category == "Research software"}}
+        root = ET.fromstring(self.r.render_chart(history, NOW))
+        namespace = {"s": "http://www.w3.org/2000/svg"}
+        group = next((g for g in root.findall("s:g", namespace) if g.get("aria-label") == "Research software"), None)
+        self.assertIsNotNone(group, "Chart needs an accessible group for each category")
+        paths = [p for p in group.findall("s:path", namespace) if p.get("fill") == "none"]
+        self.assertEqual(len(paths), 2, "Missing December 2 must split the line into separate segments")
+        titles = [t.text for t in group.findall("s:circle/s:title", namespace)]
+        self.assertIn("2026-12-03: 0 views", titles)
+
+    def test_single_view_has_singular_accessible_point_label(self):
+        import xml.etree.ElementTree as ET
+        history = {"repositories": {name: {"daily": {"2026-12-03": {"views": int(name == "SAGE"), "views_observed_at": "2026-12-04T10:00:00Z"}}}
+                                    for name, category in self.a.REPOS if category == "Research software"}}
+        root = ET.fromstring(self.r.render_chart(history, NOW))
+        titles = [t.text for t in root.findall(".//{http://www.w3.org/2000/svg}circle/{http://www.w3.org/2000/svg}title")]
+        self.assertIn("2026-12-03: 1 view", titles)
+
 
 if __name__ == "__main__":
     unittest.main()

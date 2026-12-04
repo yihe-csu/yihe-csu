@@ -24,13 +24,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 3289,
-      "sha256": "ec0ed5be6c3517c4fa7c93a97d9ad09990321cd5b74ad89b01f93cdc04e4ff1d"
+      "bytes": 7260,
+      "sha256": "e1fc2bda05d5983524d5a788ce057471240f51adf30a45f052224e3e3cdaf3f4"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 3289,
-      "sha256": "00b97d24a5417343aca5e403be51f6c2d49058b34fa720899c309e9569aa2868"
+      "bytes": 7260,
+      "sha256": "497eb0e9b937885d16e8816956284da4fa99ad0facaea7246c2677a491cd290f"
     },
     {
       "path": "assets/header-dark.svg",
@@ -84,23 +84,23 @@
     },
     {
       "path": "docs/analytics.md",
-      "bytes": 6890,
-      "sha256": "0969e212a011a553760d1d42ca74afad1e2d1f8befa7180b41769b742f523d91"
+      "bytes": 8158,
+      "sha256": "1f8141025962abe6633b172aebb58a2a04e20f2c26ee4f82a13595f36e32742c"
     },
     {
       "path": "EDITING.md",
-      "bytes": 2381,
-      "sha256": "a47a7913698df942e7f2bf3ea8549155615fe59548e7ddbee4c9a398109f751f"
+      "bytes": 2681,
+      "sha256": "ff326e12bafc97d24e18d47ddf949bc9b44e159f67073a6d9ee05fd3ef23c453"
     },
     {
       "path": "README.md",
-      "bytes": 12660,
-      "sha256": "9a5ca91ae73854a7ec804764b7ccc41cbed2ba8fbda22ed218263e1051780c54"
+      "bytes": 12829,
+      "sha256": "e3f3b1c2689926a7c75a3ecb664a1b77585d2d04bcdbf9fd77af1e44db8550df"
     },
     {
       "path": "scripts/render_analytics.py",
-      "bytes": 8460,
-      "sha256": "89e49d41000256a5cfc4158fbcf4d18ede8eea72c373712dc34c2bab5c94a173"
+      "bytes": 11869,
+      "sha256": "c99a2678b095903e1003632a7a7679dd4e44b9a0fe2e194ccfc17e8191a0ed52"
     },
     {
       "path": "scripts/update_activity.py",
@@ -114,8 +114,8 @@
     },
     {
       "path": "tests/test_analytics.py",
-      "bytes": 15882,
-      "sha256": "c4375ecab61f7f2eaf74463d4f3f18309851f56b5ab41c4febb409c311e5effe"
+      "bytes": 18744,
+      "sha256": "66da6bd409679bea05708562d14eb7c68eaaa61daf6fc756468e6e6637dd3380"
     }
   ]
 }
