@@ -94,13 +94,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 20287,
-      "sha256": "f100342c088a9368ef9a642adfc79c622bbb59cafd7540b4fc5fab2488ae4a66"
+      "bytes": 15717,
+      "sha256": "da99bec438905bff8aa071ed1b4a2b074fe8bc08a544b2e4306cf8b15ffb2446"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 20287,
-      "sha256": "a22fc62739554a9cc62d0cf51090a3ab83e9efe7a17eaa400d18f4165aa949a1"
+      "bytes": 15717,
+      "sha256": "7ab0ac32c71b767a9341f2601f87d8f021971de437493d85e6b15ec1972b1b21"
     },
     {
       "path": "assets/header-dark.svg",
@@ -194,8 +194,8 @@
     },
     {
       "path": "docs/analytics.md",
-      "bytes": 15258,
-      "sha256": "6b20a70a2455fbbda67886a432e8cfe52bc4c7a1b9903d01b2c6a06f095c4c6c"
+      "bytes": 15906,
+      "sha256": "3c845dc3084191c4874628eeec33f74a64f21a56c67b5a2a03ff7e39b27b5d26"
     },
     {
       "path": "docs/project-logos.md",
@@ -204,13 +204,13 @@
     },
     {
       "path": "EDITING.md",
-      "bytes": 4363,
-      "sha256": "0a165cf4ceb0821d8f113e67430559568c558511e0f3ffeb853a8a21d1be86d9"
+      "bytes": 4643,
+      "sha256": "e190750cc83ea35242ca2fba50eea7a0ede08c115634ab34a36507006c48f0ec"
     },
     {
       "path": "README.md",
-      "bytes": 14600,
-      "sha256": "31e3a781e7f5a209e7eaa93cd3252f142f4ecff20cce0d14bdf9175cb9403543"
+      "bytes": 14685,
+      "sha256": "c780e04d4af63b8524e0d5f465d1dbf96635f30b1bb643c41394a0b5b9c04d62"
     },
     {
       "path": "scripts/analytics_style.py",
@@ -224,8 +224,8 @@
     },
     {
       "path": "scripts/render_analytics.py",
-      "bytes": 10222,
-      "sha256": "265a69a91b2b2a2920ae3a8e25ca7558ca50ea2bd59bb79e5fc908922657573d"
+      "bytes": 10459,
+      "sha256": "52c795c2dc6497eeba9ed0a4cd3c48583b123f85010d530d7ba91123ab8300a5"
     },
     {
       "path": "scripts/smooth_curve.py",
@@ -249,8 +249,8 @@
     },
     {
       "path": "tests/test_clone_chart.py",
-      "bytes": 3348,
-      "sha256": "4e78b3e6957592875c79bba55d079e9bdecb9f6a64f761c4b5b6b54bfc41f441"
+      "bytes": 5522,
+      "sha256": "4305bd31e275874802122bd1bb219f5bb3d49cc9424856612862ab9db09b3f2f"
     },
     {
       "path": "tests/test_cumulative.py",
