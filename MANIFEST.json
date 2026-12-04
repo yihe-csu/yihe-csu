@@ -94,13 +94,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 15717,
-      "sha256": "da99bec438905bff8aa071ed1b4a2b074fe8bc08a544b2e4306cf8b15ffb2446"
+      "bytes": 25057,
+      "sha256": "468ceb4c395e85dbb4d453215ad91deb66f0bd305933456aa69ff64915e07d7c"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 15717,
-      "sha256": "7ab0ac32c71b767a9341f2601f87d8f021971de437493d85e6b15ec1972b1b21"
+      "bytes": 25057,
+      "sha256": "0fe5c49c3566a96ccbe4a5de80062370c262e381e691dcbce370ceb6e4f86512"
     },
     {
       "path": "assets/header-dark.svg",
@@ -194,8 +194,8 @@
     },
     {
       "path": "docs/analytics.md",
-      "bytes": 15906,
-      "sha256": "3c845dc3084191c4874628eeec33f74a64f21a56c67b5a2a03ff7e39b27b5d26"
+      "bytes": 16608,
+      "sha256": "d79db660bc33ef0dfbcc96023badd213a73035e762893597c896855b3c34a76e"
     },
     {
       "path": "docs/project-logos.md",
@@ -204,13 +204,13 @@
     },
     {
       "path": "EDITING.md",
-      "bytes": 4643,
-      "sha256": "e190750cc83ea35242ca2fba50eea7a0ede08c115634ab34a36507006c48f0ec"
+      "bytes": 4884,
+      "sha256": "786a566e90bf16b4d530aba18ba5117429505df76b4495fb26d2f485405e6e58"
     },
     {
       "path": "README.md",
-      "bytes": 14685,
-      "sha256": "c780e04d4af63b8524e0d5f465d1dbf96635f30b1bb643c41394a0b5b9c04d62"
+      "bytes": 14647,
+      "sha256": "370cdd773c4ea5ad6640f1848931ae100d05d871bb2f3b6fcb62a5f9a72cf78a"
     },
     {
       "path": "scripts/analytics_style.py",
@@ -224,8 +224,8 @@
     },
     {
       "path": "scripts/render_analytics.py",
-      "bytes": 10459,
-      "sha256": "52c795c2dc6497eeba9ed0a4cd3c48583b123f85010d530d7ba91123ab8300a5"
+      "bytes": 11531,
+      "sha256": "6e9398dc59e58d132ae498d066570e69b4c131f22b168944758540648975235a"
     },
     {
       "path": "scripts/smooth_curve.py",
@@ -244,13 +244,13 @@
     },
     {
       "path": "tests/test_analytics.py",
-      "bytes": 18517,
-      "sha256": "ac06ab47a6ee95c7e4bf69a655605e80180f03b9e30209b3147f024ad132e2df"
+      "bytes": 18734,
+      "sha256": "70bd6f96f1fa6cfd7deb62afdc161edc8b6e1bd1c8a4ddd3887514093163e904"
     },
     {
       "path": "tests/test_clone_chart.py",
-      "bytes": 5522,
-      "sha256": "4305bd31e275874802122bd1bb219f5bb3d49cc9424856612862ab9db09b3f2f"
+      "bytes": 6304,
+      "sha256": "82fdd1aefddb8145bf9aba77aeaed99b47aa200047d31f8f96981fc789300eba"
     },
     {
       "path": "tests/test_cumulative.py",

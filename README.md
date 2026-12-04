@@ -156,7 +156,7 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
-  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones over the last seven complete UTC days for the top repositories by recorded cumulative clones; legend values are for the last displayed date; gaps indicate missing data" width="760">
+  <img src="./assets/analytics/traffic-light.svg" alt="Recorded cumulative clones across saved history for the top repositories; legend values match the cumulative table; gaps mark unobserved dates" width="760">
 </picture>
 <!-- ANALYTICS:END -->
 

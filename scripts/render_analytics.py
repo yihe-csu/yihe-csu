@@ -10,11 +10,14 @@ from project_catalog import DISPLAY_LIMIT, projects
 from analytics_style import colors as palette_colors, theme
 from smooth_curve import pchip_path
 
-TREND_DAYS = 7
-
-
-def trend_dates(now):
-    return [now.date() - dt.timedelta(days=offset) for offset in range(TREND_DAYS, 0, -1)]
+def trend_dates(history, now):
+    records = history.get('repositories', {})
+    dates = [dt.date.fromisoformat(date) for name, _ in selected_projects(history)
+             for date, row in records.get(name, {}).get('daily', {}).items() if row.get('clones') is not None]
+    if not dates:
+        return [now.date()]
+    first, last = min(dates), max(dates)
+    return [first + dt.timedelta(days=i) for i in range((last-first).days+1)]
 
 
 def selected_projects(history):
@@ -26,16 +29,20 @@ def selected_projects(history):
 
 def repository_series(history, now):
     repos = history.get("repositories", {})
-    dates = [date.isoformat() for date in trend_dates(now)]
+    dates = [date.isoformat() for date in trend_dates(history, now)]
     result = {}
     for name, _ in selected_projects(history):
         result[name] = []
+        total = 0
         for date in dates:
             row = repos.get(name, {}).get("daily", {}).get(date, {})
-            observed = row.get("clones_observed_at")
-            # Confirmation is metric-specific; refreshing views cannot finalize clones.
-            confirmed = isinstance(observed, str) and observed[:10] > date
-            result[name].append(row.get("clones") if confirmed else None)
+            value = row.get('clones')
+            if value is None:
+                result[name].append(None)
+            else:
+                # Same recorded observations as the cumulative table, including provisional days.
+                total += value
+                result[name].append(total)
     return result
 
 
@@ -109,56 +116,71 @@ def render_block(history, now):
         lines.append(f'| [{name}](https://github.com/{OWNER}/{name}) | {bar} {values[0]} | ' + ' | '.join(values[1:]) + ' |')
     lines += ["", "<picture>",
               '  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">',
-              '  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones over the last seven complete UTC days for the top repositories by recorded cumulative clones; legend values are for the last displayed date; gaps indicate missing data" width="760">',
+              '  <img src="./assets/analytics/traffic-light.svg" alt="Recorded cumulative clones across saved history for the top repositories; legend values match the cumulative table; gaps mark unobserved dates" width="760">',
               "</picture>"]
     return "\n".join(lines)
 
 
+def _legend_width(text):
+    """Conservative ASCII glyph bounds at 11px; actual suffix layout uses SVG tspan."""
+    return sum(11 if c in 'MW@%&…' else 9.5 if c in 'mw' else 3.5 if c in " ilI.,:;|!'`·"
+               else 4.5 if c in 'rtf-()[]' else 8.5 if c.isupper() else 6.5 if c.isdigit() else 7 for c in text)
+
+
+def _legend_label(name, suffix, width=148):
+    if _legend_width(name)+4+_legend_width(suffix) <= width:
+        return name
+    label = name
+    while label and _legend_width(label+'…')+4+_legend_width(suffix) > width:
+        label = label[:-1]
+    return label+'…'
+
+
 def render_chart(history, now, *, dark=False):
-    """Draw observed daily counts, preserving gaps and genuine zero values."""
+    """Draw recorded cumulative counts across saved history, leaving unobserved dates blank."""
     t=theme(dark)
     bg,ink,muted,grid=(t[k] for k in ("bg","ink","muted","grid"))
     colors=palette_colors(dark)
     series = repository_series(history, now)
     known = [value for values in series.values() for value in values if value is not None]
-    dates = trend_dates(now)
+    dates = trend_dates(history, now)
     raw_step = max(max(known, default=0) / 5, 1)
     scale = 10 ** math.floor(math.log10(raw_step))
-    step = next(factor * scale for factor in (1, 2, 5, 10) if factor * scale >= raw_step)
+    step = math.ceil(next(factor * scale for factor in (1, 2, 2.5, 5, 10) if factor * scale >= raw_step))
     maximum = max(step, math.ceil(max(known, default=0) / step) * step)
     extra_legend_height = max(math.ceil(len(series)/4)-1, 0) * 20
     left, right, top, bottom = 48, 740, 86+extra_legend_height, 320
     height = 350
     font = '-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif'
-    date_range = f'{dates[0]:%d %b} – {dates[-1]:%d %b %Y}'
+    date_range = (f'{dates[0]:%d %b %Y} – {dates[-1]:%d %b %Y}' if dates[0].year != dates[-1].year
+                  else f'{dates[0]:%d %b} – {dates[-1]:%d %b %Y}')
+    subtitle = f'{date_range} · UTC' if known else 'Awaiting recorded history'
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 0 760 {height}" role="img" aria-labelledby="title desc">',
-             '<title id="title">Daily clones · top repositories</title>',
-             '<desc id="desc">Daily clone counts for the top repositories by recorded cumulative clones over the last seven complete UTC dates. Each curve is one repository. Legend values are for the last displayed date; unavailable is not zero. Missing days remain gaps. Current UTC day excluded.</desc>',
+             '<title id="title">Cumulative clones · top repositories</title>',
+             '<desc id="desc">Recorded cumulative clone counts across the saved history of the top repositories. Each point sums the latest recorded daily counts through its date, including provisional observations. Unobserved dates remain gaps; later points resume the sum of known observations. Legend totals match the cumulative table, not daily increments.</desc>',
               f'<rect x="0.5" y="0.5" width="759" height="{height-1}" rx="6" fill="{bg}" stroke="{grid}"/>',
               f'<g font-family="{font}">',
-              f'<text x="20" y="25" fill="{ink}" font-size="16" font-weight="650">Daily clones</text>',
-              f'<text x="20" y="44" fill="{muted}" font-size="11">{date_range} · UTC</text>',
-              f'<text x="740" y="25" fill="{muted}" font-size="10.5" text-anchor="end">Latest day · {dates[-1]:%b %d}</text>']
+              f'<text x="20" y="25" fill="{ink}" font-size="16" font-weight="650">Cumulative clones</text>',
+              f'<text x="20" y="44" fill="{muted}" font-size="11">{subtitle}</text>']
     for i, name in enumerate(series):
         x, y = 20 + (i % 4) * 180, 64 + (i // 4) * 20
-        label = name if len(name) <= 21 else name[:18] + "…"
-        latest = number(series[name][-1])
-        value_width = max(24, len(latest)*7)
-        label_width = max(0, 174-22-8-value_width)
+        latest = number(get_metric(history.get('repositories', {}).get(name, {}), 'clones'))
+        suffix = '· '+latest
+        label = _legend_label(name, suffix)
         parts += [f'<g><title>{escape(name)}</title>',
-                  f'<desc>{dates[-1].isoformat()}: {latest} clones</desc>',
-                  f'<defs><clipPath id="legend-{i}"><rect x="{x+22}" y="{y-12}" width="{label_width}" height="18"/></clipPath></defs>',
+                  f'<desc>Recorded cumulative total: {latest} clones</desc>',
+                  f'<defs><clipPath id="legend-{i}"><rect x="{x+22}" y="{y-12}" width="148" height="18"/></clipPath></defs>',
                   f'<path d="M{x} {y}h14" stroke="{colors[i % len(colors)]}" stroke-width="2.4" stroke-linecap="round"/>',
-                  f'<text x="{x+22}" y="{y+4}" fill="{ink}" font-size="11" clip-path="url(#legend-{i})">{escape(label)}</text>',
-                  f'<text x="{x+170}" y="{y+4}" fill="{muted}" font-size="11" font-weight="600" text-anchor="end">{latest}</text></g>']
+                  f'<text x="{x+22}" y="{y+4}" fill="{ink}" font-size="11" clip-path="url(#legend-{i})">{escape(label)}<tspan dx="4" fill="{muted}" font-weight="600">{suffix}</tspan></text></g>']
     for tick in range(int(maximum / step) + 1):
         value = tick * step
         y = bottom - value / maximum * (bottom-top)
         parts += [f'<path d="M{left} {y:.1f}H{right}" stroke="{grid}" stroke-width="1" stroke-dasharray="3 5"/>',
                   f'<text x="{left-12}" y="{y+4:.1f}" fill="{muted}" font-size="11" text-anchor="end">{value:,.0f}</text>']
-    for i in range(len(dates)):
+    for i in sorted({round(n*(len(dates)-1)/5) for n in range(6)}):
         x = left + i / max(len(dates)-1, 1) * (right-left)
-        parts.append(f'<text x="{x:.1f}" y="{bottom+22}" fill="{muted}" font-size="11" text-anchor="middle">{dates[i]:%b %d}</text>')
+        label = dates[i].strftime('%b %Y' if (dates[-1]-dates[0]).days>=365 else '%b %d')
+        parts.append(f'<text x="{x:.1f}" y="{bottom+22}" fill="{muted}" font-size="11" text-anchor="middle">{label}</text>')
     parts.append('</g>')
     for index, (name, values) in enumerate(series.items()):
         color = colors[index % len(colors)]
