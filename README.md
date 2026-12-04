@@ -160,7 +160,7 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 
 <sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. Unique visitors/cloners are per repository/window, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
 
-<sub>Comparison awaits 28 complete UTC days of coverage. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T07:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
+<sub>Comparison awaits 28 complete UTC days of coverage. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T08:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
 <!-- ANALYTICS:END -->
 
 </details>

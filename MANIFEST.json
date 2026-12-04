@@ -80,7 +80,7 @@
     {
       "path": "data/traffic_history.json",
       "bytes": 31295,
-      "sha256": "abd695a79dd08f3b6dbe3969311020265bfaef0f1af18bcc66fef8b33f91d550"
+      "sha256": "8c057a741e54b7a11aae35263267a59f640f559982bb4e8fa6ffa88946a9c1cf"
     },
     {
       "path": "docs/analytics.md",
@@ -95,7 +95,7 @@
     {
       "path": "README.md",
       "bytes": 12829,
-      "sha256": "e3f3b1c2689926a7c75a3ecb664a1b77585d2d04bcdbf9fd77af1e44db8550df"
+      "sha256": "c1c39449ab0956699937d3e29cd4c4215ebee9ad60efcf283c9e7ccb90d8a8d6"
     },
     {
       "path": "scripts/render_analytics.py",
