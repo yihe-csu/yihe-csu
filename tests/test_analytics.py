@@ -172,6 +172,7 @@ class AnalyticsTests(unittest.TestCase):
     def test_missing_days_are_chart_gaps_not_zero(self):
         history = {"repositories": {name: {"category": cat, "daily": {"2026-12-03": {"clones": 2, "clones_observed_at": "2026-12-04T10:00:00Z"}}}
                                     for name, cat in BASE_REPOS}}
+        history['repositories']['AgentBar']['daily']['2026-12-01']={'clones':0}
         series = self.r.repository_series(history, NOW)
         self.assertEqual(series["SAGE"][-1], 2)
         self.assertIsNone(series["SAGE"][-2])
@@ -240,7 +241,7 @@ class AnalyticsTests(unittest.TestCase):
         self.assertIn("9 <sub>stale</sub>", block)
         self.assertEqual(block.count('<sub>stale</sub>'),1)
 
-    def test_overnight_failure_does_not_finalize_yesterdays_partial_data(self):
+    def test_overnight_failure_retains_recorded_partial_counts_without_finalizing_them(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
         partial = traffic(5, 3, "clones")
         partial["clones"][0]["timestamp"] = "2026-12-04T00:00:00Z"
@@ -250,9 +251,10 @@ class AnalyticsTests(unittest.TestCase):
         failures = {f"/repos/yihe-csu/{name}/traffic/clones?per=day": "HTTP 403" for name, _ in BASE_REPOS}
         updated = self.a.collect(history, FixtureAPI(failures), tomorrow)
         series = self.r.repository_series(updated, tomorrow)
-        self.assertIsNone(series["SAGE"][-1])
-        self.assertIsNone(series["AgentBar"][-1])
+        self.assertEqual(series["SAGE"][-1],8)
+        self.assertEqual(series["AgentBar"][-1],8)
         self.assertEqual(series["SAGE"][-2], 3)
+        self.assertEqual(updated['repositories']['SAGE']['daily']['2026-12-04']['clones_observed_at'][:10],'2026-12-04')
 
     def test_later_success_confirms_and_replaces_prior_partial_day(self):
         record = {"daily": {}, "windows": {}}
@@ -320,7 +322,7 @@ class AnalyticsTests(unittest.TestCase):
         paths = [p for p in group.findall("s:path", namespace) if p.get("fill") == "none"]
         self.assertEqual(len(paths), 2, "Missing December 2 must split the line into separate segments")
         titles = [t.text for t in group.findall("s:circle/s:title", namespace)]
-        self.assertIn("2026-12-03: 0 clones", titles)
+        self.assertIn("2026-12-03: 5 clones", titles)
 
     def test_single_clone_has_singular_accessible_point_label(self):
         import xml.etree.ElementTree as ET
