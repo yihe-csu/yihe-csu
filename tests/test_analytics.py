@@ -87,7 +87,7 @@ class AnalyticsTests(unittest.TestCase):
         self.assertNotIn("2026-12-03", record["daily"])
         self.assertNotIn("2026-12-04", record["daily"])
 
-    def test_analytics_block_contains_only_linked_cards_and_chart(self):
+    def test_analytics_block_contains_native_numbers_and_only_clone_bars(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
         window = history["repositories"]["SAGE"]["windows"]["views"]
         window.update(start_date="2026-11-19", end_date="2026-12-02")
@@ -95,7 +95,12 @@ class AnalyticsTests(unittest.TestCase):
         for prose in ["projects tracked","Totals cover","reported windows","Latest reported","Scheduled hourly","latest collection attempt","comparison awaits","Metric definitions","full history","¹","²"]:
             self.assertNotIn(prose,block)
         self.assertIn("https://github.com/yihe-csu/SAGE",block)
-        self.assertIn("card-1-light.svg",block)
+        self.assertIn("clones-1-light.svg",block)
+        self.assertIn("Clones / cloners<br><sub>~14d</sub>",block)
+        self.assertIn("Views / visitors<br><sub>~14d</sub>",block)
+        self.assertIn("| Stars | Downloads |",block)
+        self.assertNotIn("Forks",block)
+        self.assertNotIn("card-",block)
 
     def test_invalid_payload_does_not_partially_modify_history(self):
         record = {"daily": {"2026-12-03": {"views": 8}}, "windows": {}}
@@ -154,7 +159,7 @@ class AnalyticsTests(unittest.TestCase):
         block = self.r.render_block(history, NOW)
         self.assertIn("—", block)
         self.assertNotIn("| 0 / 0 |", block)
-        self.assertIn("unavailable", block.lower())
+        self.assertIn("— / — | — / — | — | —", block)
 
     def test_window_unique_count_is_not_sum_of_daily_uniques(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
@@ -226,13 +231,13 @@ class AnalyticsTests(unittest.TestCase):
         with self.assertRaisesRegex(self.a.APIError, "not configured"):
             api.get("/repos/yihe-csu/SAGE/traffic/views?per=day", traffic=True)
 
-    def test_stale_traffic_is_labeled_in_card_accessible_data(self):
+    def test_only_stale_metric_is_flagged_beside_its_native_value(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
         record = history["repositories"]["SAGE"]
         record["errors"]["views"] = "HTTP 403"
         block = self.r.render_block(history, NOW)
-        self.assertIn("9 / 4 †", block)
-        self.assertIn("; stale", block)
+        self.assertIn("9 / 4 <sub>stale</sub>", block)
+        self.assertEqual(block.count('<sub>stale</sub>'),1)
 
     def test_overnight_failure_does_not_finalize_yesterdays_partial_data(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
@@ -301,7 +306,7 @@ class AnalyticsTests(unittest.TestCase):
         import re
         block = self.r.render_block(history, NOW)
         self.assertEqual(re.findall(r"^\| \[([^]]+)\]", block, re.M)[:2], ["SAGE", "GravityHUD"])
-        self.assertIn("99 / — †", block)
+        self.assertIn("**99** / — <sub>stale</sub>", block)
 
     def test_chart_does_not_connect_across_missing_dates(self):
         import xml.etree.ElementTree as ET

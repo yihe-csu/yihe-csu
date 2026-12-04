@@ -9,10 +9,11 @@
 - `assets/research/`：SAGE、stEDGE、CoProjNet原有缩略图和放大图。
 - `assets/logos/`：两张项目表的官方 logo；科研项目保留横向字标，工具图标以48px展示。来源与缩略规则见`docs/project-logos.md`；新增项目时同步维护图片、表格和文件清单。
 - `scripts/update_activity.py`：从GitHub读取仓库活动；没有Release时显示默认分支，不虚构版本号。
-- `scripts/update_analytics.py`：采集项目级统计并按日期覆盖历史；`render_analytics.py`生成带原生仓库链接的卡片榜单及浅色/深色SVG。统计区只保留榜单与图表，指标说明放在文档。
+- `scripts/update_analytics.py`：采集项目级统计并按日期覆盖历史；`render_analytics.py`生成原生数字表格、克隆量细条及浅色/深色趋势图。统计区只保留榜单与图表，指标说明放在文档。
 - 文末`Project analytics`默认折叠；自动采集本人全部公开非Fork仓库，表格与图表共用Clones降序前7名。图中每条线是一个仓库的每日克隆次数，未上榜项目继续采集和保存历史。
-- `scripts/render_metric_cards.py`生成7个排名各4种浅深色/桌面移动端卡片，共28个固定路径；每次全部刷新，避免排名或项目数量变化后残留旧卡片。卡片克隆条与当前榜首成比例，零值不画长度。
-- `scripts/analytics_style.py`保存离线生成的七色高对比色盘，卡片与曲线对应；所有曲线为实线。`scripts/smooth_curve.py`用PCHIP保形插值平滑绘制，各真实点与缺失断点保留，不写入虚构数据。
+- 榜单展示Clones/cloners、Views/visitors、Stars和Downloads；仅两个流量列的表头标记约14天。Forks仍采集和保存，暂不展示。失效的旧值旁单独标记stale，未知值用破折号。
+- `render_bar_assets`生成7个排名的浅深色细条，共14个固定路径，每次全部刷新。仅Clones列有单色细条，与当前榜首成比例，零值不画长度。
+- `scripts/analytics_style.py`保存趋势图的七色高对比色盘；所有曲线为实线。`scripts/smooth_curve.py`用PCHIP保形插值平滑绘制，各真实点与缺失断点保留，不写入虚构数据。
 - `scripts/project_catalog.py`：自动发现、分类和展示数量；新仓库无需再写入固定名单。未知项目归入Other projects，分类不影响采集。活动表仍保留单独的精选名单。
 - 简介下的`Profile views`徽章使用Komarev第三方计数服务，无需Token，表示近似页面访问次数，不代表独立访客。
 - `data/traffic_history.json`：公开的项目汇总历史，不含访问来源或页面细节。
