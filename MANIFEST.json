@@ -23,6 +23,16 @@
       "sha256": "567873e86dfaa85df68ac4e7460e7b6734e104c44160c48193726c97a08d1ed5"
     },
     {
+      "path": "EDITING.md",
+      "bytes": 3553,
+      "sha256": "10c5214508a714dabcfb0e8d238206060573902e98450c326b988b278a6fb8d3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 15004,
+      "sha256": "49a49e35d96442ed53fad75a71f3c0fea4e32254cf98761c39be03edc7a4bd42"
+    },
+    {
       "path": "assets/analytics/card-1-dark.svg",
       "bytes": 1656,
       "sha256": "bce99a5533ca37ae96f981da7d0b5a6a3f71de2988558ce294464f1a369283fa"
@@ -183,6 +193,46 @@
       "sha256": "dd6efb203ab0e45e4e7f1b2459f8f767209257b966880e795e239b79a80b1020"
     },
     {
+      "path": "assets/logos/agentbar.png",
+      "bytes": 39821,
+      "sha256": "16f1b9318a1d4c3861979e14c4b7e341dc182c7d08a68e0778ef0fdba7025dd5"
+    },
+    {
+      "path": "assets/logos/agentnotifier.svg",
+      "bytes": 1571,
+      "sha256": "09f5b291556246f3bbff67af681bb2c620f26decfd1d54f9260b908cd26a3faf"
+    },
+    {
+      "path": "assets/logos/codexhud.png",
+      "bytes": 33961,
+      "sha256": "01ec7e9ac01cf6fccb27f5999a96f57c10b470d7d0cfe279eb97cf87df235744"
+    },
+    {
+      "path": "assets/logos/coprojnet.png",
+      "bytes": 35704,
+      "sha256": "44d7a100c03c2cc0e4a6f7b2997cfe94b1d01a9ac3cdc701348c0afdfc2a0033"
+    },
+    {
+      "path": "assets/logos/gravityhud.png",
+      "bytes": 49075,
+      "sha256": "9da35a4764bb9cd561660a4b7e42a1edd6f78284cffcf27d29a27ca44eb556d9"
+    },
+    {
+      "path": "assets/logos/nichemap.png",
+      "bytes": 48331,
+      "sha256": "54f768a73a5384a32ee8d61049b2c514900dc6cc2f8c237664ff8c39f5263628"
+    },
+    {
+      "path": "assets/logos/sage.png",
+      "bytes": 34994,
+      "sha256": "8a5315c8bc7cf9e8cd3fe4126bc66f1446cd98bb909329ec76f7ae60a1131e8b"
+    },
+    {
+      "path": "assets/logos/stedge.png",
+      "bytes": 46409,
+      "sha256": "7863ffd54afa61e80f47acf10f0519042a670eb6d9511550879a04836bb32217"
+    },
+    {
       "path": "assets/research/coprojnet-full.webp",
       "bytes": 66042,
       "sha256": "3cd34b56222e6e0b0e083171b596a7efad36dbb8027efdef1c41a3b5f176cdcd"
@@ -228,14 +278,9 @@
       "sha256": "9a6b2b37ea3ca07d1c0fedc25b97f5443a239d1db6d384b5c336c84e5776689b"
     },
     {
-      "path": "EDITING.md",
-      "bytes": 3553,
-      "sha256": "10c5214508a714dabcfb0e8d238206060573902e98450c326b988b278a6fb8d3"
-    },
-    {
-      "path": "README.md",
-      "bytes": 15004,
-      "sha256": "49a49e35d96442ed53fad75a71f3c0fea4e32254cf98761c39be03edc7a4bd42"
+      "path": "docs/project-logos.md",
+      "bytes": 2712,
+      "sha256": "ec3d61a36d81f746e33ce02b360824b5f7e2b433653e700e12b05eababd405b0"
     },
     {
       "path": "scripts/analytics_style.py",
