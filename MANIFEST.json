@@ -24,13 +24,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 1529,
-      "sha256": "a78909433103ddb94f109da734417143d3c985f51b87e661b0512f91830e53f4"
+      "bytes": 3289,
+      "sha256": "ec0ed5be6c3517c4fa7c93a97d9ad09990321cd5b74ad89b01f93cdc04e4ff1d"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 1529,
-      "sha256": "08d360a34630ffab352de5377f8c29a0a987bc60e87468f18b50abf9ad88bdb8"
+      "bytes": 3289,
+      "sha256": "00b97d24a5417343aca5e403be51f6c2d49058b34fa720899c309e9569aa2868"
     },
     {
       "path": "assets/header-dark.svg",
@@ -79,8 +79,8 @@
     },
     {
       "path": "data/traffic_history.json",
-      "bytes": 19175,
-      "sha256": "cb60033a95d1c36d22422fe3292f4cfdf32d48537ddbc79a2d281478af158f5f"
+      "bytes": 31295,
+      "sha256": "abd695a79dd08f3b6dbe3969311020265bfaef0f1af18bcc66fef8b33f91d550"
     },
     {
       "path": "docs/analytics.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12743,
-      "sha256": "56455898d4fad1e02f3fb196155ea08c1547265c3ed0369f9fdcb3dde2516c61"
+      "bytes": 12660,
+      "sha256": "9a5ca91ae73854a7ec804764b7ccc41cbed2ba8fbda22ed218263e1051780c54"
     },
     {
       "path": "scripts/render_analytics.py",

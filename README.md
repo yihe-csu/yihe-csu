@@ -62,12 +62,12 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 | Repository | Category | Latest | Updated | Stars |
 | --- | --- | --- | --- | ---: |
 | [**CoProjNet**](https://github.com/yihe-csu/CoProjNet) | Research software | `main` | `2026-12-04` | 0 |
+| [**AgentNotifier**](https://github.com/yihe-csu/AgentNotifier) | AI developer tool | `main` | `2026-12-03` | 1 |
 | [**AgentBar**](https://github.com/yihe-csu/AgentBar) | AI developer tool | [`v1.0.0`](https://github.com/yihe-csu/AgentBar/releases/tag/v1.0.0) | `2026-12-03` | 1 |
 | [**GravityHUD**](https://github.com/yihe-csu/GravityHUD) | AI developer tool | [`v1.3.0`](https://github.com/yihe-csu/GravityHUD/releases/tag/v1.3.0) | `2026-12-03` | 1 |
 | [**CodexHUD**](https://github.com/yihe-csu/CodexHUD) | AI developer tool | [`v1.1.1`](https://github.com/yihe-csu/CodexHUD/releases/tag/v1.1.1) | `2026-12-02` | 1 |
 | [**SAGE**](https://github.com/yihe-csu/SAGE) | Research software | `main` | `2026-10-03` | 1 |
 | [**stEDGE**](https://github.com/yihe-csu/stEDGE) | Research software | [`v1.1.2`](https://github.com/yihe-csu/stEDGE/releases/tag/v1.1.2) | `2026-09-16` | 2 |
-| [**NicheMap**](https://github.com/yihe-csu/NicheMap) | Research software | [`v0.1.0`](https://github.com/yihe-csu/NicheMap/releases/tag/v0.1.0) | `2026-07-02` | 0 |
 
 <sub>Updated automatically via GitHub Actions · 2026-12-04 UTC</sub>
 <!-- ACTIVITY:END -->
@@ -75,14 +75,14 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 ### Project analytics
 
 <!-- ANALYTICS:START -->
-**7 projects** · **— stars** · **— forks** · **— views / — clones** (reported windows)
+**7 projects** · **7 stars** · **0 forks** · **— views / — clones** (reported windows)
 
 | Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
 | --- | ---: | ---: | ---: | ---: |
 | [CoProjNet](https://github.com/yihe-csu/CoProjNet) | 0 / 0 | 0 / 0 | 0 · 0 | 0 |
-| [SAGE](https://github.com/yihe-csu/SAGE) | — / — | — / — | 1 · 0 | 0 |
-| [stEDGE](https://github.com/yihe-csu/stEDGE) | — / — | — / — | 2 · 0 | 0 |
-| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | — / — | — / — | — · — | — |
+| [SAGE](https://github.com/yihe-csu/SAGE) | 6 / 4 | 7 / 6 | 1 · 0 | 0 |
+| [stEDGE](https://github.com/yihe-csu/stEDGE) | 4 / 3 | 10 / 9 | 2 · 0 | 0 |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | 5 / 1 | 31 / 23 | 1 · 0 | 0 |
 | [AgentBar](https://github.com/yihe-csu/AgentBar) | 3 / 2 | 42 / 27 | 1 · 0 | 3 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 35 / 2 | 111 / 58 | 1 · 0 | 2 |
 | [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 15 / 3 | 96 / 55 | 1 · 0 | 2 |
