@@ -87,13 +87,15 @@ class AnalyticsTests(unittest.TestCase):
         self.assertNotIn("2026-12-03", record["daily"])
         self.assertNotIn("2026-12-04", record["daily"])
 
-    def test_different_repository_windows_do_not_produce_a_shared_period_total(self):
+    def test_analytics_block_contains_only_linked_cards_and_chart(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
         window = history["repositories"]["SAGE"]["windows"]["views"]
         window.update(start_date="2026-11-19", end_date="2026-12-02")
         block = self.r.render_block(history, NOW)
-        self.assertIn("**— views / 21 clones**", block)
-        self.assertIn("windows differ", block)
+        for prose in ["projects tracked","Totals cover","reported windows","Latest reported","Scheduled hourly","latest collection attempt","comparison awaits","Metric definitions","full history","¹","²"]:
+            self.assertNotIn(prose,block)
+        self.assertIn("https://github.com/yihe-csu/SAGE",block)
+        self.assertIn("card-1-light.svg",block)
 
     def test_invalid_payload_does_not_partially_modify_history(self):
         record = {"daily": {"2026-12-03": {"views": 8}}, "windows": {}}
@@ -148,11 +150,11 @@ class AnalyticsTests(unittest.TestCase):
         self.assertEqual(len(first["repositories"]), 7)
 
     def test_unknown_data_renders_dash_instead_of_zero(self):
-        history = {"schema_version": 1, "repositories": {}}
+        history = {"schema_version": 1, "repositories": {"SAGE":{}}}
         block = self.r.render_block(history, NOW)
         self.assertIn("—", block)
         self.assertNotIn("| 0 / 0 |", block)
-        self.assertIn("awaiting", block.lower())
+        self.assertIn("unavailable", block.lower())
 
     def test_window_unique_count_is_not_sum_of_daily_uniques(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
@@ -170,15 +172,6 @@ class AnalyticsTests(unittest.TestCase):
         del history["repositories"]["SAGE"]["daily"]["2026-12-03"]
         self.assertIsNone(self.r.repository_series(history, NOW)["SAGE"][-1])
         self.assertEqual(self.r.repository_series(history, NOW)["AgentBar"][-1], 2)
-
-    def test_comparison_requires_28_complete_utc_days(self):
-        history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
-        self.assertIsNone(self.r.clone_change(history, NOW))
-        dates = [(NOW.date() - dt.timedelta(days=n)).isoformat() for n in range(1, 29)]
-        for record in history["repositories"].values():
-            record["daily"] = {date: {"clones": 2 if i < 14 else 1, "clones_observed_at": "2026-12-04T10:00:00Z"} for i, date in enumerate(dates)}
-            record["daily"][NOW.date().isoformat()] = {"clones": 999999}
-        self.assertEqual(self.r.clone_change(history, NOW), 100.0)
 
     def test_svg_is_parseable_and_has_no_script_or_network_resources(self):
         import xml.etree.ElementTree as ET
@@ -233,13 +226,13 @@ class AnalyticsTests(unittest.TestCase):
         with self.assertRaisesRegex(self.a.APIError, "not configured"):
             api.get("/repos/yihe-csu/SAGE/traffic/views?per=day", traffic=True)
 
-    def test_stale_traffic_is_labeled_and_excluded_from_overview(self):
+    def test_stale_traffic_is_labeled_in_card_accessible_data(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
         record = history["repositories"]["SAGE"]
         record["errors"]["views"] = "HTTP 403"
         block = self.r.render_block(history, NOW)
         self.assertIn("9 / 4 †", block)
-        self.assertIn("**— views / 21 clones**", block)
+        self.assertIn("; stale", block)
 
     def test_overnight_failure_does_not_finalize_yesterdays_partial_data(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
@@ -287,14 +280,6 @@ class AnalyticsTests(unittest.TestCase):
         with patch("urllib.request.urlopen", return_value=Interrupted()), patch("time.sleep"):
             with self.assertRaisesRegex(self.a.APIError, "network unavailable"):
                 self.a.GitHubAPI().get("/repos/yihe-csu/SAGE")
-
-    def test_zero_baseline_is_not_misreported_as_missing_history(self):
-        dates = [(NOW.date() - dt.timedelta(days=n)).isoformat() for n in range(1, 29)]
-        history = {"repositories": {name: {"daily": {date: {"clones": 0, "clones_observed_at": "2026-12-04T10:00:00Z"} for date in dates}}
-                                    for name, _ in BASE_REPOS}}
-        block = self.r.render_block(history, NOW)
-        self.assertIn("zero clones", block)
-        self.assertNotIn("awaits 28", block)
 
     def test_rows_sorted_by_clones_with_missing_last_and_names_breaking_ties(self):
         history = {"repositories": {

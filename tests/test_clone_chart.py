@@ -36,16 +36,6 @@ class CloneChartTests(unittest.TestCase):
         row["clones_observed_at"] = "2026-12-04T10:00:00Z"
         self.assertEqual(renderer.repository_series(history, NOW)["One"][-1], 7)
 
-    def test_comparison_uses_current_top_seven_and_ignores_off_chart_spikes(self):
-        import datetime as dt
-        dates = [(NOW.date()-dt.timedelta(days=n)).isoformat() for n in range(1,29)]
-        history = {"repositories": {}}
-        for i in range(8):
-            history["repositories"][f"Repo{i}"] = {"windows": {"clones": {"count": 100-i}},
-                "daily": {date: {"clones": (999999 if i == 7 else (2 if j<14 else 1)),
-                                  "clones_observed_at": "2026-12-04T10:00:00Z"} for j,date in enumerate(dates)}}
-        self.assertEqual(renderer.clone_change(history, NOW), 100.0)
-
     def test_wide_legend_labels_are_clipped_inside_their_slots_with_full_titles(self):
         names = ["W"*21+str(i) for i in range(7)]
         history = {"repositories": {name: {"windows": {"clones": {"count": i}}} for i,name in enumerate(names)}}

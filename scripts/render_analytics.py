@@ -7,6 +7,9 @@ from html import escape
 
 from update_activity import OWNER
 from project_catalog import DISPLAY_LIMIT, projects
+from analytics_style import colors as palette_colors, theme
+from render_metric_cards import render_metric_card
+from smooth_curve import pchip_path
 
 
 def selected_projects(history):
@@ -29,15 +32,6 @@ def repository_series(history, now):
             confirmed = isinstance(observed, str) and observed[:10] > date
             result[name].append(row.get("clones") if confirmed else None)
     return result
-
-
-def clone_change(history, now):
-    series = repository_series(history, now)
-    if not series or any(value is None for values in series.values() for value in values):
-        return None
-    previous = sum(sum(values[:14]) for values in series.values())
-    current = sum(sum(values[14:]) for values in series.values())
-    return (current - previous) / previous * 100 if previous else None
 
 
 def get_metric(record, metric):
@@ -63,69 +57,55 @@ def number(value):
     return "—" if value is None else f"{value:,}"
 
 
-def render_block(history, now):
-    repos = history.get("repositories", {})
-    cohort = projects(history)
-    def total(metric):
-        values = [get_metric(repos.get(name, {}), metric) for name, _ in cohort]
-        available = bool(cohort) and all(value is not None and not stale(repos.get(name, {}), metric, now) for (name, _), value in zip(cohort, values))
-        if metric in ("views", "clones"):
-            bounds = {(repos.get(name, {}).get("windows", {}).get(metric, {}).get("start_date"),
-                       repos.get(name, {}).get("windows", {}).get(metric, {}).get("end_date")) for name, _ in cohort}
-            available = available and len(bounds) == 1 and all(start and end for start, end in bounds)
-        return number(sum(values)) if available else "—"
+def card_values(record,now):
+    data={metric:get_metric(record,metric) for metric in ("clones","views","stars","forks","downloads")}
+    data.update(cloners=record.get("windows",{}).get("clones",{}).get("uniques"),
+                visitors=record.get("windows",{}).get("views",{}).get("uniques"))
+    data['stale_metrics']=[m for m in ("clones","views","stars","forks","downloads") if data[m] is not None and stale(record,m,now)]
+    known=[data[m] is not None for m in ("clones","views","stars","forks","downloads")]
+    data['status']=("unavailable" if not any(known) else "stale" if data['stale_metrics'] else "partial" if not all(known) else None)
+    return data
 
-    lines = [f"**{len(cohort)} projects tracked** · **{total('stars')} stars** · **{total('forks')} forks** · "
-             f"**{total('views')} views / {total('clones')} clones** (reported windows)", "",
-             f"<sub>Table and chart show top {min(DISPLAY_LIMIT, len(cohort))} by clones. Totals cover all tracked projects; "
-             '<a href="./data/traffic_history.json">full history</a> is retained for every project.</sub>', "",
-             "| Project | Clones / cloners¹ | Views / visitors¹ | Stars · forks | Downloads² |",
-             "| --- | ---: | ---: | ---: | ---: |"]
-    for name, _ in selected_projects(history):
-        record = repos.get(name, {})
-        def cell(metric):
-            value = get_metric(record, metric)
-            text = number(value)
-            if metric in ("views", "clones"):
-                unique = record.get("windows", {}).get(metric, {}).get("uniques")
-                text += " / " + number(unique)
-            if value is not None and stale(record, metric, now):
-                text += " †"
-            return text
-        lines.append(f"| [{name}](https://github.com/{OWNER}/{name}) | {cell('clones')} | {cell('views')} | "
-                     f"{cell('stars')} · {cell('forks')} | {cell('downloads')} |")
-    change = clone_change(history, now)
-    series = repository_series(history, now)
-    covered = bool(series) and all(value is not None for values in series.values() for value in values)
-    if change is not None:
-        trend = f"Current top {len(series)} clones: {change:+.1f}% vs. preceding 14 complete UTC days."
-    elif covered:
-        trend = "Percentage change unavailable: preceding period recorded zero clones."
-    else:
-        trend = "Clone comparison awaits 28 complete UTC days of coverage for the current top repositories."
-    updated = escape(history.get("updated_at", "Awaiting first collection"))
-    if history.get("discovery", {}).get("error"):
-        lines += ["", "<sub>Repository discovery is temporarily unavailable; using the last known public project list.</sub>"]
+def card_alt(data):
+    def pair(metric,unique):return number(data[metric])+" / "+number(data[unique])+(" †" if metric in data['stale_metrics'] else "")
+    return (f"Clones {pair('clones','cloners')}; Views {pair('views','visitors')}; Stars {number(data['stars'])}; "
+            f"Forks {number(data['forks'])}; Downloads {number(data['downloads'])}"+(f"; {data['status']}" if data['status'] else ""))
+
+def render_card_assets(history,now):
+    selected=selected_projects(history);records=history.get('repositories',{})
+    maximum=max((get_metric(records[name],'clones') or 0 for name,_ in selected),default=0)
+    assets={}
+    for index in range(DISPLAY_LIMIT):
+        data=card_values(records[selected[index][0]] if index<len(selected) else {},now)
+        for dark in (False,True):
+            for mobile in (False,True):
+                variant=('mobile-' if mobile else '')+('dark' if dark else 'light')
+                assets[f'assets/analytics/card-{index+1}-{variant}.svg']=render_metric_card(data,index,max_clones=maximum,dark=dark,mobile=mobile)
+    return assets
+
+def render_block(history, now):
+    repos=history.get('repositories',{})
+    lines=['| Repository | Metrics |','| --- | --- |']
+    for index,(name,_) in enumerate(selected_projects(history)):
+        prefix=f'./assets/analytics/card-{index+1}'
+        alt=escape(card_alt(card_values(repos[name],now)),quote=True)
+        picture=(f'<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{prefix}-mobile-dark.svg">'
+                 f'<source media="(max-width: 600px)" srcset="{prefix}-mobile-light.svg">'
+                 f'<source media="(prefers-color-scheme: dark)" srcset="{prefix}-dark.svg">'
+                 f'<img src="{prefix}-light.svg" width="100%" alt="{alt}"></picture>')
+        lines.append(f'| [{name}](https://github.com/{OWNER}/{name}) | {picture} |')
     lines += ["", "<picture>",
               '  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">',
               '  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top-ranked repositories by latest reported clone counts; gaps indicate missing data" width="760">',
-              "</picture>", "",
-              "<sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. "
-              "Unique visitors/cloners are per repository/window, not summed across days or projects. "
-              "² Published release-asset downloads, including prereleases; source archives excluded. "
-              "— unavailable; † last successful value, currently stale.</sub>", "",
-              f"<sub>{trend} Scheduled hourly via GitHub Actions; latest collection attempt: {updated}. "
-              '<a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>']
+              "</picture>"]
     return "\n".join(lines)
 
 
 def render_chart(history, now, *, dark=False):
     """Draw observed daily counts, preserving gaps and genuine zero values."""
-    bg, ink, muted, grid, border = (("#0d1117", "#e6edf3", "#9198a1", "#212b37", "#30363d")
-                                    if dark else ("#ffffff", "#1f2937", "#64748b", "#e8edf4", "#d8e0eb"))
-    colors = (["#88aaff", "#4fd3b0", "#f6b168", "#cb9ced", "#f293a8", "#6ecde8", "#b1bbc9"]
-              if dark else ["#4361d9", "#098b79", "#c66b16", "#a94eb4", "#d64f67", "#2e8da8", "#68748a"])
-    patterns = ("", "6 3", "2 4", "10 3 2 3", "4 3", "1 3", "8 4")
+    t=theme(dark)
+    bg,ink,muted,grid,border=(t[k] for k in ("bg","ink","muted","grid","border"))
+    colors=palette_colors(dark)
     series = repository_series(history, now)
     known = [value for values in series.values() for value in values if value is not None]
     first = min((i for values in series.values() for i, value in enumerate(values) if value is not None), default=0)
@@ -137,7 +117,7 @@ def render_chart(history, now, *, dark=False):
     maximum = max(step, math.ceil(max(known, default=0) / step) * step)
     extra_legend_height = max(math.ceil(len(series)/4)-1, 0) * 24
     left, right, top, bottom = 60, 724, 127+extra_legend_height, 278+extra_legend_height
-    height = 358+extra_legend_height
+    height = 320+extra_legend_height
     font = '-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif'
     date_range = f'{dates[0]:%d %b} – {dates[-1]:%d %b %Y}'
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 0 760 {height}" role="img" aria-labelledby="title desc">',
@@ -146,16 +126,13 @@ def render_chart(history, now, *, dark=False):
               f'<rect x="0.5" y="0.5" width="759" height="{height-1}" rx="14" fill="{bg}" stroke="{border}"/>',
               f'<g font-family="{font}">',
               f'<text x="30" y="34" fill="{ink}" font-size="20" font-weight="650" letter-spacing="-0.4">Repository clones</text>',
-              f'<text x="30" y="56" fill="{muted}" font-size="12">Daily clones · {date_range} · UTC</text>',
-              f'<text x="728" y="35" fill="{muted}" font-size="10" text-anchor="end" letter-spacing="1.2">TOP {len(series)} · {len(projects(history))} TRACKED</text>']
+              f'<text x="30" y="56" fill="{muted}" font-size="12">{date_range} · UTC</text>']
     for i, name in enumerate(series):
         x, y = 30 + (i % 4) * 180, 84 + (i // 4) * 24
         label = name if len(name) <= 21 else name[:18] + "…"
-        pattern = patterns[i % len(patterns)]
-        dash = f' stroke-dasharray="{pattern}"' if pattern else ''
         parts += [f'<g><title>{escape(name)}</title>',
                   f'<defs><clipPath id="legend-{i}"><rect x="{x+30}" y="{y-13}" width="140" height="20"/></clipPath></defs>',
-                  f'<path d="M{x} {y}h22" stroke="{colors[i % len(colors)]}" stroke-width="2.5" stroke-linecap="round"{dash}/>',
+                  f'<path d="M{x} {y}h22" stroke="{colors[i % len(colors)]}" stroke-width="3" stroke-linecap="round"/>',
                   f'<text x="{x+30}" y="{y+4}" fill="{ink}" font-size="11" clip-path="url(#legend-{i})">{escape(label)}</text></g>']
     parts.append(f'<text x="{left}" y="{top-13}" fill="{muted}" font-size="9" letter-spacing="1.3">CLONES</text>')
     for tick in range(int(maximum / step) + 1):
@@ -181,10 +158,8 @@ def render_chart(history, now, *, dark=False):
             segments.append(current)
         parts.append(f'<g aria-label="{escape(name)}">')
         for segment in segments:
-            commands = " ".join(f'{"M" if j == 0 else "L"}{x:.1f},{y:.1f}' for j, (x, y, _, _) in enumerate(segment))
-            pattern = patterns[index % len(patterns)]
-            dash = f' stroke-dasharray="{pattern}"' if pattern else ''
-            parts.append(f'<path d="{commands}" fill="none" stroke="{color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"{dash}/>')
+            commands = pchip_path([(x,y) for x,y,_,_ in segment])
+            parts.append(f'<path d="{commands}" fill="none" stroke="{color}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
             for x, y, i, value in segment:
                 unit = "clone" if value == 1 else "clones"
                 parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.7" fill="{color}"><title>{dates[i].isoformat()}: {value:,} {unit}</title></circle>')
@@ -194,7 +169,5 @@ def render_chart(history, now, *, dark=False):
         parts.append('</g>')
     if not known:
         parts.append(f'<text x="392" y="{(top+bottom)/2:.1f}" fill="{muted}" font-family="{font}" font-size="13" text-anchor="middle">Awaiting traffic data</text>')
-    parts += [f'<path d="M30 {height-38}H730" stroke="{grid}"/>',
-              f'<text x="30" y="{height-17}" fill="{muted}" font-family="{font}" font-size="10">Missing days stay blank · current UTC day excluded</text>',
-              '</svg>']
+    parts += ['</svg>']
     return "\n".join(parts) + "\n"

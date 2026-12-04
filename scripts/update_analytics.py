@@ -220,7 +220,7 @@ def read_history(root):
 
 
 def run(root, api, now, *, render_only=False):
-    from render_analytics import render_block, render_chart
+    from render_analytics import render_block, render_chart, render_card_assets
     readme = root / "README.md"
     text = readme.read_text(encoding="utf-8")
     if text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END):
@@ -234,6 +234,7 @@ def run(root, api, now, *, render_only=False):
                "README.md": updated,
                "assets/analytics/traffic-light.svg": render_chart(history, now),
                "assets/analytics/traffic-dark.svg": render_chart(history, now, dark=True)}
+    outputs.update(render_card_assets(history,now))
     for relative, content in outputs.items():
         path = root / relative
         path.parent.mkdir(parents=True, exist_ok=True)

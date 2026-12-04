@@ -141,28 +141,20 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 <summary><strong>Project analytics</strong></summary>
 
 <!-- ANALYTICS:START -->
-**13 projects tracked** · **10 stars** · **0 forks** · **— views / — clones** (reported windows)
-
-<sub>Table and chart show top 7 by clones. Totals cover all tracked projects; <a href="./data/traffic_history.json">full history</a> is retained for every project.</sub>
-
-| Project | Clones / cloners¹ | Views / visitors¹ | Stars · forks | Downloads² |
-| --- | ---: | ---: | ---: | ---: |
-| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 111 / 58 | 35 / 2 | 1 · 0 | 2 |
-| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 96 / 55 | 15 / 3 | 1 · 0 | 2 |
-| [AgentBar](https://github.com/yihe-csu/AgentBar) | 42 / 27 | 3 / 2 | 1 · 0 | 3 |
-| [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | 39 / 22 | 39 / 1 | 1 · 0 | 0 |
-| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | 33 / 23 | 3 / 2 | 1 · 0 | 0 |
-| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | 31 / 23 | 5 / 1 | 1 · 0 | 0 |
-| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | 22 / 15 | 0 / 0 | 1 · 0 | 0 |
+| Repository | Metrics |
+| --- | --- |
+| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/card-1-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/analytics/card-1-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/card-1-dark.svg"><img src="./assets/analytics/card-1-light.svg" width="100%" alt="Clones 111 / 58 †; Views 35 / 2 †; Stars 1; Forks 0; Downloads 2; stale"></picture> |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/card-2-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/analytics/card-2-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/card-2-dark.svg"><img src="./assets/analytics/card-2-light.svg" width="100%" alt="Clones 96 / 55 †; Views 15 / 3 †; Stars 1; Forks 0; Downloads 2; stale"></picture> |
+| [AgentBar](https://github.com/yihe-csu/AgentBar) | <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/card-3-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/analytics/card-3-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/card-3-dark.svg"><img src="./assets/analytics/card-3-light.svg" width="100%" alt="Clones 42 / 27 †; Views 3 / 2 †; Stars 1; Forks 0; Downloads 3; stale"></picture> |
+| [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/card-4-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/analytics/card-4-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/card-4-dark.svg"><img src="./assets/analytics/card-4-light.svg" width="100%" alt="Clones 39 / 22 †; Views 39 / 1 †; Stars 1; Forks 0; Downloads 0; stale"></picture> |
+| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/card-5-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/analytics/card-5-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/card-5-dark.svg"><img src="./assets/analytics/card-5-light.svg" width="100%" alt="Clones 33 / 23 †; Views 3 / 2 †; Stars 1; Forks 0; Downloads 0; stale"></picture> |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/card-6-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/analytics/card-6-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/card-6-dark.svg"><img src="./assets/analytics/card-6-light.svg" width="100%" alt="Clones 31 / 23 †; Views 5 / 1 †; Stars 1; Forks 0; Downloads 0; stale"></picture> |
+| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/analytics/card-7-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/analytics/card-7-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/card-7-dark.svg"><img src="./assets/analytics/card-7-light.svg" width="100%" alt="Clones 22 / 15 †; Views 0 / 0 †; Stars 1; Forks 0; Downloads 0; stale"></picture> |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
   <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top-ranked repositories by latest reported clone counts; gaps indicate missing data" width="760">
 </picture>
-
-<sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. Unique visitors/cloners are per repository/window, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
-
-<sub>Clone comparison awaits 28 complete UTC days of coverage for the current top repositories. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T08:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
 <!-- ANALYTICS:END -->
 
 </details>
