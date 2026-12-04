@@ -141,19 +141,19 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 <summary><strong>Project analytics</strong></summary>
 
 <!-- ANALYTICS:START -->
-**7 projects tracked** · **7 stars** · **0 forks** · **— views / — clones** (reported windows)
+**13 projects tracked** · **10 stars** · **0 forks** · **— views / — clones** (reported windows)
 
 <sub>Showing top 7 by views. Totals and chart cover all tracked projects; <a href="./data/traffic_history.json">full history</a> is retained for every project.</sub>
 
 | Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
 | --- | ---: | ---: | ---: | ---: |
+| [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | 39 / 1 | 39 / 22 | 1 · 0 | 0 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 35 / 2 | 111 / 58 | 1 · 0 | 2 |
 | [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 15 / 3 | 96 / 55 | 1 · 0 | 2 |
 | [SAGE](https://github.com/yihe-csu/SAGE) | 6 / 4 | 7 / 6 | 1 · 0 | 0 |
 | [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | 5 / 1 | 31 / 23 | 1 · 0 | 0 |
+| [NicheMap](https://github.com/yihe-csu/NicheMap) | 4 / 4 | 17 / 14 | 0 · 0 | 0 |
 | [stEDGE](https://github.com/yihe-csu/stEDGE) | 4 / 3 | 10 / 9 | 2 · 0 | 0 |
-| [AgentBar](https://github.com/yihe-csu/AgentBar) | 3 / 2 | 42 / 27 | 1 · 0 | 3 |
-| [CoProjNet](https://github.com/yihe-csu/CoProjNet) | 0 / 0 | 0 / 0 | 0 · 0 | 0 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
