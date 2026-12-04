@@ -96,8 +96,8 @@ class AnalyticsTests(unittest.TestCase):
             self.assertNotIn(prose,block)
         self.assertIn("https://github.com/yihe-csu/SAGE",block)
         self.assertIn("clones-1-light.svg",block)
-        self.assertIn("Clones&nbsp;/&nbsp;cloners<br><sub>~14d</sub>",block)
-        self.assertIn("Views&nbsp;/&nbsp;visitors<br><sub>~14d</sub>",block)
+        self.assertIn("| Repository | Clones | Views | Stars | Downloads |",block)
+        self.assertNotIn("~14d",block)
         self.assertIn("| Stars | Downloads |",block)
         self.assertNotIn("Forks",block)
         self.assertNotIn("card-",block)
@@ -159,14 +159,15 @@ class AnalyticsTests(unittest.TestCase):
         block = self.r.render_block(history, NOW)
         self.assertIn("—", block)
         self.assertNotIn("| 0 / 0 |", block)
-        self.assertIn("— / — | — / — | — | —", block)
+        self.assertIn("— | — | — | —", block)
 
     def test_window_unique_count_is_not_sum_of_daily_uniques(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
         record = history["repositories"]["SAGE"]
         record["daily"].setdefault("2026-12-02", {})["view_uniques"] = 4
         block = self.r.render_block(history, NOW)
-        self.assertIn("9 / 4", block)
+        self.assertEqual(record['windows']['views']['uniques'],4)
+        self.assertNotIn(' / ',block)
 
     def test_missing_days_are_chart_gaps_not_zero(self):
         history = {"repositories": {name: {"category": cat, "daily": {"2026-12-03": {"clones": 2, "clones_observed_at": "2026-12-04T10:00:00Z"}}}
@@ -236,7 +237,7 @@ class AnalyticsTests(unittest.TestCase):
         record = history["repositories"]["SAGE"]
         record["errors"]["views"] = "HTTP 403"
         block = self.r.render_block(history, NOW)
-        self.assertIn("9 / 4 <sub>stale</sub>", block)
+        self.assertIn("9 <sub>stale</sub>", block)
         self.assertEqual(block.count('<sub>stale</sub>'),1)
 
     def test_overnight_failure_does_not_finalize_yesterdays_partial_data(self):
@@ -288,11 +289,11 @@ class AnalyticsTests(unittest.TestCase):
 
     def test_rows_sorted_by_clones_with_missing_last_and_names_breaking_ties(self):
         history = {"repositories": {
-            "SAGE": {"windows": {"clones": {"count": 10}}},
-            "stEDGE": {"windows": {"clones": {"count": 10}}},
-            "GravityHUD": {"windows": {"clones": {"count": 25}}},
-            "AgentBar": {"windows": {"clones": {"count": 0}}},
-            "CoProjNet": {"windows": {"clones": {"count": 10}}},
+            "SAGE": {"daily": {"2026-12-03": {"clones": 10}}},
+            "stEDGE": {"daily": {"2026-12-03": {"clones": 10}}},
+            "GravityHUD": {"daily": {"2026-12-03": {"clones": 25}}},
+            "AgentBar": {"daily": {"2026-12-03": {"clones": 0}}},
+            "CoProjNet": {"daily": {"2026-12-03": {"clones": 10}}},
             "AgentNotifier": {}, "CodexHUD": {}}}
         block = self.r.render_block(history, NOW)
         import re
@@ -301,12 +302,12 @@ class AnalyticsTests(unittest.TestCase):
 
     def test_stale_clones_keep_the_last_successful_value_for_sorting(self):
         history = {"repositories": {
-            "SAGE": {"windows": {"clones": {"count": 99}}, "errors": {"clones": "HTTP 403"}},
-            "GravityHUD": {"windows": {"clones": {"count": 3}}}}}
+            "SAGE": {"daily": {"2026-12-03": {"clones": 99}}, "errors": {"clones": "HTTP 403"}},
+            "GravityHUD": {"daily": {"2026-12-03": {"clones": 3}}}}}
         import re
         block = self.r.render_block(history, NOW)
         self.assertEqual(re.findall(r"^\| \[([^]]+)\]", block, re.M)[:2], ["SAGE", "GravityHUD"])
-        self.assertIn("**99** / — <sub>stale</sub>", block)
+        self.assertIn("**99** <sub>stale</sub>", block)
 
     def test_chart_does_not_connect_across_missing_dates(self):
         import xml.etree.ElementTree as ET

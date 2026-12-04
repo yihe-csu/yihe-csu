@@ -61,13 +61,13 @@ class PresentationTests(unittest.TestCase):
         cls.style=importlib.import_module("analytics_style")
 
     def test_native_table_distinguishes_zero_missing_and_stale_values(self):
-        history={'repositories':{'One':{'windows':{'clones':{'count':0,'uniques':0,'observed_at':NOW.isoformat()}}}}}
+        history={'repositories':{'One':{'daily':{'2026-12-03':{'clones':0}},'windows':{'clones':{'count':0,'observed_at':NOW.isoformat()}}}}}
         block=renderer.render_block(history,NOW)
-        self.assertIn('**0** / 0',block)
-        self.assertIn('— / —',block)
+        self.assertIn('**0**',block)
+        self.assertIn(' | — | — | — |',block)
         self.assertNotIn('<sub>stale</sub>',block)
         history['repositories']['One']['errors']={'clones':'HTTP 403'}
-        self.assertIn('**0** / 0 <sub>stale</sub>',renderer.render_block(history,NOW))
+        self.assertIn('**0** <sub>stale</sub>',renderer.render_block(history,NOW))
 
     def test_palette_is_fixed_distinct_and_contrasts_with_each_background(self):
         def luminance(value):
@@ -83,7 +83,7 @@ class PresentationTests(unittest.TestCase):
                 self.assertGreaterEqual((max(bg,fg)+.05)/(min(bg,fg)+.05),3.0)
 
     def test_monochrome_bar_length_represents_clone_ratio_without_false_minimum(self):
-        history={'repositories':{name:{'windows':{'clones':{'count':n}}} for name,n in [('Top',100),('Middle',25),('Zero',0)]}}
+        history={'repositories':{name:{'daily':{'2026-12-03':{'clones':n}}} for name,n in [('Top',100),('Middle',25),('Zero',0)]}}
         assets=renderer.render_bar_assets(history)
         root=ET.fromstring(assets['assets/analytics/clones-2-light.svg'])
         track=root.find('.//*[@id="clone-track"]');bar=root.find('.//*[@id="clone-bar"]')
@@ -108,7 +108,7 @@ class PresentationTests(unittest.TestCase):
             self.assertIn('C',line.get('d'))
 
     def test_all_rank_assets_are_refreshed_when_the_display_cohort_shrinks(self):
-        history={"repositories": {f"Repo{i}":{"windows":{"clones":{"count":i+1}}} for i in range(7)}}
+        history={"repositories": {f"Repo{i}":{"daily":{"2026-12-03":{"clones":i+1}}} for i in range(7)}}
         first=renderer.render_bar_assets(history)
         self.assertEqual(len(first),14)
         second=renderer.render_bar_assets({"repositories":{"OnlyOne":{}}})
