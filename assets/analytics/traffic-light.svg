@@ -1,21 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-labelledby="title desc">
 <title id="title">Repository traffic · daily views</title>
-<desc id="desc">Research software and developer tools over up to 28 complete UTC days. Leading unknown dates are omitted. Missing days remain gaps, not zero. Current UTC day excluded.</desc>
+<desc id="desc">All tracked public projects by category over up to 28 complete UTC days. Leading unknown dates are omitted. Missing days remain gaps, not zero. Current UTC day excluded.</desc>
 <defs>
 <linearGradient id="area-0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4361d9" stop-opacity="0.16"/><stop offset="100%" stop-color="#4361d9" stop-opacity="0.01"/></linearGradient>
 <linearGradient id="area-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#098b79" stop-opacity="0.16"/><stop offset="100%" stop-color="#098b79" stop-opacity="0.01"/></linearGradient>
+<linearGradient id="area-2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b7791f" stop-opacity="0.16"/><stop offset="100%" stop-color="#b7791f" stop-opacity="0.01"/></linearGradient>
 </defs>
 <rect x="0.5" y="0.5" width="759" height="357" rx="14" fill="#ffffff" stroke="#d8e0eb"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
 <text x="30" y="34" fill="#1f2937" font-size="20" font-weight="650" letter-spacing="-0.4">Repository traffic</text>
 <text x="30" y="56" fill="#64748b" font-size="12">Daily views · 20 Nov – 03 Dec 2026 · UTC</text>
-<text x="728" y="35" fill="#64748b" font-size="10" text-anchor="end" letter-spacing="1.4">7 PROJECTS</text>
+<text x="728" y="35" fill="#64748b" font-size="10" text-anchor="end" letter-spacing="1.4">13 PROJECTS</text>
 <path d="M30 84h24" stroke="#4361d9" stroke-width="2.8" stroke-linecap="round"/>
 <text x="64" y="88" fill="#1f2937" font-size="12">Research software</text>
-<text x="204" y="88" fill="#64748b" font-size="11">3 projects</text>
+<text x="204" y="88" fill="#64748b" font-size="11">7 projects</text>
 <path d="M266 84h24" stroke="#098b79" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="5 4"/>
 <text x="300" y="88" fill="#1f2937" font-size="12">Developer tools</text>
 <text x="440" y="88" fill="#64748b" font-size="11">4 projects</text>
+<path d="M502 84h24" stroke="#b7791f" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="536" y="88" fill="#1f2937" font-size="12">Other projects</text>
+<text x="676" y="88" fill="#64748b" font-size="11">2 projects</text>
 <text x="60" y="114" fill="#64748b" font-size="9" letter-spacing="1.3">VIEWS</text>
 <path d="M60 278.0H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="48" y="282.0" fill="#64748b" font-size="11" text-anchor="end">0</text>
@@ -36,17 +40,17 @@
 <text x="724.0" y="300" fill="#64748b" font-size="11" text-anchor="middle">Dec 03</text>
 </g>
 <g aria-label="Research software">
-<path d="M111.1,278 L111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,275.0 L366.5,278.0 L417.5,268.9 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,275.0 L672.9,278.0 L672.9,278Z" fill="url(#area-0)"/>
-<path d="M111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,275.0 L366.5,278.0 L417.5,268.9 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,275.0 L672.9,278.0" fill="none" stroke="#4361d9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="111.1" cy="278.0" r="2" fill="#4361d9"><title>2026-11-21: 0 views</title></circle>
+<path d="M111.1,278 L111.1,275.0 L162.2,278.0 L213.2,275.0 L264.3,275.0 L315.4,275.0 L366.5,278.0 L417.5,268.9 L468.6,278.0 L519.7,275.0 L570.8,278.0 L621.8,275.0 L672.9,278.0 L672.9,278Z" fill="url(#area-0)"/>
+<path d="M111.1,275.0 L162.2,278.0 L213.2,275.0 L264.3,275.0 L315.4,275.0 L366.5,278.0 L417.5,268.9 L468.6,278.0 L519.7,275.0 L570.8,278.0 L621.8,275.0 L672.9,278.0" fill="none" stroke="#4361d9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="111.1" cy="275.0" r="2" fill="#4361d9"><title>2026-11-21: 1 view</title></circle>
 <circle cx="162.2" cy="278.0" r="2" fill="#4361d9"><title>2026-11-22: 0 views</title></circle>
-<circle cx="213.2" cy="278.0" r="2" fill="#4361d9"><title>2026-11-23: 0 views</title></circle>
-<circle cx="264.3" cy="278.0" r="2" fill="#4361d9"><title>2026-11-24: 0 views</title></circle>
+<circle cx="213.2" cy="275.0" r="2" fill="#4361d9"><title>2026-11-23: 1 view</title></circle>
+<circle cx="264.3" cy="275.0" r="2" fill="#4361d9"><title>2026-11-24: 1 view</title></circle>
 <circle cx="315.4" cy="275.0" r="2" fill="#4361d9"><title>2026-11-25: 1 view</title></circle>
 <circle cx="366.5" cy="278.0" r="2" fill="#4361d9"><title>2026-11-26: 0 views</title></circle>
 <circle cx="417.5" cy="268.9" r="2" fill="#4361d9"><title>2026-11-27: 3 views</title></circle>
 <circle cx="468.6" cy="278.0" r="2" fill="#4361d9"><title>2026-11-28: 0 views</title></circle>
-<circle cx="519.7" cy="278.0" r="2" fill="#4361d9"><title>2026-11-29: 0 views</title></circle>
+<circle cx="519.7" cy="275.0" r="2" fill="#4361d9"><title>2026-11-29: 1 view</title></circle>
 <circle cx="570.8" cy="278.0" r="2" fill="#4361d9"><title>2026-11-30: 0 views</title></circle>
 <circle cx="621.8" cy="275.0" r="2" fill="#4361d9"><title>2026-12-01: 1 view</title></circle>
 <circle cx="672.9" cy="278.0" r="2" fill="#4361d9"><title>2026-12-02: 0 views</title></circle>
@@ -70,6 +74,24 @@
 <circle cx="672.9" cy="253.8" r="2" fill="#098b79"><title>2026-12-02: 8 views</title></circle>
 <circle cx="724.0" cy="256.9" r="2" fill="#098b79"><title>2026-12-03: 7 views</title></circle>
 <circle cx="724.0" cy="256.9" r="4" fill="#098b79" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g aria-label="Other projects">
+<path d="M60.0,278 L60.0,278.0 L111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,278.0 L366.5,278.0 L417.5,278.0 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,278.0 L672.9,272.0 L672.9,278Z" fill="url(#area-2)"/>
+<path d="M60.0,278.0 L111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,278.0 L366.5,278.0 L417.5,278.0 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,278.0 L672.9,272.0" fill="none" stroke="#b7791f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/>
+<circle cx="60.0" cy="278.0" r="2" fill="#b7791f"><title>2026-11-20: 0 views</title></circle>
+<circle cx="111.1" cy="278.0" r="2" fill="#b7791f"><title>2026-11-21: 0 views</title></circle>
+<circle cx="162.2" cy="278.0" r="2" fill="#b7791f"><title>2026-11-22: 0 views</title></circle>
+<circle cx="213.2" cy="278.0" r="2" fill="#b7791f"><title>2026-11-23: 0 views</title></circle>
+<circle cx="264.3" cy="278.0" r="2" fill="#b7791f"><title>2026-11-24: 0 views</title></circle>
+<circle cx="315.4" cy="278.0" r="2" fill="#b7791f"><title>2026-11-25: 0 views</title></circle>
+<circle cx="366.5" cy="278.0" r="2" fill="#b7791f"><title>2026-11-26: 0 views</title></circle>
+<circle cx="417.5" cy="278.0" r="2" fill="#b7791f"><title>2026-11-27: 0 views</title></circle>
+<circle cx="468.6" cy="278.0" r="2" fill="#b7791f"><title>2026-11-28: 0 views</title></circle>
+<circle cx="519.7" cy="278.0" r="2" fill="#b7791f"><title>2026-11-29: 0 views</title></circle>
+<circle cx="570.8" cy="278.0" r="2" fill="#b7791f"><title>2026-11-30: 0 views</title></circle>
+<circle cx="621.8" cy="278.0" r="2" fill="#b7791f"><title>2026-12-01: 0 views</title></circle>
+<circle cx="672.9" cy="272.0" r="2" fill="#b7791f"><title>2026-12-02: 2 views</title></circle>
+<circle cx="672.9" cy="272.0" r="4" fill="#b7791f" stroke="#ffffff" stroke-width="2"/>
 </g>
 <path d="M30 320H730" stroke="#e8edf4"/>
 <text x="30" y="341" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Missing days stay blank · current UTC day excluded</text>
