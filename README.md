@@ -141,7 +141,9 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 <summary><strong>Project analytics</strong></summary>
 
 <!-- ANALYTICS:START -->
-**7 projects** · **7 stars** · **0 forks** · **— views / — clones** (reported windows)
+**7 projects tracked** · **7 stars** · **0 forks** · **— views / — clones** (reported windows)
+
+<sub>Showing top 7 by views. Totals and chart cover all tracked projects; <a href="./data/traffic_history.json">full history</a> is retained for every project.</sub>
 
 | Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
 | --- | ---: | ---: | ---: | ---: |

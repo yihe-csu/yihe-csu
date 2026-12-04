@@ -9,6 +9,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from update_activity import REPOS as BASE_REPOS
 NOW = dt.datetime(2026, 12, 4, 10, 17, tzinfo=dt.timezone.utc)
 
 
@@ -26,6 +27,9 @@ class FixtureAPI:
     def get(self, path, *, traffic=False):
         if path in self.failures:
             raise RuntimeError(self.failures[path])
+        if path.startswith("/users/yihe-csu/repos?"):
+            return [{"name": name, "owner": {"login": "yihe-csu"}, "private": self.private, "fork": False}
+                    for name, _ in BASE_REPOS]
         if path.endswith("/traffic/views?per=day"):
             return globals()["traffic"]()
         if path.endswith("/traffic/clones?per=day"):
@@ -39,7 +43,7 @@ class FixtureAPI:
                 return [{"download_count": 11}]
             return [{"download_count": 2} for _ in range(100)]
         if path.count("/") == 3:
-            return {"private": self.private, "stargazers_count": 5, "forks_count": 2}
+            return {"id": 1, "private": self.private, "fork": False, "owner": {"login": "yihe-csu"}, "stargazers_count": 5, "forks_count": 2}
         raise AssertionError(f"Unexpected remote path: {path}")
 
 
@@ -159,7 +163,7 @@ class AnalyticsTests(unittest.TestCase):
 
     def test_missing_days_are_chart_gaps_not_zero(self):
         history = {"repositories": {name: {"category": cat, "daily": {"2026-12-03": {"views": 2, "views_observed_at": "2026-12-04T10:00:00Z"}}}
-                                    for name, cat in self.a.REPOS}}
+                                    for name, cat in BASE_REPOS}}
         series = self.r.category_series(history, NOW)
         self.assertEqual(series["Research software"][-1], 6)
         self.assertIsNone(series["Research software"][-2])
@@ -243,7 +247,7 @@ class AnalyticsTests(unittest.TestCase):
         for record in history["repositories"].values():
             self.a.merge_traffic(record, "views", partial, NOW)
         tomorrow = NOW + dt.timedelta(days=1)
-        failures = {f"/repos/yihe-csu/{name}/traffic/views?per=day": "HTTP 403" for name, _ in self.a.REPOS}
+        failures = {f"/repos/yihe-csu/{name}/traffic/views?per=day": "HTTP 403" for name, _ in BASE_REPOS}
         updated = self.a.collect(history, FixtureAPI(failures), tomorrow)
         series = self.r.category_series(updated, tomorrow)
         self.assertIsNone(series["Research software"][-1])
@@ -286,7 +290,7 @@ class AnalyticsTests(unittest.TestCase):
     def test_zero_baseline_is_not_misreported_as_missing_history(self):
         dates = [(NOW.date() - dt.timedelta(days=n)).isoformat() for n in range(1, 29)]
         history = {"repositories": {name: {"daily": {date: {"views": 0, "views_observed_at": "2026-12-04T10:00:00Z"} for date in dates}}
-                                    for name, _ in self.a.REPOS}}
+                                    for name, _ in BASE_REPOS}}
         block = self.r.render_block(history, NOW)
         self.assertIn("zero views", block)
         self.assertNotIn("awaits 28", block)
@@ -297,7 +301,8 @@ class AnalyticsTests(unittest.TestCase):
             "stEDGE": {"windows": {"views": {"count": 10}}},
             "GravityHUD": {"windows": {"views": {"count": 25}}},
             "AgentBar": {"windows": {"views": {"count": 0}}},
-            "CoProjNet": {"windows": {"views": {"count": 10}}}}}
+            "CoProjNet": {"windows": {"views": {"count": 10}}},
+            "AgentNotifier": {}, "CodexHUD": {}}}
         block = self.r.render_block(history, NOW)
         import re
         names = re.findall(r"^\| \[([^]]+)\]", block, re.M)
@@ -316,7 +321,7 @@ class AnalyticsTests(unittest.TestCase):
         import xml.etree.ElementTree as ET
         dates = {"2026-11-30": 2, "2026-12-01": 3, "2026-12-03": 0}
         history = {"repositories": {name: {"daily": {date: {"views": value, "views_observed_at": "2026-12-04T10:00:00Z"} for date, value in dates.items()}}
-                                    for name, category in self.a.REPOS if category == "Research software"}}
+                                    for name, category in BASE_REPOS if category == "Research software"}}
         root = ET.fromstring(self.r.render_chart(history, NOW))
         namespace = {"s": "http://www.w3.org/2000/svg"}
         group = next((g for g in root.findall("s:g", namespace) if g.get("aria-label") == "Research software"), None)
@@ -329,7 +334,7 @@ class AnalyticsTests(unittest.TestCase):
     def test_single_view_has_singular_accessible_point_label(self):
         import xml.etree.ElementTree as ET
         history = {"repositories": {name: {"daily": {"2026-12-03": {"views": int(name == "SAGE"), "views_observed_at": "2026-12-04T10:00:00Z"}}}
-                                    for name, category in self.a.REPOS if category == "Research software"}}
+                                    for name, category in BASE_REPOS if category == "Research software"}}
         root = ET.fromstring(self.r.render_chart(history, NOW))
         titles = [t.text for t in root.findall(".//{http://www.w3.org/2000/svg}circle/{http://www.w3.org/2000/svg}title")]
         self.assertIn("2026-12-03: 1 view", titles)

@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-labelledby="title desc">
 <title id="title">Repository traffic · daily views</title>
-<desc id="desc">Research software and developer tools over up to 28 complete UTC days. Leading unknown dates are omitted. Missing days remain gaps, not zero. Current UTC day excluded.</desc>
+<desc id="desc">All tracked public projects by category over up to 28 complete UTC days. Leading unknown dates are omitted. Missing days remain gaps, not zero. Current UTC day excluded.</desc>
 <defs>
 <linearGradient id="area-0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4361d9" stop-opacity="0.16"/><stop offset="100%" stop-color="#4361d9" stop-opacity="0.01"/></linearGradient>
 <linearGradient id="area-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#098b79" stop-opacity="0.16"/><stop offset="100%" stop-color="#098b79" stop-opacity="0.01"/></linearGradient>
+<linearGradient id="area-2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b7791f" stop-opacity="0.16"/><stop offset="100%" stop-color="#b7791f" stop-opacity="0.01"/></linearGradient>
 </defs>
 <rect x="0.5" y="0.5" width="759" height="357" rx="14" fill="#ffffff" stroke="#d8e0eb"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">

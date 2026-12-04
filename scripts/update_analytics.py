@@ -13,7 +13,8 @@ import time
 import urllib.error
 import urllib.request
 
-from update_activity import OWNER, REPOS, refresh_manifest
+from update_activity import OWNER, refresh_manifest
+from project_catalog import discover, owned_public_source, projects
 
 ROOT = Path(__file__).resolve().parent.parent
 START = "<!-- ANALYTICS:START -->"
@@ -33,8 +34,12 @@ class GitHubAPI:
         token = self.traffic_token if traffic else self.public_token
         if traffic and not token:
             raise APIError("traffic token not configured")
-        if not path.startswith(f"/repos/{OWNER}/") or ".." in path:
+        listing = re.fullmatch(rf"/users/{re.escape(OWNER)}/repos\?per_page=100&page=[1-9][0-9]*", path)
+        repository_path = re.fullmatch(rf"/repos/{re.escape(OWNER)}/[A-Za-z0-9_.-]+(?:/[^?#]*)?(?:\?[^#]*)?", path)
+        if not (listing or repository_path) or "/../" in path or "/./" in path:
             raise ValueError("Unexpected API path")
+        if listing and traffic:
+            raise ValueError("Discovery must use public metadata authentication")
         headers = {"Accept": "application/vnd.github+json", "User-Agent": "yihe-csu-profile-analytics",
                    "X-GitHub-Api-Version": "2022-11-28"}
         if token:
@@ -143,19 +148,37 @@ def collect(history, api, now):
     result = copy.deepcopy(history)
     result["updated_at"] = stamp(now)
     today = now.astimezone(dt.timezone.utc).date().isoformat()
-    # Configuration controls public output; never retain accidentally added repos.
-    result["repositories"] = {name: result["repositories"].get(name, {}) for name, _ in REPOS}
-    for name, category in REPOS:
-        record = result["repositories"][name]
-        record.update(category=category, errors={})
+    try:
+        cohort = discover(api)
+        result["discovery"] = {"observed_at": stamp(now), "error": None}
+    except (RuntimeError, ValueError, KeyError, TypeError) as exc:
+        cohort = projects(history)
+        if not cohort and "tracked_repositories" not in history:
+            raise APIError("Initial public repository discovery failed") from None
+        result["discovery"] = {"observed_at": history.get("discovery", {}).get("observed_at"),
+                               "attempted_at": stamp(now), "error": safe_error(exc)}
+    active_names = {name for name, _ in cohort}
+    # Old public history is an archive, not a display list: never truncate it to top N.
+    for name, record in result["repositories"].items():
+        if name not in active_names:
+            record["active"] = False
+    result["tracked_repositories"] = []
+    for name, category in cohort:
+        record = result["repositories"].setdefault(name, {})
+        previous_public_record = copy.deepcopy(record)
+        record.update(category=category, errors={}, active=True)
+        record.setdefault("first_seen", stamp(now))
+        result["tracked_repositories"].append(name)
         try:
             info = api.get(f"/repos/{OWNER}/{name}")
             if not isinstance(info, dict):
                 raise ValueError("Expected repository object")
-            if info.get("private") is not False:
-                # Drop cached records too if a tracked project becomes private.
-                result["repositories"][name] = {"category": category, "errors": {"repository": "not a public repository"}}
+            if not owned_public_source(info):
+                # Retain only earlier public observations, never collect private metrics.
+                record.update(active=False, errors={"repository": "not an owned public source repository"})
+                result["tracked_repositories"].remove(name)
                 continue
+            repository_id = count(info["id"])
             stars, forks = count(info["stargazers_count"]), count(info["forks_count"])
             record.setdefault("metadata", {}).update(stars=stars, forks=forks, observed_at=stamp(now))
             record.setdefault("snapshots", {}).setdefault(today, {}).update(stars=stars, forks=forks)
@@ -175,6 +198,17 @@ def collect(history, api, now):
                 merge_traffic(record, metric, payload, now)
             except (RuntimeError, ValueError, KeyError, TypeError) as exc:
                 record["errors"][metric] = safe_error(exc)
+        try:
+            # All-repositories traffic credentials can read a repository that changed
+            # visibility mid-run. Publish observations only after a public recheck.
+            final_info = api.get(f"/repos/{OWNER}/{name}")
+            if not owned_public_source(final_info) or count(final_info["id"]) != repository_id:
+                raise ValueError("Public repository eligibility changed")
+        except (RuntimeError, ValueError, KeyError, TypeError) as exc:
+            previous_public_record.update(category=category, active=False,
+                                          errors={"repository": "public eligibility recheck failed: " + safe_error(exc)})
+            result["repositories"][name] = previous_public_record
+            result["tracked_repositories"].remove(name)
     return result
 
 
@@ -215,8 +249,11 @@ def main():
     api = GitHubAPI(os.environ.get("GITHUB_TOKEN", ""), os.environ.get("GH_TRAFFIC_TOKEN", ""))
     history = run(ROOT, api, now, render_only=args.render_only)
     refresh_manifest()
-    failures = sum(bool(record.get("errors")) for record in history["repositories"].values())
-    print(f"Analytics: {len(history['repositories'])} repositories; {failures} with unavailable metrics.")
+    cohort = projects(history)
+    failures = sum(bool(history["repositories"][name].get("errors")) for name, _ in cohort)
+    print(f"Analytics: {len(cohort)} repositories tracked; {failures} with unavailable metrics; full history retained.")
+    if history.get("discovery", {}).get("error"):
+        print("::warning::Repository discovery failed; the last known public cohort was retained.")
     if not args.render_only and not api.traffic_token:
         print("::warning::GH_TRAFFIC_TOKEN is not configured; traffic remains unavailable.")
 
