@@ -4,6 +4,8 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 
 [Website](https://yihe-csu.github.io) ([中文](https://yihe-csu.github.io/zh.html)) · [ORCID](https://orcid.org/0009-0005-7430-428X) · [Email](mailto:yihe_csu@csu.edu.cn) · [Research](#research) · [Research software](#research-software) · [Full paper list](#publications-and-manuscripts)
 
+![Profile views](https://komarev.com/ghpvc/?username=yihe-csu&label=Profile+views&color=64748b&style=flat-square)
+
 > **Recent (2026):** **CoProjNet** [code](https://github.com/yihe-csu/CoProjNet), [six tutorials](https://coprojnet-tutorials.readthedocs.io/en/latest/) and [data](https://doi.org/10.6084/m9.figshare.35214241) released · **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD** & **CodexHUD**.
 
 ### Research
@@ -72,31 +74,6 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 <sub>Updated automatically via GitHub Actions · 2026-12-04 UTC</sub>
 <!-- ACTIVITY:END -->
 
-### Project analytics
-
-<!-- ANALYTICS:START -->
-**7 projects** · **7 stars** · **0 forks** · **— views / — clones** (reported windows)
-
-| Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
-| --- | ---: | ---: | ---: | ---: |
-| [CoProjNet](https://github.com/yihe-csu/CoProjNet) | 0 / 0 | 0 / 0 | 0 · 0 | 0 |
-| [SAGE](https://github.com/yihe-csu/SAGE) | 6 / 4 | 7 / 6 | 1 · 0 | 0 |
-| [stEDGE](https://github.com/yihe-csu/stEDGE) | 4 / 3 | 10 / 9 | 2 · 0 | 0 |
-| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | 5 / 1 | 31 / 23 | 1 · 0 | 0 |
-| [AgentBar](https://github.com/yihe-csu/AgentBar) | 3 / 2 | 42 / 27 | 1 · 0 | 3 |
-| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 35 / 2 | 111 / 58 | 1 · 0 | 2 |
-| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 15 / 3 | 96 / 55 | 1 · 0 | 2 |
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
-  <img src="./assets/analytics/traffic-light.svg" alt="Daily repository views by project category over the last 28 complete UTC days; gaps indicate missing data" width="760">
-</picture>
-
-<sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. Unique visitors/cloners are per repository/window, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
-
-<sub>Comparison awaits 28 complete UTC days of coverage. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T07:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
-<!-- ANALYTICS:END -->
-
 ### Publications and manuscripts
 
 <details>
@@ -159,3 +136,31 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 ### Collaboration
 
 I welcome discussions on interpretable spatial transcriptomics, neuronal projection prediction, RDMA load balancing and communication optimization for distributed training. Reach me at [yihe_csu@csu.edu.cn](mailto:yihe_csu@csu.edu.cn), visit my [academic website](https://yihe-csu.github.io), or explore my projects on [GitHub](https://github.com/yihe-csu).
+
+<details>
+<summary><strong>Project analytics</strong></summary>
+
+<!-- ANALYTICS:START -->
+**7 projects** · **7 stars** · **0 forks** · **— views / — clones** (reported windows)
+
+| Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
+| --- | ---: | ---: | ---: | ---: |
+| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 35 / 2 | 111 / 58 | 1 · 0 | 2 |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 15 / 3 | 96 / 55 | 1 · 0 | 2 |
+| [SAGE](https://github.com/yihe-csu/SAGE) | 6 / 4 | 7 / 6 | 1 · 0 | 0 |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | 5 / 1 | 31 / 23 | 1 · 0 | 0 |
+| [stEDGE](https://github.com/yihe-csu/stEDGE) | 4 / 3 | 10 / 9 | 2 · 0 | 0 |
+| [AgentBar](https://github.com/yihe-csu/AgentBar) | 3 / 2 | 42 / 27 | 1 · 0 | 3 |
+| [CoProjNet](https://github.com/yihe-csu/CoProjNet) | 0 / 0 | 0 / 0 | 0 · 0 | 0 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
+  <img src="./assets/analytics/traffic-light.svg" alt="Daily repository views by project category over the last 28 complete UTC days; gaps indicate missing data" width="760">
+</picture>
+
+<sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. Unique visitors/cloners are per repository/window, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
+
+<sub>Comparison awaits 28 complete UTC days of coverage. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T07:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
+<!-- ANALYTICS:END -->
+
+</details>

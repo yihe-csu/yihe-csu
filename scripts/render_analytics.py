@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import math
 from html import escape
 
 from update_activity import OWNER, REPOS
@@ -74,7 +75,10 @@ def render_block(history, now):
              f"**{total('views')} views / {total('clones')} clones** (reported windows)", "",
              "| Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |",
              "| --- | ---: | ---: | ---: | ---: |"]
-    for name, _ in REPOS:
+    ordered = sorted(REPOS, key=lambda item: (
+        get_metric(repos.get(item[0], {}), "views") is None,
+        -(get_metric(repos.get(item[0], {}), "views") or 0), item[0].casefold()))
+    for name, _ in ordered:
         record = repos.get(name, {})
         def cell(metric):
             value = get_metric(record, metric)
@@ -110,43 +114,81 @@ def render_block(history, now):
 
 
 def render_chart(history, now, *, dark=False):
-    bg, fg, grid = ("#0d1117", "#9198a1", "#30363d") if dark else ("#ffffff", "#59636e", "#d1d9e0")
-    colors = ["#58a6ff", "#3fb9a2"] if dark else ["#0969da", "#087f72"]
+    """Draw observed daily counts, preserving gaps and genuine zero values."""
+    bg, ink, muted, grid, border = (("#0d1117", "#e6edf3", "#9198a1", "#212b37", "#30363d")
+                                    if dark else ("#ffffff", "#1f2937", "#64748b", "#e8edf4", "#d8e0eb"))
+    colors = ["#79a9ff", "#47d4b5"] if dark else ["#4361d9", "#098b79"]
     series = category_series(history, now)
     known = [value for values in series.values() for value in values if value is not None]
-    maximum = max(max(known, default=0), 2)
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="226" viewBox="0 0 760 226" role="img" aria-labelledby="title desc">',
-             '<title id="title">Repository views · last 28 complete UTC days</title>',
-             '<desc id="desc">Research software and developer tools. Counts aggregate only dates with complete category coverage. Missing dates are gaps, not zero. Current UTC day excluded.</desc>',
-             f'<rect width="760" height="226" rx="8" fill="{bg}"/>',
-             f'<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="{fg}">',
-             '<text x="52" y="23" font-size="13" font-weight="600">Repository views · daily</text>']
-    for i, (category, values) in enumerate(series.items()):
+    first = min((i for values in series.values() for i, value in enumerate(values) if value is not None), default=0)
+    dates = [now.date() - dt.timedelta(days=offset) for offset in range(28, 0, -1)][first:]
+    series = {category: values[first:] for category, values in series.items()}
+    raw_step = max(max(known, default=0) / 5, 1)
+    scale = 10 ** math.floor(math.log10(raw_step))
+    step = next(factor * scale for factor in (1, 2, 5, 10) if factor * scale >= raw_step)
+    maximum = max(step, math.ceil(max(known, default=0) / step) * step)
+    left, right, top, bottom = 60, 724, 127, 278
+    font = '-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif'
+    date_range = f'{dates[0]:%d %b} – {dates[-1]:%d %b %Y}'
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-labelledby="title desc">',
+             '<title id="title">Repository traffic · daily views</title>',
+             '<desc id="desc">Research software and developer tools over up to 28 complete UTC days. Leading unknown dates are omitted. Missing days remain gaps, not zero. Current UTC day excluded.</desc>',
+             '<defs>']
+    for i, color in enumerate(colors):
+        parts.append(f'<linearGradient id="area-{i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="{color}" stop-opacity="0.16"/><stop offset="100%" stop-color="{color}" stop-opacity="0.01"/></linearGradient>')
+    parts += ['</defs>', f'<rect x="0.5" y="0.5" width="759" height="357" rx="14" fill="{bg}" stroke="{border}"/>',
+              f'<g font-family="{font}">',
+              f'<text x="30" y="34" fill="{ink}" font-size="20" font-weight="650" letter-spacing="-0.4">Repository traffic</text>',
+              f'<text x="30" y="56" fill="{muted}" font-size="12">Daily views · {date_range} · UTC</text>',
+              f'<text x="728" y="35" fill="{muted}" font-size="10" text-anchor="end" letter-spacing="1.4">{len(REPOS)} PROJECTS</text>']
+    for i, category in enumerate(series):
+        x = 30 if i == 0 else 266
         label = "Research software" if category == "Research software" else "Developer tools"
-        x = 439 if i == 0 else 605
-        parts += [f'<circle cx="{x}" cy="19" r="3" fill="{colors[i]}"/>', f'<text x="{x+9}" y="23">{label}</text>']
-    for fraction in (0, 0.5, 1):
-        y = 171 - fraction * 119
-        parts += [f'<path d="M52 {y:g}H736" stroke="{grid}" stroke-width="0.7"/>',
-                  f'<text x="43" y="{y+4:g}" text-anchor="end">{maximum*fraction:,.0f}</text>']
-    for offset in (0, 9, 18, 27):
-        date = now.date() - dt.timedelta(days=28-offset)
-        x = 52 + offset / 27 * 684
-        parts.append(f'<text x="{x:g}" y="191" text-anchor="middle">{date:%m/%d}</text>')
-    for color, values in zip(colors, series.values()):
-        connected = False
-        commands = []
+        projects = sum(cat == category for _, cat in REPOS)
+        dash = ' stroke-dasharray="5 4"' if i else ''
+        parts += [f'<path d="M{x} 84h24" stroke="{colors[i]}" stroke-width="2.8" stroke-linecap="round"{dash}/>',
+                  f'<text x="{x+34}" y="88" fill="{ink}" font-size="12">{label}</text>',
+                  f'<text x="{x+174}" y="88" fill="{muted}" font-size="11">{projects} projects</text>']
+    parts.append(f'<text x="{left}" y="114" fill="{muted}" font-size="9" letter-spacing="1.3">VIEWS</text>')
+    for tick in range(int(maximum / step) + 1):
+        value = tick * step
+        y = bottom - value / maximum * (bottom-top)
+        parts += [f'<path d="M{left} {y:.1f}H{right}" stroke="{grid}" stroke-width="1" stroke-dasharray="3 5"/>',
+                  f'<text x="{left-12}" y="{y+4:.1f}" fill="{muted}" font-size="11" text-anchor="end">{value:,.0f}</text>']
+    for i in sorted({round(n * (len(dates)-1) / 4) for n in range(5)}):
+        x = left + i / max(len(dates)-1, 1) * (right-left)
+        parts.append(f'<text x="{x:.1f}" y="300" fill="{muted}" font-size="11" text-anchor="middle">{dates[i]:%b %d}</text>')
+    parts.append('</g>')
+    for index, (category, values) in enumerate(series.items()):
+        color = colors[index]
+        segments, current = [], []
         for i, value in enumerate(values):
             if value is None:
-                connected = False
-                continue
-            x, y = 52 + i / 27 * 684, 171 - value / maximum * 119
-            commands.append(f'{"L" if connected else "M"}{x:.1f},{y:.1f}')
-            parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2" fill="{color}"/>')
-            connected = True
-        if commands:
-            parts.append(f'<path d="{" ".join(commands)}" fill="none" stroke="{color}" stroke-width="2"/>')
+                if current:
+                    segments.append(current)
+                    current = []
+            else:
+                current.append((left + i / max(len(dates)-1, 1) * (right-left), bottom - value / maximum * (bottom-top), i, value))
+        if current:
+            segments.append(current)
+        parts.append(f'<g aria-label="{escape(category)}">')
+        for segment in segments:
+            commands = " ".join(f'{"M" if j == 0 else "L"}{x:.1f},{y:.1f}' for j, (x, y, _, _) in enumerate(segment))
+            if len(segment) > 1:
+                area = f'M{segment[0][0]:.1f},{bottom} ' + " ".join(f'L{x:.1f},{y:.1f}' for x, y, _, _ in segment) + f' L{segment[-1][0]:.1f},{bottom}Z'
+                parts.append(f'<path d="{area}" fill="url(#area-{index})"/>')
+            dash = ' stroke-dasharray="5 4"' if index else ''
+            parts.append(f'<path d="{commands}" fill="none" stroke="{color}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"{dash}/>')
+            for x, y, i, value in segment:
+                unit = "view" if value == 1 else "views"
+                parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2" fill="{color}"><title>{dates[i].isoformat()}: {value:,} {unit}</title></circle>')
+        if segments:
+            x, y, _, _ = segments[-1][-1]
+            parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{color}" stroke="{bg}" stroke-width="2"/>')
+        parts.append('</g>')
     if not known:
-        parts.append('<text x="394" y="111" text-anchor="middle">Awaiting traffic data</text>')
-    parts += ['<text x="52" y="216">UTC · current day excluded · gaps = incomplete coverage</text>', '</g></svg>']
+        parts.append(f'<text x="392" y="207" fill="{muted}" font-family="{font}" font-size="13" text-anchor="middle">Awaiting traffic data</text>')
+    parts += [f'<path d="M30 320H730" stroke="{grid}"/>',
+              f'<text x="30" y="341" fill="{muted}" font-family="{font}" font-size="10">Missing days stay blank · current UTC day excluded</text>',
+              '</svg>']
     return "\n".join(parts) + "\n"
