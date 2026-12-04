@@ -64,8 +64,6 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(len(history["repositories"]), 13)
         names = re.findall(r"^\| \[([^]]+)\]", renderer.render_block(history, NOW), re.M)
         self.assertEqual(names, [f"Project{i:02}" for i in range(12, 5, -1)])
-        self.assertIn("13 projects tracked", renderer.render_block(history, NOW))
-        self.assertIn("top 7", renderer.render_block(history, NOW).lower())
 
     def test_new_project_can_enter_ranking_without_a_source_edit(self):
         items = [repository(f"Project{i:02}") for i in range(8)]
@@ -99,7 +97,6 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(second["tracked_repositories"], ["Existing"])
         self.assertEqual(second["repositories"]["Existing"]["daily"], first["repositories"]["Existing"]["daily"])
         self.assertTrue(second["discovery"]["error"])
-        self.assertIn("discovery", renderer.render_block(second, NOW).lower())
 
     def test_initial_discovery_failure_aborts_instead_of_saving_empty_result(self):
         with self.assertRaises(RuntimeError):

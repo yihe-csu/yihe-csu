@@ -23,14 +23,154 @@
       "sha256": "567873e86dfaa85df68ac4e7460e7b6734e104c44160c48193726c97a08d1ed5"
     },
     {
+      "path": "assets/analytics/card-1-dark.svg",
+      "bytes": 1809,
+      "sha256": "08cdf4f13df76ab372f949a654ef073f01d25a94ff9b0af0f69252d1e307219a"
+    },
+    {
+      "path": "assets/analytics/card-1-light.svg",
+      "bytes": 1809,
+      "sha256": "8ee9de8892fa1c55457222e856115af403085254b4c0a1ef617e34ba26c868ac"
+    },
+    {
+      "path": "assets/analytics/card-1-mobile-dark.svg",
+      "bytes": 1729,
+      "sha256": "74c814a846e05234fbc5a30cf65df7c1ac7c53b74158f9edde628ceaaf8abe15"
+    },
+    {
+      "path": "assets/analytics/card-1-mobile-light.svg",
+      "bytes": 1729,
+      "sha256": "6389c9052f5d7a36aa54737ba46a1e8f41198b2a2365fd404c1aad07748cf8d5"
+    },
+    {
+      "path": "assets/analytics/card-2-dark.svg",
+      "bytes": 1807,
+      "sha256": "d4ed4734fa9dd485adc609512f9c3516206e018bb2c5b9ac3223f716ca5c47b0"
+    },
+    {
+      "path": "assets/analytics/card-2-light.svg",
+      "bytes": 1807,
+      "sha256": "006d978984b4b7cdaecf5f40c7fb9fa86317fc06be081f2312d531a41d73278a"
+    },
+    {
+      "path": "assets/analytics/card-2-mobile-dark.svg",
+      "bytes": 1726,
+      "sha256": "c26239260bd022203674fb8aafe2ab136b84238b1c2867d5ef55b6d7e0be6119"
+    },
+    {
+      "path": "assets/analytics/card-2-mobile-light.svg",
+      "bytes": 1726,
+      "sha256": "317bc37fd3b257409e057f9b16523367a8c0d3f64753e2bf4129d2498a59c1e5"
+    },
+    {
+      "path": "assets/analytics/card-3-dark.svg",
+      "bytes": 1804,
+      "sha256": "33d7d75420872297a6961d8e23e6e35095909a564c126aaf16808c887f5dee8e"
+    },
+    {
+      "path": "assets/analytics/card-3-light.svg",
+      "bytes": 1804,
+      "sha256": "ee37c24891befa5b07db1512902c35f29b5d52950cc347db1f2d3963457341e0"
+    },
+    {
+      "path": "assets/analytics/card-3-mobile-dark.svg",
+      "bytes": 1724,
+      "sha256": "eb46a2f76d1c2f3cca355455669d8e648e93ba14f6f72cfeb9989acf5706286a"
+    },
+    {
+      "path": "assets/analytics/card-3-mobile-light.svg",
+      "bytes": 1724,
+      "sha256": "16dba1d7a81ee52163fefa27fd688b1bcafc3867fe950f8b22085d5b35e425ea"
+    },
+    {
+      "path": "assets/analytics/card-4-dark.svg",
+      "bytes": 1806,
+      "sha256": "9eafb6862684db1c087876a22f74904bb7d429e64e842e2615f13bacffbba757"
+    },
+    {
+      "path": "assets/analytics/card-4-light.svg",
+      "bytes": 1806,
+      "sha256": "241b0c54088e0617b5522862e6ff41ac531d6810175fc50ad03929bb895bb4b1"
+    },
+    {
+      "path": "assets/analytics/card-4-mobile-dark.svg",
+      "bytes": 1726,
+      "sha256": "87ca35cedd26dd796bd18a534ba77abd48c3a301edb0e6fc1ec7d674e0550544"
+    },
+    {
+      "path": "assets/analytics/card-4-mobile-light.svg",
+      "bytes": 1726,
+      "sha256": "4f313a4d49d0ecebe08b58d59dd066fd1d80379874fb7ac57a1c037176e743c3"
+    },
+    {
+      "path": "assets/analytics/card-5-dark.svg",
+      "bytes": 1804,
+      "sha256": "0e6af02f3236208b3ddf79a05f382536d18a8d0c27b9f51c4206b5a5c443ed6c"
+    },
+    {
+      "path": "assets/analytics/card-5-light.svg",
+      "bytes": 1804,
+      "sha256": "7c43c1e61b01175d9d2362eaefe6783ba70c243311c2a241f80907d5f428eee9"
+    },
+    {
+      "path": "assets/analytics/card-5-mobile-dark.svg",
+      "bytes": 1724,
+      "sha256": "a43e4142ef33c30e82b0c9626260f443661f5bc16f614b8799ebe38fcc45d3df"
+    },
+    {
+      "path": "assets/analytics/card-5-mobile-light.svg",
+      "bytes": 1724,
+      "sha256": "301721e338a2d88615e8cb23d277f2a60db3a3f6580d73b31304aa0b0b5cc69f"
+    },
+    {
+      "path": "assets/analytics/card-6-dark.svg",
+      "bytes": 1804,
+      "sha256": "a5273afbf560ff967e7f6c5860197e3677335c0bfb42d992aa2e5b6ec85e3774"
+    },
+    {
+      "path": "assets/analytics/card-6-light.svg",
+      "bytes": 1804,
+      "sha256": "6b6c47dd0bda3b5590a83d8f49089366eed3eeb15ae31268cc304e5e46f43ed2"
+    },
+    {
+      "path": "assets/analytics/card-6-mobile-dark.svg",
+      "bytes": 1724,
+      "sha256": "243044d2eb62664a002b55abcba4c98abe75c80dfb0261c87eb2e0ab54053df5"
+    },
+    {
+      "path": "assets/analytics/card-6-mobile-light.svg",
+      "bytes": 1724,
+      "sha256": "be6c813ff12e259ab90b4ea428baa089c6d3a772516d69c26de1bc71e153a350"
+    },
+    {
+      "path": "assets/analytics/card-7-dark.svg",
+      "bytes": 1804,
+      "sha256": "d6ffb19b4d0692aa7194a5be6cee0908b5409de11eab894c0152e9cdef9e42b9"
+    },
+    {
+      "path": "assets/analytics/card-7-light.svg",
+      "bytes": 1804,
+      "sha256": "2ce893606df2fca805d9a368fbf35f31aa6e826e1f0344a2b924307b45218653"
+    },
+    {
+      "path": "assets/analytics/card-7-mobile-dark.svg",
+      "bytes": 1724,
+      "sha256": "6ba31fc3ed681e45e17c8dd15a9d44e9b401bb57387d1c47aa318dd2fa6cc027"
+    },
+    {
+      "path": "assets/analytics/card-7-mobile-light.svg",
+      "bytes": 1724,
+      "sha256": "1b8d00e33e73a5c42cc1d40f7fdf984c57c469f06ace99354d85151c6cc6e541"
+    },
+    {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 17666,
-      "sha256": "bd4ebae227eb1181914d3b104146c856ae58e1417046948f87fe8505d8779185"
+      "bytes": 20287,
+      "sha256": "f100342c088a9368ef9a642adfc79c622bbb59cafd7540b4fc5fab2488ae4a66"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 17666,
-      "sha256": "2857a4f6fa83159288c6f79f645cb816d39d0f64340fc1fdd776b4ca877c810f"
+      "bytes": 20287,
+      "sha256": "a22fc62739554a9cc62d0cf51090a3ab83e9efe7a17eaa400d18f4165aa949a1"
     },
     {
       "path": "assets/header-dark.svg",
@@ -84,18 +224,23 @@
     },
     {
       "path": "docs/analytics.md",
-      "bytes": 10781,
-      "sha256": "f622642e48b1cdf550bbf9f775e1e1c738680172876ac00a851c8fc60c5d3c5c"
+      "bytes": 13332,
+      "sha256": "9a6b2b37ea3ca07d1c0fedc25b97f5443a239d1db6d384b5c336c84e5776689b"
     },
     {
       "path": "EDITING.md",
-      "bytes": 2969,
-      "sha256": "297dd892238504db1d68896ff3b2383a878ba07d0b563d1bed49fa8a15cd3730"
+      "bytes": 3553,
+      "sha256": "10c5214508a714dabcfb0e8d238206060573902e98450c326b988b278a6fb8d3"
     },
     {
       "path": "README.md",
-      "bytes": 13106,
-      "sha256": "3585d25200d942b33b03af9939478f6930b26d1c6ec6e8aa2c6a1383793992ab"
+      "bytes": 15109,
+      "sha256": "5db374636c60007914ce3c720bfce63068c6ca62b5e9043b80e6f26ace9adfde"
+    },
+    {
+      "path": "scripts/analytics_style.py",
+      "bytes": 675,
+      "sha256": "8e0f7340345fd279267832a75cc80034077dd31cd433ee4a9be1b56029cd87ee"
     },
     {
       "path": "scripts/project_catalog.py",
@@ -104,8 +249,18 @@
     },
     {
       "path": "scripts/render_analytics.py",
-      "bytes": 12428,
-      "sha256": "921d6f377519fc7a80cf43d7c52a8f55e8fccd6210aafe4a24d98c72e083a2c9"
+      "bytes": 10192,
+      "sha256": "70d98b4b43cf82988997a4907d2f067fd496c83582ad7080f4460787ccfda48b"
+    },
+    {
+      "path": "scripts/render_metric_cards.py",
+      "bytes": 3604,
+      "sha256": "4e02c15e92e7bb70772cb0a670eff5bed7c9324d7e869b5d275a1671a88c3490"
+    },
+    {
+      "path": "scripts/smooth_curve.py",
+      "bytes": 1552,
+      "sha256": "929b0be93d0054fa1fccb559afebdd486932e4985c8838bc9f4800845fab705c"
     },
     {
       "path": "scripts/update_activity.py",
@@ -114,23 +269,28 @@
     },
     {
       "path": "scripts/update_analytics.py",
-      "bytes": 12569,
-      "sha256": "27912b7af45a929c1a791dd63450b67fe49a3a5830c916bdd593a2e5b1257c70"
+      "bytes": 12641,
+      "sha256": "f7d358a7d684518678fe64a3252679929c594ca73ad3cc3562804fd866c33e65"
     },
     {
       "path": "tests/test_analytics.py",
-      "bytes": 19037,
-      "sha256": "01a9a996c9fb44fbfe3cdb34dcf4a9a34b5f29af2948930b03c149fb56de8532"
+      "bytes": 18120,
+      "sha256": "1d64a191f296c391763cde1acb51c17fa9d62d47cf8a5a281c5f3d397ab5382f"
     },
     {
       "path": "tests/test_clone_chart.py",
-      "bytes": 3974,
-      "sha256": "c10aeb9bb04293d5a269648238ccfad95c9739379ed758578ecb170e8ad6f976"
+      "bytes": 3348,
+      "sha256": "4e78b3e6957592875c79bba55d079e9bdecb9f6a64f761c4b5b6b54bfc41f441"
     },
     {
       "path": "tests/test_discovery.py",
-      "bytes": 11379,
-      "sha256": "bf5bcc181a037fd717b93668b6167fcac8077c448ee1c52c87e010400780a22c"
+      "bytes": 11142,
+      "sha256": "129944169de8256ce2513375e5ac245299b10961260d659be54f4edbfb763337"
+    },
+    {
+      "path": "tests/test_widgets.py",
+      "bytes": 5984,
+      "sha256": "0cd212f76045b99c14f770182247876c9345a64cb4285f285aeb364a55f58aef"
     }
   ]
 }

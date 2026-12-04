@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="164" viewBox="0 0 260 164" role="img" aria-labelledby="title">
+<title id="title">Clones 42 / 27; Views 3 / 2; Stars 1; Forks 0; Downloads 3</title>
+<rect x="0.5" y="0.5" width="259" height="163" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="128" height="80" rx="9" fill="#ff1179" opacity="0.055"/>
+<rect x="1" y="14" width="3" height="136" rx="1.5" fill="#ff1179"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<path d="M16 82H244" stroke="#212b37"/>
+<text x="16" y="17" fill="#9198a1" font-size="12" letter-spacing="0.5">CLONES</text>
+<text x="16" y="44" fill="#ff1179" font-size="26.0" font-weight="650">42</text>
+<text x="16" y="59" fill="#9198a1" font-size="12">27 cloners</text>
+<rect id="clone-track" x="16" y="67" width="104" height="4" rx="2" fill="#161f2a"/>
+<rect id="clone-bar" x="16" y="67" width="39.351" height="4" rx="2" fill="#ff1179"/>
+<text x="146" y="17" fill="#9198a1" font-size="12" letter-spacing="0.5">VIEWS</text>
+<text x="146" y="44" fill="#e6edf3" font-size="26.0" font-weight="650">3</text>
+<text x="146" y="59" fill="#9198a1" font-size="12">2 visitors</text>
+<text x="16" y="101" fill="#9198a1" font-size="12" letter-spacing="0.5">STARS / FORKS</text>
+<text x="16" y="128" fill="#e6edf3" font-size="26.0" font-weight="650">1 / 0</text>
+<text x="146" y="101" fill="#9198a1" font-size="12" letter-spacing="0.5">DOWNLOADS</text>
+<text x="146" y="128" fill="#e6edf3" font-size="26.0" font-weight="650">3</text>
+<rect x="181" y="144" width="68" height="14" rx="7" fill="#352b16"/>
+<text x="215" y="154" text-anchor="middle" fill="#f1c66b" font-size="10">stale</text>
+</g></svg>
