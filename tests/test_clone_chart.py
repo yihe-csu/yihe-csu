@@ -8,9 +8,42 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import render_analytics as renderer
 from test_analytics import NOW
+import datetime as dt
 
 
 class CloneChartTests(unittest.TestCase):
+    def test_visible_range_is_seven_complete_dates_without_limiting_totals(self):
+        daily={(NOW.date()-dt.timedelta(days=i)).isoformat():{'clones':i,'clones_observed_at':NOW.isoformat()} for i in range(9)}
+        history={'repositories':{'One':{'daily':daily}}}
+        self.assertEqual(renderer.repository_series(history,NOW)['One'],[7,6,5,4,3,2,1])
+        self.assertEqual(renderer.get_metric(history['repositories']['One'],'clones'),sum(range(9)))
+        chart=renderer.render_chart(history,NOW)
+        self.assertIn('27 Nov – 03 Dec 2026',chart)
+        self.assertNotIn('2026-12-04:',chart)
+        self.assertNotIn('2026-11-26:',chart)
+
+    def test_legend_latest_day_values_distinguish_zero_and_missing(self):
+        history={'repositories':{
+            'Zero':{'daily':{'2026-12-03':{'clones':0,'clones_observed_at':NOW.isoformat()}}},
+            'Gap':{'daily':{'2026-12-02':{'clones':39,'clones_observed_at':NOW.isoformat()}}}}}
+        ns={'s':'http://www.w3.org/2000/svg'}
+        root=ET.fromstring(renderer.render_chart(history,NOW))
+        legends={g.find('s:title',ns).text:g for g in root.findall('.//s:g',ns) if g.find('s:title',ns) is not None}
+        for name,value in [('Zero','0'),('Gap','—')]:
+            self.assertEqual(legends[name].find('s:text[@text-anchor="end"]',ns).text,value)
+        self.assertIn('Latest day · Dec 03',' '.join(root.itertext()))
+
+    def test_daily_title_visible_samples_and_larger_plot_area(self):
+        history={'repositories':{'One':{'daily':{'2026-12-03':{'clones':1,'clones_observed_at':NOW.isoformat()}}}}}
+        root=ET.fromstring(renderer.render_chart(history,NOW))
+        ns={'s':'http://www.w3.org/2000/svg'}
+        self.assertIn('Daily clones',' '.join(root.itertext()))
+        ys=[float(m[1]) for p in root.findall('.//s:path',ns) if (m:=re.match(r'M[\d.]+ ([\d.]+)H',p.get('d','')))]
+        self.assertGreater((max(ys)-min(ys))/float(root.get('height')),.58)
+        samples=[c for c in root.findall('.//s:circle',ns) if c.find('s:title',ns) is not None]
+        self.assertTrue(samples)
+        self.assertTrue(all(float(c.get('r'))>=2.5 for c in samples))
+
     def test_table_and_chart_share_clone_top_seven_even_when_views_disagree(self):
         history = {"repositories": {f"Repo{i}": {
             "windows": {"clones": {"count": i}, "views": {"count": 100-i}},

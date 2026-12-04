@@ -10,7 +10,8 @@
 - `assets/logos/`：两张项目表的官方 logo；科研项目保留横向字标，工具图标以48px展示。来源与缩略规则见`docs/project-logos.md`；新增项目时同步维护图片、表格和文件清单。
 - `scripts/update_activity.py`：从GitHub读取仓库活动；没有Release时显示默认分支，不虚构版本号。
 - `scripts/update_analytics.py`：采集项目级统计并按日期覆盖历史；`render_analytics.py`生成原生数字表格、克隆量细条及浅色/深色趋势图。统计区只保留榜单与图表，指标说明放在文档。
-- 文末`Project analytics`默认折叠；自动采集本人全部公开非Fork仓库，表格与图表共用历史累计Clones降序前7名。图中每条线仍是近期每日克隆次数，图表的28天范围不限制总表的累计范围；未上榜项目继续采集和保存历史。
+- 文末`Project analytics`默认折叠；自动采集本人全部公开非Fork仓库，表格与图表共用历史累计Clones降序前7名。`Daily clones`图展示最近7个完整UTC日期的每日克隆次数，范围不限制累计总表或历史保存；未上榜项目继续采集和保存历史。
+- 图例数值对应右上角`Latest day`日期；缺失或未确认显示破折号，不用较早一天代替。七色实线与PCHIP保持，真实每日采样点更醒目，横轴标出全部7天。可在`render_analytics.py`的`TREND_DAYS`调整显示范围。
 - 榜单展示历史累计Clones、Views及当前Stars、Downloads。流量按已保存每日记录求和，同日期覆盖，不叠加API窗口或独立人数；最新已观测的当日部分数据也计入，API修订可使总数调整。Cloners/visitors/Forks仍保存但不展示。未知指标为破折号，已知零值为0，缺失日期不补零。
 - `Recorded traffic totals · since 日期`标记当前在跟踪项目的最早已保存流量日期，不代表每个项目都有相同起点或已恢复建仓以来的全部历史。起点之前不可恢复的数据不作估算。
 - `render_bar_assets`生成7个排名的浅深色细条，共14个固定路径，每次全部刷新。Clones单元格左对齐，让各条形起点固定；长度与累计榜首成比例，零值不画长度。
