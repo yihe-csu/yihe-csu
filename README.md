@@ -152,7 +152,7 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 | [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **39** | 39 | 1 | 0 |
 | [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **33** | 3 | 1 | 0 |
 | [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-6-dark.svg"><img src="./assets/analytics/clones-6-light.svg" width="48" height="4" alt=""></picture> **31** | 5 | 1 | 0 |
-| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **22** | 0 | 1 | 0 |
+| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **24** | 0 | 1 | 0 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
