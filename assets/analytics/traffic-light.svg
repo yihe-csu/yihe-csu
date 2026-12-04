@@ -1,98 +1,184 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-labelledby="title desc">
-<title id="title">Repository traffic · daily views</title>
-<desc id="desc">All tracked public projects by category over up to 28 complete UTC days. Leading unknown dates are omitted. Missing days remain gaps, not zero. Current UTC day excluded.</desc>
-<defs>
-<linearGradient id="area-0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4361d9" stop-opacity="0.16"/><stop offset="100%" stop-color="#4361d9" stop-opacity="0.01"/></linearGradient>
-<linearGradient id="area-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#098b79" stop-opacity="0.16"/><stop offset="100%" stop-color="#098b79" stop-opacity="0.01"/></linearGradient>
-<linearGradient id="area-2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b7791f" stop-opacity="0.16"/><stop offset="100%" stop-color="#b7791f" stop-opacity="0.01"/></linearGradient>
-</defs>
-<rect x="0.5" y="0.5" width="759" height="357" rx="14" fill="#ffffff" stroke="#d8e0eb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="382" viewBox="0 0 760 382" role="img" aria-labelledby="title desc">
+<title id="title">Repository clones · top repositories</title>
+<desc id="desc">Individual daily clone counts for the current highest-ranked repositories over up to 28 complete UTC days. Each curve is one repository. Leading unknown dates are omitted. Missing days remain gaps, not zero. Current UTC day excluded.</desc>
+<rect x="0.5" y="0.5" width="759" height="381" rx="14" fill="#ffffff" stroke="#d8e0eb"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
-<text x="30" y="34" fill="#1f2937" font-size="20" font-weight="650" letter-spacing="-0.4">Repository traffic</text>
-<text x="30" y="56" fill="#64748b" font-size="12">Daily views · 20 Nov – 03 Dec 2026 · UTC</text>
-<text x="728" y="35" fill="#64748b" font-size="10" text-anchor="end" letter-spacing="1.4">13 PROJECTS</text>
-<path d="M30 84h24" stroke="#4361d9" stroke-width="2.8" stroke-linecap="round"/>
-<text x="64" y="88" fill="#1f2937" font-size="12">Research software</text>
-<text x="204" y="88" fill="#64748b" font-size="11">7 projects</text>
-<path d="M266 84h24" stroke="#098b79" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="5 4"/>
-<text x="300" y="88" fill="#1f2937" font-size="12">Developer tools</text>
-<text x="440" y="88" fill="#64748b" font-size="11">4 projects</text>
-<path d="M502 84h24" stroke="#b7791f" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="2 4"/>
-<text x="536" y="88" fill="#1f2937" font-size="12">Other projects</text>
-<text x="676" y="88" fill="#64748b" font-size="11">2 projects</text>
-<text x="60" y="114" fill="#64748b" font-size="9" letter-spacing="1.3">VIEWS</text>
-<path d="M60 278.0H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="48" y="282.0" fill="#64748b" font-size="11" text-anchor="end">0</text>
-<path d="M60 247.8H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="48" y="251.8" fill="#64748b" font-size="11" text-anchor="end">10</text>
-<path d="M60 217.6H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="48" y="221.6" fill="#64748b" font-size="11" text-anchor="end">20</text>
-<path d="M60 187.4H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="48" y="191.4" fill="#64748b" font-size="11" text-anchor="end">30</text>
-<path d="M60 157.2H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="48" y="161.2" fill="#64748b" font-size="11" text-anchor="end">40</text>
-<path d="M60 127.0H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
-<text x="48" y="131.0" fill="#64748b" font-size="11" text-anchor="end">50</text>
-<text x="60.0" y="300" fill="#64748b" font-size="11" text-anchor="middle">Nov 20</text>
-<text x="213.2" y="300" fill="#64748b" font-size="11" text-anchor="middle">Nov 23</text>
-<text x="366.5" y="300" fill="#64748b" font-size="11" text-anchor="middle">Nov 26</text>
-<text x="570.8" y="300" fill="#64748b" font-size="11" text-anchor="middle">Nov 30</text>
-<text x="724.0" y="300" fill="#64748b" font-size="11" text-anchor="middle">Dec 03</text>
+<text x="30" y="34" fill="#1f2937" font-size="20" font-weight="650" letter-spacing="-0.4">Repository clones</text>
+<text x="30" y="56" fill="#64748b" font-size="12">Daily clones · 19 Nov – 03 Dec 2026 · UTC</text>
+<text x="728" y="35" fill="#64748b" font-size="10" text-anchor="end" letter-spacing="1.2">TOP 7 · 13 TRACKED</text>
+<g><title>GravityHUD</title>
+<defs><clipPath id="legend-0"><rect x="60" y="71" width="140" height="20"/></clipPath></defs>
+<path d="M30 84h22" stroke="#4361d9" stroke-width="2.5" stroke-linecap="round"/>
+<text x="60" y="88" fill="#1f2937" font-size="11" clip-path="url(#legend-0)">GravityHUD</text></g>
+<g><title>CodexHUD</title>
+<defs><clipPath id="legend-1"><rect x="240" y="71" width="140" height="20"/></clipPath></defs>
+<path d="M210 84h22" stroke="#098b79" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="240" y="88" fill="#1f2937" font-size="11" clip-path="url(#legend-1)">CodexHUD</text></g>
+<g><title>AgentBar</title>
+<defs><clipPath id="legend-2"><rect x="420" y="71" width="140" height="20"/></clipPath></defs>
+<path d="M390 84h22" stroke="#c66b16" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="420" y="88" fill="#1f2937" font-size="11" clip-path="url(#legend-2)">AgentBar</text></g>
+<g><title>CoProjNet_Tutorials</title>
+<defs><clipPath id="legend-3"><rect x="600" y="71" width="140" height="20"/></clipPath></defs>
+<path d="M570 84h22" stroke="#a94eb4" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 3 2 3"/>
+<text x="600" y="88" fill="#1f2937" font-size="11" clip-path="url(#legend-3)">CoProjNet_Tutorials</text></g>
+<g><title>yihe-csu</title>
+<defs><clipPath id="legend-4"><rect x="60" y="95" width="140" height="20"/></clipPath></defs>
+<path d="M30 108h22" stroke="#d64f67" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="60" y="112" fill="#1f2937" font-size="11" clip-path="url(#legend-4)">yihe-csu</text></g>
+<g><title>AgentNotifier</title>
+<defs><clipPath id="legend-5"><rect x="240" y="95" width="140" height="20"/></clipPath></defs>
+<path d="M210 108h22" stroke="#2e8da8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 3"/>
+<text x="240" y="112" fill="#1f2937" font-size="11" clip-path="url(#legend-5)">AgentNotifier</text></g>
+<g><title>yihe-csu.github.io</title>
+<defs><clipPath id="legend-6"><rect x="420" y="95" width="140" height="20"/></clipPath></defs>
+<path d="M390 108h22" stroke="#68748a" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 4"/>
+<text x="420" y="112" fill="#1f2937" font-size="11" clip-path="url(#legend-6)">yihe-csu.github.io</text></g>
+<text x="60" y="138" fill="#64748b" font-size="9" letter-spacing="1.3">CLONES</text>
+<path d="M60 302.0H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="48" y="306.0" fill="#64748b" font-size="11" text-anchor="end">0</text>
+<path d="M60 271.8H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="48" y="275.8" fill="#64748b" font-size="11" text-anchor="end">20</text>
+<path d="M60 241.6H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="48" y="245.6" fill="#64748b" font-size="11" text-anchor="end">40</text>
+<path d="M60 211.4H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="48" y="215.4" fill="#64748b" font-size="11" text-anchor="end">60</text>
+<path d="M60 181.2H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="48" y="185.2" fill="#64748b" font-size="11" text-anchor="end">80</text>
+<path d="M60 151.0H724" stroke="#e8edf4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="48" y="155.0" fill="#64748b" font-size="11" text-anchor="end">100</text>
+<text x="60.0" y="324" fill="#64748b" font-size="11" text-anchor="middle">Nov 19</text>
+<text x="249.7" y="324" fill="#64748b" font-size="11" text-anchor="middle">Nov 23</text>
+<text x="392.0" y="324" fill="#64748b" font-size="11" text-anchor="middle">Nov 26</text>
+<text x="534.3" y="324" fill="#64748b" font-size="11" text-anchor="middle">Nov 29</text>
+<text x="724.0" y="324" fill="#64748b" font-size="11" text-anchor="middle">Dec 03</text>
 </g>
-<g aria-label="Research software">
-<path d="M111.1,278 L111.1,275.0 L162.2,278.0 L213.2,275.0 L264.3,275.0 L315.4,275.0 L366.5,278.0 L417.5,268.9 L468.6,278.0 L519.7,275.0 L570.8,278.0 L621.8,275.0 L672.9,278.0 L672.9,278Z" fill="url(#area-0)"/>
-<path d="M111.1,275.0 L162.2,278.0 L213.2,275.0 L264.3,275.0 L315.4,275.0 L366.5,278.0 L417.5,268.9 L468.6,278.0 L519.7,275.0 L570.8,278.0 L621.8,275.0 L672.9,278.0" fill="none" stroke="#4361d9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="111.1" cy="275.0" r="2" fill="#4361d9"><title>2026-11-21: 1 view</title></circle>
-<circle cx="162.2" cy="278.0" r="2" fill="#4361d9"><title>2026-11-22: 0 views</title></circle>
-<circle cx="213.2" cy="275.0" r="2" fill="#4361d9"><title>2026-11-23: 1 view</title></circle>
-<circle cx="264.3" cy="275.0" r="2" fill="#4361d9"><title>2026-11-24: 1 view</title></circle>
-<circle cx="315.4" cy="275.0" r="2" fill="#4361d9"><title>2026-11-25: 1 view</title></circle>
-<circle cx="366.5" cy="278.0" r="2" fill="#4361d9"><title>2026-11-26: 0 views</title></circle>
-<circle cx="417.5" cy="268.9" r="2" fill="#4361d9"><title>2026-11-27: 3 views</title></circle>
-<circle cx="468.6" cy="278.0" r="2" fill="#4361d9"><title>2026-11-28: 0 views</title></circle>
-<circle cx="519.7" cy="275.0" r="2" fill="#4361d9"><title>2026-11-29: 1 view</title></circle>
-<circle cx="570.8" cy="278.0" r="2" fill="#4361d9"><title>2026-11-30: 0 views</title></circle>
-<circle cx="621.8" cy="275.0" r="2" fill="#4361d9"><title>2026-12-01: 1 view</title></circle>
-<circle cx="672.9" cy="278.0" r="2" fill="#4361d9"><title>2026-12-02: 0 views</title></circle>
-<circle cx="672.9" cy="278.0" r="4" fill="#4361d9" stroke="#ffffff" stroke-width="2"/>
+<g aria-label="GravityHUD">
+<path d="M107.4,302.0 L154.9,302.0 L202.3,302.0 L249.7,302.0 L297.1,302.0 L344.6,302.0 L392.0,302.0 L439.4,302.0 L486.9,302.0 L534.3,302.0 L581.7,302.0 L629.1,151.0 L676.6,285.4 L724.0,302.0" fill="none" stroke="#4361d9" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="107.4" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="154.9" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="202.3" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="249.7" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="297.1" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="344.6" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="392.0" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="439.4" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="486.9" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="534.3" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="581.7" cy="302.0" r="1.7" fill="#4361d9"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="629.1" cy="151.0" r="1.7" fill="#4361d9"><title>2026-12-01: 100 clones</title></circle>
+<circle cx="676.6" cy="285.4" r="1.7" fill="#4361d9"><title>2026-12-02: 11 clones</title></circle>
+<circle cx="724.0" cy="302.0" r="1.7" fill="#4361d9"><title>2026-12-03: 0 clones</title></circle>
+<circle cx="724.0" cy="302.0" r="4" fill="#4361d9" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g aria-label="AI developer tool">
-<path d="M60.0,278 L60.0,278.0 L111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,278.0 L366.5,278.0 L417.5,278.0 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,148.1 L672.9,253.8 L724.0,256.9 L724.0,278Z" fill="url(#area-1)"/>
-<path d="M60.0,278.0 L111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,278.0 L366.5,278.0 L417.5,278.0 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,148.1 L672.9,253.8 L724.0,256.9" fill="none" stroke="#098b79" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
-<circle cx="60.0" cy="278.0" r="2" fill="#098b79"><title>2026-11-20: 0 views</title></circle>
-<circle cx="111.1" cy="278.0" r="2" fill="#098b79"><title>2026-11-21: 0 views</title></circle>
-<circle cx="162.2" cy="278.0" r="2" fill="#098b79"><title>2026-11-22: 0 views</title></circle>
-<circle cx="213.2" cy="278.0" r="2" fill="#098b79"><title>2026-11-23: 0 views</title></circle>
-<circle cx="264.3" cy="278.0" r="2" fill="#098b79"><title>2026-11-24: 0 views</title></circle>
-<circle cx="315.4" cy="278.0" r="2" fill="#098b79"><title>2026-11-25: 0 views</title></circle>
-<circle cx="366.5" cy="278.0" r="2" fill="#098b79"><title>2026-11-26: 0 views</title></circle>
-<circle cx="417.5" cy="278.0" r="2" fill="#098b79"><title>2026-11-27: 0 views</title></circle>
-<circle cx="468.6" cy="278.0" r="2" fill="#098b79"><title>2026-11-28: 0 views</title></circle>
-<circle cx="519.7" cy="278.0" r="2" fill="#098b79"><title>2026-11-29: 0 views</title></circle>
-<circle cx="570.8" cy="278.0" r="2" fill="#098b79"><title>2026-11-30: 0 views</title></circle>
-<circle cx="621.8" cy="148.1" r="2" fill="#098b79"><title>2026-12-01: 43 views</title></circle>
-<circle cx="672.9" cy="253.8" r="2" fill="#098b79"><title>2026-12-02: 8 views</title></circle>
-<circle cx="724.0" cy="256.9" r="2" fill="#098b79"><title>2026-12-03: 7 views</title></circle>
-<circle cx="724.0" cy="256.9" r="4" fill="#098b79" stroke="#ffffff" stroke-width="2"/>
+<g aria-label="CodexHUD">
+<path d="M107.4,302.0 L154.9,302.0 L202.3,302.0 L249.7,302.0 L297.1,302.0 L344.6,302.0 L392.0,302.0 L439.4,302.0 L486.9,302.0 L534.3,302.0 L581.7,302.0 L629.1,256.7 L676.6,258.2 L724.0,246.1" fill="none" stroke="#098b79" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 3"/>
+<circle cx="107.4" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="154.9" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="202.3" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="249.7" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="297.1" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="344.6" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="392.0" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="439.4" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="486.9" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="534.3" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="581.7" cy="302.0" r="1.7" fill="#098b79"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="629.1" cy="256.7" r="1.7" fill="#098b79"><title>2026-12-01: 30 clones</title></circle>
+<circle cx="676.6" cy="258.2" r="1.7" fill="#098b79"><title>2026-12-02: 29 clones</title></circle>
+<circle cx="724.0" cy="246.1" r="1.7" fill="#098b79"><title>2026-12-03: 37 clones</title></circle>
+<circle cx="724.0" cy="246.1" r="4" fill="#098b79" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g aria-label="Other projects">
-<path d="M60.0,278 L60.0,278.0 L111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,278.0 L366.5,278.0 L417.5,278.0 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,278.0 L672.9,272.0 L672.9,278Z" fill="url(#area-2)"/>
-<path d="M60.0,278.0 L111.1,278.0 L162.2,278.0 L213.2,278.0 L264.3,278.0 L315.4,278.0 L366.5,278.0 L417.5,278.0 L468.6,278.0 L519.7,278.0 L570.8,278.0 L621.8,278.0 L672.9,272.0" fill="none" stroke="#b7791f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/>
-<circle cx="60.0" cy="278.0" r="2" fill="#b7791f"><title>2026-11-20: 0 views</title></circle>
-<circle cx="111.1" cy="278.0" r="2" fill="#b7791f"><title>2026-11-21: 0 views</title></circle>
-<circle cx="162.2" cy="278.0" r="2" fill="#b7791f"><title>2026-11-22: 0 views</title></circle>
-<circle cx="213.2" cy="278.0" r="2" fill="#b7791f"><title>2026-11-23: 0 views</title></circle>
-<circle cx="264.3" cy="278.0" r="2" fill="#b7791f"><title>2026-11-24: 0 views</title></circle>
-<circle cx="315.4" cy="278.0" r="2" fill="#b7791f"><title>2026-11-25: 0 views</title></circle>
-<circle cx="366.5" cy="278.0" r="2" fill="#b7791f"><title>2026-11-26: 0 views</title></circle>
-<circle cx="417.5" cy="278.0" r="2" fill="#b7791f"><title>2026-11-27: 0 views</title></circle>
-<circle cx="468.6" cy="278.0" r="2" fill="#b7791f"><title>2026-11-28: 0 views</title></circle>
-<circle cx="519.7" cy="278.0" r="2" fill="#b7791f"><title>2026-11-29: 0 views</title></circle>
-<circle cx="570.8" cy="278.0" r="2" fill="#b7791f"><title>2026-11-30: 0 views</title></circle>
-<circle cx="621.8" cy="278.0" r="2" fill="#b7791f"><title>2026-12-01: 0 views</title></circle>
-<circle cx="672.9" cy="272.0" r="2" fill="#b7791f"><title>2026-12-02: 2 views</title></circle>
-<circle cx="672.9" cy="272.0" r="4" fill="#b7791f" stroke="#ffffff" stroke-width="2"/>
+<g aria-label="AgentBar">
+<path d="M107.4,302.0 L154.9,302.0 L202.3,302.0 L249.7,302.0 L297.1,302.0 L344.6,302.0 L392.0,302.0 L439.4,302.0 L486.9,302.0 L534.3,302.0 L581.7,302.0 L629.1,302.0 L676.6,238.6 L724.0,302.0" fill="none" stroke="#c66b16" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/>
+<circle cx="107.4" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="154.9" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="202.3" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="249.7" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="297.1" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="344.6" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="392.0" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="439.4" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="486.9" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="534.3" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="581.7" cy="302.0" r="1.7" fill="#c66b16"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="629.1" cy="302.0" r="1.7" fill="#c66b16"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="676.6" cy="238.6" r="1.7" fill="#c66b16"><title>2026-12-02: 42 clones</title></circle>
+<circle cx="724.0" cy="302.0" r="1.7" fill="#c66b16"><title>2026-12-03: 0 clones</title></circle>
+<circle cx="724.0" cy="302.0" r="4" fill="#c66b16" stroke="#ffffff" stroke-width="2"/>
 </g>
-<path d="M30 320H730" stroke="#e8edf4"/>
-<text x="30" y="341" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Missing days stay blank · current UTC day excluded</text>
+<g aria-label="CoProjNet_Tutorials">
+<path d="M107.4,302.0 L154.9,302.0 L202.3,302.0 L249.7,302.0 L297.1,302.0 L344.6,302.0 L392.0,302.0 L439.4,302.0 L486.9,302.0 L534.3,302.0 L581.7,302.0 L629.1,302.0 L676.6,302.0 L724.0,243.1" fill="none" stroke="#a94eb4" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 3 2 3"/>
+<circle cx="107.4" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="154.9" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="202.3" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="249.7" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="297.1" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="344.6" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="392.0" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="439.4" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="486.9" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="534.3" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="581.7" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="629.1" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="676.6" cy="302.0" r="1.7" fill="#a94eb4"><title>2026-12-02: 0 clones</title></circle>
+<circle cx="724.0" cy="243.1" r="1.7" fill="#a94eb4"><title>2026-12-03: 39 clones</title></circle>
+<circle cx="724.0" cy="243.1" r="4" fill="#a94eb4" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g aria-label="yihe-csu">
+<path d="M107.4,302.0 L154.9,302.0 L202.3,302.0 L249.7,302.0 L297.1,302.0 L344.6,302.0 L392.0,302.0 L439.4,302.0 L486.9,302.0 L534.3,302.0 L581.7,302.0 L629.1,302.0 L676.6,271.8 L724.0,282.4" fill="none" stroke="#d64f67" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="107.4" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="154.9" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="202.3" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="249.7" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="297.1" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="344.6" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="392.0" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="439.4" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="486.9" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="534.3" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="581.7" cy="302.0" r="1.7" fill="#d64f67"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="629.1" cy="302.0" r="1.7" fill="#d64f67"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="676.6" cy="271.8" r="1.7" fill="#d64f67"><title>2026-12-02: 20 clones</title></circle>
+<circle cx="724.0" cy="282.4" r="1.7" fill="#d64f67"><title>2026-12-03: 13 clones</title></circle>
+<circle cx="724.0" cy="282.4" r="4" fill="#d64f67" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g aria-label="AgentNotifier">
+<path d="M107.4,302.0 L154.9,302.0 L202.3,302.0 L249.7,302.0 L297.1,302.0 L344.6,302.0 L392.0,302.0 L439.4,302.0 L486.9,302.0 L534.3,302.0 L581.7,302.0 L629.1,302.0 L676.6,302.0 L724.0,255.2" fill="none" stroke="#2e8da8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 3"/>
+<circle cx="107.4" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="154.9" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="202.3" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="249.7" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="297.1" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="344.6" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="392.0" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="439.4" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="486.9" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="534.3" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="581.7" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="629.1" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="676.6" cy="302.0" r="1.7" fill="#2e8da8"><title>2026-12-02: 0 clones</title></circle>
+<circle cx="724.0" cy="255.2" r="1.7" fill="#2e8da8"><title>2026-12-03: 31 clones</title></circle>
+<circle cx="724.0" cy="255.2" r="4" fill="#2e8da8" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g aria-label="yihe-csu.github.io">
+<path d="M60.0,302.0 L107.4,302.0 L154.9,302.0 L202.3,302.0 L249.7,302.0 L297.1,302.0 L344.6,302.0 L392.0,302.0 L439.4,302.0 L486.9,302.0 L534.3,302.0 L581.7,302.0 L629.1,302.0 L676.6,268.8" fill="none" stroke="#68748a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 4"/>
+<circle cx="60.0" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-19: 0 clones</title></circle>
+<circle cx="107.4" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="154.9" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="202.3" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="249.7" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="297.1" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="344.6" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="392.0" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="439.4" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="486.9" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="534.3" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="581.7" cy="302.0" r="1.7" fill="#68748a"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="629.1" cy="302.0" r="1.7" fill="#68748a"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="676.6" cy="268.8" r="1.7" fill="#68748a"><title>2026-12-02: 22 clones</title></circle>
+<circle cx="676.6" cy="268.8" r="4" fill="#68748a" stroke="#ffffff" stroke-width="2"/>
+</g>
+<path d="M30 344H730" stroke="#e8edf4"/>
+<text x="30" y="365" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Missing days stay blank · current UTC day excluded</text>
 </svg>

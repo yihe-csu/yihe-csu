@@ -24,13 +24,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 9580,
-      "sha256": "b1a61c8f61993eb38cef4f1422a6be5a088a9687e22f7d650ea7c4015624a09e"
+      "bytes": 17666,
+      "sha256": "bd4ebae227eb1181914d3b104146c856ae58e1417046948f87fe8505d8779185"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 9580,
-      "sha256": "1ce2b6887a995a064fd3331123bfab280d513d5f3714d407d92a1c3bb771469c"
+      "bytes": 17666,
+      "sha256": "2857a4f6fa83159288c6f79f645cb816d39d0f64340fc1fdd776b4ca877c810f"
     },
     {
       "path": "assets/header-dark.svg",
@@ -84,18 +84,18 @@
     },
     {
       "path": "docs/analytics.md",
-      "bytes": 10365,
-      "sha256": "c4d9b433b5bdae393c68e043eba2e60a4691c658ad5ebecc91c2a5c8f8cc2d2d"
+      "bytes": 10781,
+      "sha256": "f622642e48b1cdf550bbf9f775e1e1c738680172876ac00a851c8fc60c5d3c5c"
     },
     {
       "path": "EDITING.md",
-      "bytes": 2956,
-      "sha256": "f80c45da4b5cf57a309b5ae528ced3f15827817a703dd8c955d1cebd5c22c349"
+      "bytes": 2969,
+      "sha256": "297dd892238504db1d68896ff3b2383a878ba07d0b563d1bed49fa8a15cd3730"
     },
     {
       "path": "README.md",
-      "bytes": 13029,
-      "sha256": "1f5df8d228cead791bfc3b8f50658d370187e26773deb4e79e469630229ec1d0"
+      "bytes": 13106,
+      "sha256": "3585d25200d942b33b03af9939478f6930b26d1c6ec6e8aa2c6a1383793992ab"
     },
     {
       "path": "scripts/project_catalog.py",
@@ -104,8 +104,8 @@
     },
     {
       "path": "scripts/render_analytics.py",
-      "bytes": 12707,
-      "sha256": "9959ef666121ef82cb994c67e210d266ef73e07966a46ff223b2e2c690d5bdc7"
+      "bytes": 12428,
+      "sha256": "921d6f377519fc7a80cf43d7c52a8f55e8fccd6210aafe4a24d98c72e083a2c9"
     },
     {
       "path": "scripts/update_activity.py",
@@ -119,13 +119,18 @@
     },
     {
       "path": "tests/test_analytics.py",
-      "bytes": 19095,
-      "sha256": "6b6433fbed8d21b2e67de7e93af6294042317c05e1191680081541baf5656923"
+      "bytes": 19037,
+      "sha256": "01a9a996c9fb44fbfe3cdb34dcf4a9a34b5f29af2948930b03c149fb56de8532"
+    },
+    {
+      "path": "tests/test_clone_chart.py",
+      "bytes": 3974,
+      "sha256": "c10aeb9bb04293d5a269648238ccfad95c9739379ed758578ecb170e8ad6f976"
     },
     {
       "path": "tests/test_discovery.py",
-      "bytes": 11114,
-      "sha256": "d515a644e9ab48b4e1769e1c1be61cbdf6634bc7ddf9401d5db3653043b0582c"
+      "bytes": 11379,
+      "sha256": "bf5bcc181a037fd717b93668b6167fcac8077c448ee1c52c87e010400780a22c"
     }
   ]
 }

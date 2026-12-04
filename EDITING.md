@@ -9,7 +9,7 @@
 - `assets/research/`：SAGE、stEDGE、CoProjNet原有缩略图和放大图。
 - `scripts/update_activity.py`：从GitHub读取仓库活动；没有Release时显示默认分支，不虚构版本号。
 - `scripts/update_analytics.py`：采集项目级统计并按日期覆盖历史；`render_analytics.py`生成紧凑表格及浅色/深色SVG。
-- 文末`Project analytics`默认折叠，标记区块位于`details`内部；自动采集本人全部公开非Fork仓库，按最近成功的Views降序只展示前7名。未上榜项目继续采集和保存历史。
+- 文末`Project analytics`默认折叠；自动采集本人全部公开非Fork仓库，表格与图表共用Clones降序前7名。图中每条线是一个仓库的每日克隆次数，未上榜项目继续采集和保存历史。
 - `scripts/project_catalog.py`：自动发现、分类和展示数量；新仓库无需再写入固定名单。未知项目归入Other projects，分类不影响采集。活动表仍保留单独的精选名单。
 - 简介下的`Profile views`徽章使用Komarev第三方计数服务，无需Token，表示近似页面访问次数，不代表独立访客。
 - `data/traffic_history.json`：公开的项目汇总历史，不含访问来源或页面细节。
