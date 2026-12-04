@@ -209,8 +209,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14675,
-      "sha256": "aa7f7c469cb7c96cc61933b204092f955cb4bcf2353361cc7524dc7d98f09351"
+      "bytes": 14695,
+      "sha256": "dc8145db1dea981f0c638318b36ca94f033b20e9ad14bb84232f6ea7a0b9b6c2"
     },
     {
       "path": "scripts/analytics_style.py",
@@ -224,8 +224,8 @@
     },
     {
       "path": "scripts/render_analytics.py",
-      "bytes": 9940,
-      "sha256": "bed33ccc1e59dd186ddc9d2ee436622e45dfbaaf2e6e7babf08c36cf76786d27"
+      "bytes": 9960,
+      "sha256": "96961129ad07c51b9086b75ba62765d34918b87c94845141641848ffeb7a1f83"
     },
     {
       "path": "scripts/smooth_curve.py",
@@ -244,8 +244,8 @@
     },
     {
       "path": "tests/test_analytics.py",
-      "bytes": 18464,
-      "sha256": "68c16c10b9e7b969c633544b1fb04496d9490d2fbc9dc8d25d840c8d49832bd9"
+      "bytes": 18484,
+      "sha256": "46ad58f75c68240a5c74ab844f6c6f2b56054ed3b535f78fbc25638fb14a01a5"
     },
     {
       "path": "tests/test_clone_chart.py",

@@ -89,7 +89,7 @@ def render_bar_assets(history):
 
 def render_block(history, now):
     repos=history.get('repositories',{})
-    lines=['| Repository | Clones / cloners<br><sub>~14d</sub> | Views / visitors<br><sub>~14d</sub> | Stars | Downloads |',
+    lines=['| Repository | Clones&nbsp;/&nbsp;cloners<br><sub>~14d</sub> | Views&nbsp;/&nbsp;visitors<br><sub>~14d</sub> | Stars | Downloads |',
            '| --- | ---: | ---: | ---: | ---: |']
     for index,(name,_) in enumerate(selected_projects(history)):
         prefix=f'./assets/analytics/clones-{index+1}'

@@ -142,7 +142,7 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 <summary><strong>Project analytics</strong></summary>
 
 <!-- ANALYTICS:START -->
-| Repository | Clones / cloners<br><sub>~14d</sub> | Views / visitors<br><sub>~14d</sub> | Stars | Downloads |
+| Repository | Clones&nbsp;/&nbsp;cloners<br><sub>~14d</sub> | Views&nbsp;/&nbsp;visitors<br><sub>~14d</sub> | Stars | Downloads |
 | --- | ---: | ---: | ---: | ---: |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **111** / 58 | 35 / 2 | 1 | 2 |
 | [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **96** / 55 | 15 / 3 | 1 | 2 |
