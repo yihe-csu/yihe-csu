@@ -19,6 +19,4 @@
 <text x="340" y="46" fill="#1f2937" font-size="24.0" font-weight="650">1 / 0</text>
 <text x="452" y="20" fill="#64748b" font-size="9.5" letter-spacing="0.5">DOWNLOADS</text>
 <text x="452" y="46" fill="#1f2937" font-size="24.0" font-weight="650">0</text>
-<rect x="481" y="68" width="68" height="14" rx="7" fill="#fff3d5"/>
-<text x="515" y="78" text-anchor="middle" fill="#8a5b00" font-size="10">stale</text>
 </g></svg>

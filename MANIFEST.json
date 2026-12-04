@@ -24,143 +24,143 @@
     },
     {
       "path": "assets/analytics/card-1-dark.svg",
-      "bytes": 1809,
-      "sha256": "08cdf4f13df76ab372f949a654ef073f01d25a94ff9b0af0f69252d1e307219a"
+      "bytes": 1656,
+      "sha256": "bce99a5533ca37ae96f981da7d0b5a6a3f71de2988558ce294464f1a369283fa"
     },
     {
       "path": "assets/analytics/card-1-light.svg",
-      "bytes": 1809,
-      "sha256": "8ee9de8892fa1c55457222e856115af403085254b4c0a1ef617e34ba26c868ac"
+      "bytes": 1656,
+      "sha256": "79fb3370e66b1460138c7f23c9c932d216c208ab081310c2f956d2ab7599e0f8"
     },
     {
       "path": "assets/analytics/card-1-mobile-dark.svg",
-      "bytes": 1729,
-      "sha256": "74c814a846e05234fbc5a30cf65df7c1ac7c53b74158f9edde628ceaaf8abe15"
+      "bytes": 1574,
+      "sha256": "18f3d0ee858c6087bf7faf7ebb353b5a13731824477f23c1b0b7fadee7857338"
     },
     {
       "path": "assets/analytics/card-1-mobile-light.svg",
-      "bytes": 1729,
-      "sha256": "6389c9052f5d7a36aa54737ba46a1e8f41198b2a2365fd404c1aad07748cf8d5"
+      "bytes": 1574,
+      "sha256": "3cd158f1700b7dd65c36f9197b693d8e43ca693cd8e96296062c2cf1e5435919"
     },
     {
       "path": "assets/analytics/card-2-dark.svg",
-      "bytes": 1807,
-      "sha256": "d4ed4734fa9dd485adc609512f9c3516206e018bb2c5b9ac3223f716ca5c47b0"
+      "bytes": 1654,
+      "sha256": "820c8c1b3d888d156005cbd4c88893d62021649688e901b9a7fa0d11a72913a9"
     },
     {
       "path": "assets/analytics/card-2-light.svg",
-      "bytes": 1807,
-      "sha256": "006d978984b4b7cdaecf5f40c7fb9fa86317fc06be081f2312d531a41d73278a"
+      "bytes": 1654,
+      "sha256": "1a8f3ac54cb6e686c160cb737f900461e094ec1db42ccf078ae979dca5c0c983"
     },
     {
       "path": "assets/analytics/card-2-mobile-dark.svg",
-      "bytes": 1726,
-      "sha256": "c26239260bd022203674fb8aafe2ab136b84238b1c2867d5ef55b6d7e0be6119"
+      "bytes": 1571,
+      "sha256": "ada1e199493696c8d1b430b2e0a31dbb7a41833bc37b370030d94f6dba071192"
     },
     {
       "path": "assets/analytics/card-2-mobile-light.svg",
-      "bytes": 1726,
-      "sha256": "317bc37fd3b257409e057f9b16523367a8c0d3f64753e2bf4129d2498a59c1e5"
+      "bytes": 1571,
+      "sha256": "cdfebcc1b639dbf77d2cef41ace89ab9a920891042c7cf851ff307d506a41d97"
     },
     {
       "path": "assets/analytics/card-3-dark.svg",
-      "bytes": 1804,
-      "sha256": "33d7d75420872297a6961d8e23e6e35095909a564c126aaf16808c887f5dee8e"
+      "bytes": 1651,
+      "sha256": "620a3bf34da5a24883a280a67b52d9d1e9a7f20ec5603660b6c4891eb516ab8f"
     },
     {
       "path": "assets/analytics/card-3-light.svg",
-      "bytes": 1804,
-      "sha256": "ee37c24891befa5b07db1512902c35f29b5d52950cc347db1f2d3963457341e0"
+      "bytes": 1651,
+      "sha256": "ea4955ffd4d9105335fc8548db9e0fddf2f2166f700c11fb3b7976edcc3d885d"
     },
     {
       "path": "assets/analytics/card-3-mobile-dark.svg",
-      "bytes": 1724,
-      "sha256": "eb46a2f76d1c2f3cca355455669d8e648e93ba14f6f72cfeb9989acf5706286a"
+      "bytes": 1569,
+      "sha256": "9e6348f150240ca3d89e3db65a691d720591922a9abc608aeeb5392e83d3e6ae"
     },
     {
       "path": "assets/analytics/card-3-mobile-light.svg",
-      "bytes": 1724,
-      "sha256": "16dba1d7a81ee52163fefa27fd688b1bcafc3867fe950f8b22085d5b35e425ea"
+      "bytes": 1569,
+      "sha256": "d121fdd55ec697e7ff4863786f5c49198a0e262e0388645e31691829bf0d281d"
     },
     {
       "path": "assets/analytics/card-4-dark.svg",
-      "bytes": 1806,
-      "sha256": "9eafb6862684db1c087876a22f74904bb7d429e64e842e2615f13bacffbba757"
+      "bytes": 1653,
+      "sha256": "5afb429c0c7ba69770f014234b3537059b0c30b99f98ac8cc09e0f3d07b08ca0"
     },
     {
       "path": "assets/analytics/card-4-light.svg",
-      "bytes": 1806,
-      "sha256": "241b0c54088e0617b5522862e6ff41ac531d6810175fc50ad03929bb895bb4b1"
+      "bytes": 1653,
+      "sha256": "e38ebe2b481ec9e8d8becb980e369c2417a0f6fded8839cafbb08b7b5f28eaae"
     },
     {
       "path": "assets/analytics/card-4-mobile-dark.svg",
-      "bytes": 1726,
-      "sha256": "87ca35cedd26dd796bd18a534ba77abd48c3a301edb0e6fc1ec7d674e0550544"
+      "bytes": 1571,
+      "sha256": "3e33dc78e9690456350b9a319cb3369f2995981d5ee9c885ee6bdf3bf3876d82"
     },
     {
       "path": "assets/analytics/card-4-mobile-light.svg",
-      "bytes": 1726,
-      "sha256": "4f313a4d49d0ecebe08b58d59dd066fd1d80379874fb7ac57a1c037176e743c3"
+      "bytes": 1571,
+      "sha256": "7cba0aec259e8584e61ce5627abfac2a430a48253d24e8cb885a4589ef18372b"
     },
     {
       "path": "assets/analytics/card-5-dark.svg",
-      "bytes": 1804,
-      "sha256": "0e6af02f3236208b3ddf79a05f382536d18a8d0c27b9f51c4206b5a5c443ed6c"
+      "bytes": 1651,
+      "sha256": "31092be39186a6f6f801eb2ab1cbc84d78a1b93cd30c7ad75be6f43df0ea0da4"
     },
     {
       "path": "assets/analytics/card-5-light.svg",
-      "bytes": 1804,
-      "sha256": "7c43c1e61b01175d9d2362eaefe6783ba70c243311c2a241f80907d5f428eee9"
+      "bytes": 1651,
+      "sha256": "0f5fa958520b743b817bc987f2dcd9c2f3bf0c2082eb66b08a700313eb3d2edc"
     },
     {
       "path": "assets/analytics/card-5-mobile-dark.svg",
-      "bytes": 1724,
-      "sha256": "a43e4142ef33c30e82b0c9626260f443661f5bc16f614b8799ebe38fcc45d3df"
+      "bytes": 1569,
+      "sha256": "9955033603e242d0f265a730227708842250e0f04b6cc4f0b0b5ad8e1335f397"
     },
     {
       "path": "assets/analytics/card-5-mobile-light.svg",
-      "bytes": 1724,
-      "sha256": "301721e338a2d88615e8cb23d277f2a60db3a3f6580d73b31304aa0b0b5cc69f"
+      "bytes": 1569,
+      "sha256": "8c318bc5fc364bec297505fe3c0ae49524f0135e7f1c47c100e2b16634074954"
     },
     {
       "path": "assets/analytics/card-6-dark.svg",
-      "bytes": 1804,
-      "sha256": "a5273afbf560ff967e7f6c5860197e3677335c0bfb42d992aa2e5b6ec85e3774"
+      "bytes": 1651,
+      "sha256": "69f1c6f58b38d4d1ad83984c37b8690a92b6d03dbf3a900c0e790c33f815e215"
     },
     {
       "path": "assets/analytics/card-6-light.svg",
-      "bytes": 1804,
-      "sha256": "6b6c47dd0bda3b5590a83d8f49089366eed3eeb15ae31268cc304e5e46f43ed2"
+      "bytes": 1651,
+      "sha256": "c6798649b2f8c3434ded3617e04c4b67e14a20bd584aed754d80ee2e409368eb"
     },
     {
       "path": "assets/analytics/card-6-mobile-dark.svg",
-      "bytes": 1724,
-      "sha256": "243044d2eb62664a002b55abcba4c98abe75c80dfb0261c87eb2e0ab54053df5"
+      "bytes": 1569,
+      "sha256": "cfe6e7754365e762dcb60d692a15341663566c0548a51a26ee63e1db75311bd2"
     },
     {
       "path": "assets/analytics/card-6-mobile-light.svg",
-      "bytes": 1724,
-      "sha256": "be6c813ff12e259ab90b4ea428baa089c6d3a772516d69c26de1bc71e153a350"
+      "bytes": 1569,
+      "sha256": "61dc76323cd43c5a235014dd7356c703a9fa251b3168a58c30653c20d8cb219a"
     },
     {
       "path": "assets/analytics/card-7-dark.svg",
-      "bytes": 1804,
-      "sha256": "d6ffb19b4d0692aa7194a5be6cee0908b5409de11eab894c0152e9cdef9e42b9"
+      "bytes": 1651,
+      "sha256": "fb3c6561f91e1040bd75834de579655e67b27fe66519672475f0eadb7cf14891"
     },
     {
       "path": "assets/analytics/card-7-light.svg",
-      "bytes": 1804,
-      "sha256": "2ce893606df2fca805d9a368fbf35f31aa6e826e1f0344a2b924307b45218653"
+      "bytes": 1651,
+      "sha256": "57320eb0ca84ed05668c04b3dec042040b9028d57f5cd60014b6b393717d7c20"
     },
     {
       "path": "assets/analytics/card-7-mobile-dark.svg",
-      "bytes": 1724,
-      "sha256": "6ba31fc3ed681e45e17c8dd15a9d44e9b401bb57387d1c47aa318dd2fa6cc027"
+      "bytes": 1569,
+      "sha256": "2b86ceb40dceeed23bc1900b5d251386f3981be4d79e98e5cfad3a53c7ac501d"
     },
     {
       "path": "assets/analytics/card-7-mobile-light.svg",
-      "bytes": 1724,
-      "sha256": "1b8d00e33e73a5c42cc1d40f7fdf984c57c469f06ace99354d85151c6cc6e541"
+      "bytes": 1569,
+      "sha256": "365940bdf7122e8b65060bc372d48fa943e64cd97a82da723b6201c3f197a68b"
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
@@ -220,7 +220,7 @@
     {
       "path": "data/traffic_history.json",
       "bytes": 58649,
-      "sha256": "3ea4b53d404b3f2082a6103e6b9b23ef25c3312e022132edce0330e42995206f"
+      "sha256": "8a5a82069cd394e4121781173f5083a669ab358ab9c294ff5f47137f858f6cfd"
     },
     {
       "path": "docs/analytics.md",
@@ -234,8 +234,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15109,
-      "sha256": "5db374636c60007914ce3c720bfce63068c6ca62b5e9043b80e6f26ace9adfde"
+      "bytes": 15004,
+      "sha256": "49a49e35d96442ed53fad75a71f3c0fea4e32254cf98761c39be03edc7a4bd42"
     },
     {
       "path": "scripts/analytics_style.py",
