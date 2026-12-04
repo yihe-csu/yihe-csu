@@ -79,13 +79,13 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 
 | Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
 | --- | ---: | ---: | ---: | ---: |
-| [CoProjNet](https://github.com/yihe-csu/CoProjNet) | — / — | — / — | 0 · 0 | 0 |
+| [CoProjNet](https://github.com/yihe-csu/CoProjNet) | 0 / 0 | 0 / 0 | 0 · 0 | 0 |
 | [SAGE](https://github.com/yihe-csu/SAGE) | — / — | — / — | 1 · 0 | 0 |
 | [stEDGE](https://github.com/yihe-csu/stEDGE) | — / — | — / — | 2 · 0 | 0 |
 | [NicheMap](https://github.com/yihe-csu/NicheMap) | — / — | — / — | 0 · 0 | 0 |
-| [AgentBar](https://github.com/yihe-csu/AgentBar) | — / — | — / — | 1 · 0 | 3 |
-| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | — / — | — / — | 1 · 0 | 2 |
-| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | — / — | — / — | 1 · 0 | 2 |
+| [AgentBar](https://github.com/yihe-csu/AgentBar) | 3 / 2 | 42 / 27 | 1 · 0 | 3 |
+| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 35 / 2 | 111 / 58 | 1 · 0 | 2 |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 15 / 3 | 96 / 55 | 1 · 0 | 2 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
