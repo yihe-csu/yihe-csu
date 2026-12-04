@@ -18,10 +18,11 @@ def repository(name, *, owner="yihe-csu", private=False, fork=False):
 
 
 class CatalogAPI(FixtureAPI):
-    def __init__(self, items, views=None, discovery_error=False):
+    def __init__(self, items, views=None, discovery_error=False, clones=None):
         super().__init__()
         self.items = items
         self.views = views or {}
+        self.clones = clones or {}
         self.discovery_error = discovery_error
 
     def get(self, path, *, traffic=False):
@@ -36,6 +37,9 @@ class CatalogAPI(FixtureAPI):
             name = path.split("/")[3]
             value = self.views.get(name, 9)
             return globals()["traffic"](value, min(value, 4))
+        if path.endswith("/traffic/clones?per=day"):
+            value = self.clones.get(path.split("/")[3], 3)
+            return globals()["traffic"](value, min(value, 2), "clones")
         return super().get(path, traffic=traffic)
 
 
@@ -53,10 +57,10 @@ class DiscoveryTests(unittest.TestCase):
         for name in ["PrivateProject", "ForkProject", "ForeignProject"]:
             self.assertNotIn(name, result["repositories"])
 
-    def test_collects_13_but_only_shows_seven_highest_views(self):
+    def test_collects_13_but_only_shows_seven_highest_clones(self):
         items = [repository(f"Project{i:02}") for i in range(13)]
-        views = {f"Project{i:02}": i for i in range(13)}
-        history = self.collect(CatalogAPI(items, views))
+        clones = {f"Project{i:02}": i for i in range(13)}
+        history = self.collect(CatalogAPI(items, clones=clones))
         self.assertEqual(len(history["repositories"]), 13)
         names = re.findall(r"^\| \[([^]]+)\]", renderer.render_block(history, NOW), re.M)
         self.assertEqual(names, [f"Project{i:02}" for i in range(12, 5, -1)])
@@ -66,7 +70,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_new_project_can_enter_ranking_without_a_source_edit(self):
         items = [repository(f"Project{i:02}") for i in range(8)]
         first = self.collect(CatalogAPI(items))
-        second = self.collect(CatalogAPI(items + [repository("FutureWinner")], {"FutureWinner": 100}), first)
+        second = self.collect(CatalogAPI(items + [repository("FutureWinner")], clones={"FutureWinner": 100}), first)
         names = re.findall(r"^\| \[([^]]+)\]", renderer.render_block(second, NOW), re.M)
         self.assertEqual(names[0], "FutureWinner")
         self.assertEqual(len(second["repositories"]), 9)
@@ -75,9 +79,9 @@ class DiscoveryTests(unittest.TestCase):
     def test_below_top_seven_keeps_older_history(self):
         old = {"schema_version": 1, "repositories": {"LowRank": {"category": "Other projects", "daily": {"2026-09-01": {"views": 123}}}}}
         items = [repository("LowRank")] + [repository(f"Popular{i}") for i in range(8)]
-        views = {f"Popular{i}": 20 for i in range(8)}
-        views["LowRank"] = 0
-        result = self.collect(CatalogAPI(items, views), old)
+        clones = {f"Popular{i}": 20 for i in range(8)}
+        clones["LowRank"] = 0
+        result = self.collect(CatalogAPI(items, clones=clones), old)
         self.assertEqual(result["repositories"]["LowRank"]["daily"]["2026-09-01"]["views"], 123)
         self.assertNotIn("[LowRank]", renderer.render_block(result, NOW))
 
@@ -107,7 +111,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(second["tracked_repositories"], [])
         self.assertIn("Existing", second["repositories"])
         self.assertEqual(re.findall(r"^\| \[([^]]+)\]", renderer.render_block(second, NOW), re.M), [])
-        self.assertNotIn("zero views", renderer.render_block(second, NOW))
+        self.assertNotIn("zero clones", renderer.render_block(second, NOW))
 
     def test_outage_after_confirmed_empty_cohort_preserves_known_empty_state(self):
         first = self.collect(CatalogAPI([repository("Existing")]))
@@ -122,10 +126,9 @@ class DiscoveryTests(unittest.TestCase):
         history = self.collect(CatalogAPI([repository(n) for n in names]))
         self.assertEqual(history["repositories"]["CoProjNet_Tutorials"]["category"], "Research software")
         self.assertEqual(history["repositories"]["UnclassifiedFutureProject"]["category"], "Other projects")
-        series = renderer.category_series(history, NOW)
-        self.assertEqual(set(series), {"Research software", "AI developer tool", "Other projects"})
+        self.assertEqual({row["category"] for row in history["repositories"].values()}, {"Research software", "AI developer tool", "Other projects"})
         svg = renderer.render_chart(history, NOW)
-        self.assertIn('aria-label="Other projects"', svg)
+        self.assertIn('aria-label="UnclassifiedFutureProject"', svg)
 
     def test_public_listing_uses_public_token_only(self):
         from unittest.mock import patch

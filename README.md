@@ -143,26 +143,26 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 <!-- ANALYTICS:START -->
 **13 projects tracked** · **10 stars** · **0 forks** · **— views / — clones** (reported windows)
 
-<sub>Showing top 7 by views. Totals and chart cover all tracked projects; <a href="./data/traffic_history.json">full history</a> is retained for every project.</sub>
+<sub>Table and chart show top 7 by clones. Totals cover all tracked projects; <a href="./data/traffic_history.json">full history</a> is retained for every project.</sub>
 
-| Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
+| Project | Clones / cloners¹ | Views / visitors¹ | Stars · forks | Downloads² |
 | --- | ---: | ---: | ---: | ---: |
-| [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | 39 / 1 | 39 / 22 | 1 · 0 | 0 |
-| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 35 / 2 | 111 / 58 | 1 · 0 | 2 |
-| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 15 / 3 | 96 / 55 | 1 · 0 | 2 |
-| [SAGE](https://github.com/yihe-csu/SAGE) | 6 / 4 | 7 / 6 | 1 · 0 | 0 |
-| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | 5 / 1 | 31 / 23 | 1 · 0 | 0 |
-| [NicheMap](https://github.com/yihe-csu/NicheMap) | 4 / 4 | 17 / 14 | 0 · 0 | 0 |
-| [stEDGE](https://github.com/yihe-csu/stEDGE) | 4 / 3 | 10 / 9 | 2 · 0 | 0 |
+| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 111 / 58 | 35 / 2 | 1 · 0 | 2 |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 96 / 55 | 15 / 3 | 1 · 0 | 2 |
+| [AgentBar](https://github.com/yihe-csu/AgentBar) | 42 / 27 | 3 / 2 | 1 · 0 | 3 |
+| [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | 39 / 22 | 39 / 1 | 1 · 0 | 0 |
+| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | 33 / 23 | 3 / 2 | 1 · 0 | 0 |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | 31 / 23 | 5 / 1 | 1 · 0 | 0 |
+| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | 22 / 15 | 0 / 0 | 1 · 0 | 0 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
-  <img src="./assets/analytics/traffic-light.svg" alt="Daily repository views by project category over the last 28 complete UTC days; gaps indicate missing data" width="760">
+  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top-ranked repositories by latest reported clone counts; gaps indicate missing data" width="760">
 </picture>
 
 <sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. Unique visitors/cloners are per repository/window, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
 
-<sub>Comparison awaits 28 complete UTC days of coverage. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T08:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
+<sub>Clone comparison awaits 28 complete UTC days of coverage for the current top repositories. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T08:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
 <!-- ANALYTICS:END -->
 
 </details>

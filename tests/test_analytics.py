@@ -162,22 +162,23 @@ class AnalyticsTests(unittest.TestCase):
         self.assertIn("9 / 4", block)
 
     def test_missing_days_are_chart_gaps_not_zero(self):
-        history = {"repositories": {name: {"category": cat, "daily": {"2026-12-03": {"views": 2, "views_observed_at": "2026-12-04T10:00:00Z"}}}
+        history = {"repositories": {name: {"category": cat, "daily": {"2026-12-03": {"clones": 2, "clones_observed_at": "2026-12-04T10:00:00Z"}}}
                                     for name, cat in BASE_REPOS}}
-        series = self.r.category_series(history, NOW)
-        self.assertEqual(series["Research software"][-1], 6)
-        self.assertIsNone(series["Research software"][-2])
+        series = self.r.repository_series(history, NOW)
+        self.assertEqual(series["SAGE"][-1], 2)
+        self.assertIsNone(series["SAGE"][-2])
         del history["repositories"]["SAGE"]["daily"]["2026-12-03"]
-        self.assertIsNone(self.r.category_series(history, NOW)["Research software"][-1])
+        self.assertIsNone(self.r.repository_series(history, NOW)["SAGE"][-1])
+        self.assertEqual(self.r.repository_series(history, NOW)["AgentBar"][-1], 2)
 
     def test_comparison_requires_28_complete_utc_days(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
-        self.assertIsNone(self.r.view_change(history, NOW))
+        self.assertIsNone(self.r.clone_change(history, NOW))
         dates = [(NOW.date() - dt.timedelta(days=n)).isoformat() for n in range(1, 29)]
         for record in history["repositories"].values():
-            record["daily"] = {date: {"views": 2 if i < 14 else 1, "views_observed_at": "2026-12-04T10:00:00Z"} for i, date in enumerate(dates)}
-            record["daily"][NOW.date().isoformat()] = {"views": 999999}
-        self.assertEqual(self.r.view_change(history, NOW), 100.0)
+            record["daily"] = {date: {"clones": 2 if i < 14 else 1, "clones_observed_at": "2026-12-04T10:00:00Z"} for i, date in enumerate(dates)}
+            record["daily"][NOW.date().isoformat()] = {"clones": 999999}
+        self.assertEqual(self.r.clone_change(history, NOW), 100.0)
 
     def test_svg_is_parseable_and_has_no_script_or_network_resources(self):
         import xml.etree.ElementTree as ET
@@ -242,17 +243,17 @@ class AnalyticsTests(unittest.TestCase):
 
     def test_overnight_failure_does_not_finalize_yesterdays_partial_data(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
-        partial = traffic(5, 3)
-        partial["views"][0]["timestamp"] = "2026-12-04T00:00:00Z"
+        partial = traffic(5, 3, "clones")
+        partial["clones"][0]["timestamp"] = "2026-12-04T00:00:00Z"
         for record in history["repositories"].values():
-            self.a.merge_traffic(record, "views", partial, NOW)
+            self.a.merge_traffic(record, "clones", partial, NOW)
         tomorrow = NOW + dt.timedelta(days=1)
-        failures = {f"/repos/yihe-csu/{name}/traffic/views?per=day": "HTTP 403" for name, _ in BASE_REPOS}
+        failures = {f"/repos/yihe-csu/{name}/traffic/clones?per=day": "HTTP 403" for name, _ in BASE_REPOS}
         updated = self.a.collect(history, FixtureAPI(failures), tomorrow)
-        series = self.r.category_series(updated, tomorrow)
-        self.assertIsNone(series["Research software"][-1])
-        self.assertIsNone(series["AI developer tool"][-1])
-        self.assertEqual(series["Research software"][-2], 27)
+        series = self.r.repository_series(updated, tomorrow)
+        self.assertIsNone(series["SAGE"][-1])
+        self.assertIsNone(series["AgentBar"][-1])
+        self.assertEqual(series["SAGE"][-2], 3)
 
     def test_later_success_confirms_and_replaces_prior_partial_day(self):
         record = {"daily": {}, "windows": {}}
@@ -289,29 +290,29 @@ class AnalyticsTests(unittest.TestCase):
 
     def test_zero_baseline_is_not_misreported_as_missing_history(self):
         dates = [(NOW.date() - dt.timedelta(days=n)).isoformat() for n in range(1, 29)]
-        history = {"repositories": {name: {"daily": {date: {"views": 0, "views_observed_at": "2026-12-04T10:00:00Z"} for date in dates}}
+        history = {"repositories": {name: {"daily": {date: {"clones": 0, "clones_observed_at": "2026-12-04T10:00:00Z"} for date in dates}}
                                     for name, _ in BASE_REPOS}}
         block = self.r.render_block(history, NOW)
-        self.assertIn("zero views", block)
+        self.assertIn("zero clones", block)
         self.assertNotIn("awaits 28", block)
 
-    def test_rows_sorted_by_views_with_missing_last_and_names_breaking_ties(self):
+    def test_rows_sorted_by_clones_with_missing_last_and_names_breaking_ties(self):
         history = {"repositories": {
-            "SAGE": {"windows": {"views": {"count": 10}}},
-            "stEDGE": {"windows": {"views": {"count": 10}}},
-            "GravityHUD": {"windows": {"views": {"count": 25}}},
-            "AgentBar": {"windows": {"views": {"count": 0}}},
-            "CoProjNet": {"windows": {"views": {"count": 10}}},
+            "SAGE": {"windows": {"clones": {"count": 10}}},
+            "stEDGE": {"windows": {"clones": {"count": 10}}},
+            "GravityHUD": {"windows": {"clones": {"count": 25}}},
+            "AgentBar": {"windows": {"clones": {"count": 0}}},
+            "CoProjNet": {"windows": {"clones": {"count": 10}}},
             "AgentNotifier": {}, "CodexHUD": {}}}
         block = self.r.render_block(history, NOW)
         import re
         names = re.findall(r"^\| \[([^]]+)\]", block, re.M)
         self.assertEqual(names, ["GravityHUD", "CoProjNet", "SAGE", "stEDGE", "AgentBar", "AgentNotifier", "CodexHUD"])
 
-    def test_stale_views_keep_the_last_successful_value_for_sorting(self):
+    def test_stale_clones_keep_the_last_successful_value_for_sorting(self):
         history = {"repositories": {
-            "SAGE": {"windows": {"views": {"count": 99}}, "errors": {"views": "HTTP 403"}},
-            "GravityHUD": {"windows": {"views": {"count": 3}}}}}
+            "SAGE": {"windows": {"clones": {"count": 99}}, "errors": {"clones": "HTTP 403"}},
+            "GravityHUD": {"windows": {"clones": {"count": 3}}}}}
         import re
         block = self.r.render_block(history, NOW)
         self.assertEqual(re.findall(r"^\| \[([^]]+)\]", block, re.M)[:2], ["SAGE", "GravityHUD"])
@@ -320,24 +321,23 @@ class AnalyticsTests(unittest.TestCase):
     def test_chart_does_not_connect_across_missing_dates(self):
         import xml.etree.ElementTree as ET
         dates = {"2026-11-30": 2, "2026-12-01": 3, "2026-12-03": 0}
-        history = {"repositories": {name: {"daily": {date: {"views": value, "views_observed_at": "2026-12-04T10:00:00Z"} for date, value in dates.items()}}
-                                    for name, category in BASE_REPOS if category == "Research software"}}
+        history = {"repositories": {"SAGE": {"daily": {date: {"clones": value, "clones_observed_at": "2026-12-04T10:00:00Z"} for date, value in dates.items()}}}}
         root = ET.fromstring(self.r.render_chart(history, NOW))
         namespace = {"s": "http://www.w3.org/2000/svg"}
-        group = next((g for g in root.findall("s:g", namespace) if g.get("aria-label") == "Research software"), None)
-        self.assertIsNotNone(group, "Chart needs an accessible group for each category")
+        group = next((g for g in root.findall("s:g", namespace) if g.get("aria-label") == "SAGE"), None)
+        self.assertIsNotNone(group, "Chart needs an accessible group for each repository")
         paths = [p for p in group.findall("s:path", namespace) if p.get("fill") == "none"]
         self.assertEqual(len(paths), 2, "Missing December 2 must split the line into separate segments")
         titles = [t.text for t in group.findall("s:circle/s:title", namespace)]
-        self.assertIn("2026-12-03: 0 views", titles)
+        self.assertIn("2026-12-03: 0 clones", titles)
 
-    def test_single_view_has_singular_accessible_point_label(self):
+    def test_single_clone_has_singular_accessible_point_label(self):
         import xml.etree.ElementTree as ET
-        history = {"repositories": {name: {"daily": {"2026-12-03": {"views": int(name == "SAGE"), "views_observed_at": "2026-12-04T10:00:00Z"}}}
+        history = {"repositories": {name: {"daily": {"2026-12-03": {"clones": int(name == "SAGE"), "clones_observed_at": "2026-12-04T10:00:00Z"}}}
                                     for name, category in BASE_REPOS if category == "Research software"}}
         root = ET.fromstring(self.r.render_chart(history, NOW))
         titles = [t.text for t in root.findall(".//{http://www.w3.org/2000/svg}circle/{http://www.w3.org/2000/svg}title")]
-        self.assertIn("2026-12-03: 1 view", titles)
+        self.assertIn("2026-12-03: 1 clone", titles)
 
 
 if __name__ == "__main__":
