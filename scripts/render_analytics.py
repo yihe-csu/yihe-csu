@@ -8,7 +8,6 @@ from html import escape
 from update_activity import OWNER
 from project_catalog import DISPLAY_LIMIT, projects
 from analytics_style import colors as palette_colors, theme
-from render_metric_cards import render_metric_card
 from smooth_curve import pchip_path
 
 
@@ -57,43 +56,47 @@ def number(value):
     return "—" if value is None else f"{value:,}"
 
 
-def card_values(record,now):
-    data={metric:get_metric(record,metric) for metric in ("clones","views","stars","forks","downloads")}
-    data.update(cloners=record.get("windows",{}).get("clones",{}).get("uniques"),
-                visitors=record.get("windows",{}).get("views",{}).get("uniques"))
-    data['stale_metrics']=[m for m in ("clones","views","stars","forks","downloads") if data[m] is not None and stale(record,m,now)]
-    known=[data[m] is not None for m in ("clones","views","stars","forks","downloads")]
-    data['status']=("unavailable" if not any(known) else "stale" if data['stale_metrics'] else "partial" if not all(known) else None)
-    return data
+def metric_cell(record, metric, now, *, bold=False):
+    value = get_metric(record, metric)
+    text = number(value)
+    if bold and value is not None:
+        text = f'**{text}**'
+    if metric in ('clones', 'views'):
+        text += ' / ' + number(record.get('windows', {}).get(metric, {}).get('uniques'))
+    if value is not None and stale(record, metric, now):
+        text += ' <sub>stale</sub>'
+    return text
 
-def card_alt(data):
-    def pair(metric,unique):return number(data[metric])+" / "+number(data[unique])+(" †" if metric in data['stale_metrics'] else "")
-    return (f"Clones {pair('clones','cloners')}; Views {pair('views','visitors')}; Stars {number(data['stars'])}; "
-            f"Forks {number(data['forks'])}; Downloads {number(data['downloads'])}"+(f"; {data['status']}" if data['status'] else ""))
 
-def render_card_assets(history,now):
-    selected=selected_projects(history);records=history.get('repositories',{})
-    maximum=max((get_metric(records[name],'clones') or 0 for name,_ in selected),default=0)
-    assets={}
+def render_bar_assets(history):
+    selected = selected_projects(history)
+    records = history.get('repositories', {})
+    maximum = max((get_metric(records[name], 'clones') or 0 for name, _ in selected), default=0)
+    assets = {}
     for index in range(DISPLAY_LIMIT):
-        data=card_values(records[selected[index][0]] if index<len(selected) else {},now)
-        for dark in (False,True):
-            for mobile in (False,True):
-                variant=('mobile-' if mobile else '')+('dark' if dark else 'light')
-                assets[f'assets/analytics/card-{index+1}-{variant}.svg']=render_metric_card(data,index,max_clones=maximum,dark=dark,mobile=mobile)
+        value = get_metric(records[selected[index][0]], 'clones') if index < len(selected) else None
+        fraction = 0 if value is None or maximum <= 0 else min(max(value / maximum, 0), 1)
+        for dark in (False, True):
+            variant = 'dark' if dark else 'light'
+            fill, track = ('#94a3b8', '#30363d') if dark else ('#64748b', '#e5e7eb')
+            assets[f'assets/analytics/clones-{index+1}-{variant}.svg'] = (
+                '<svg xmlns="http://www.w3.org/2000/svg" width="48" height="4" viewBox="0 0 48 4">'
+                '<title>Relative clones; full width is the largest displayed count</title>'
+                f'<rect id="clone-track" width="48" height="4" rx="2" fill="{track}"/>'
+                f'<rect id="clone-bar" width="{48*fraction:.3f}" height="4" rx="2" fill="{fill}"/>'
+                '</svg>\n')
     return assets
 
 def render_block(history, now):
     repos=history.get('repositories',{})
-    lines=['| Repository | Metrics |','| --- | --- |']
+    lines=['| Repository | Clones&nbsp;/&nbsp;cloners<br><sub>~14d</sub> | Views&nbsp;/&nbsp;visitors<br><sub>~14d</sub> | Stars | Downloads |',
+           '| --- | ---: | ---: | ---: | ---: |']
     for index,(name,_) in enumerate(selected_projects(history)):
-        prefix=f'./assets/analytics/card-{index+1}'
-        alt=escape(card_alt(card_values(repos[name],now)),quote=True)
-        picture=(f'<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{prefix}-mobile-dark.svg">'
-                 f'<source media="(max-width: 600px)" srcset="{prefix}-mobile-light.svg">'
-                 f'<source media="(prefers-color-scheme: dark)" srcset="{prefix}-dark.svg">'
-                 f'<img src="{prefix}-light.svg" width="100%" alt="{alt}"></picture>')
-        lines.append(f'| [{name}](https://github.com/{OWNER}/{name}) | {picture} |')
+        prefix=f'./assets/analytics/clones-{index+1}'
+        bar=(f'<picture><source media="(prefers-color-scheme: dark)" srcset="{prefix}-dark.svg">'
+             f'<img src="{prefix}-light.svg" width="48" height="4" alt=""></picture>')
+        values = [metric_cell(repos[name], m, now, bold=(m=='clones')) for m in ('clones','views','stars','downloads')]
+        lines.append(f'| [{name}](https://github.com/{OWNER}/{name}) | {bar} {values[0]} | ' + ' | '.join(values[1:]) + ' |')
     lines += ["", "<picture>",
               '  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">',
               '  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top-ranked repositories by latest reported clone counts; gaps indicate missing data" width="760">',

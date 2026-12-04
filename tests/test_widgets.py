@@ -1,4 +1,4 @@
-"""Rendering behavior of honest smooth curves and compact metric cards."""
+"""Rendering behavior of honest smooth curves and restrained clone bars."""
 import importlib
 import math
 from pathlib import Path
@@ -55,22 +55,19 @@ class CurveTests(unittest.TestCase):
             with self.assertRaises(ValueError):self.curve.pchip_path(points)
 
 
-class CardTests(unittest.TestCase):
+class PresentationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        try: cls.cards=importlib.import_module("render_metric_cards");cls.style=importlib.import_module("analytics_style")
-        except ModuleNotFoundError:cls.cards=cls.style=None
+        cls.style=importlib.import_module("analytics_style")
 
-    def setUp(self):self.assertIsNotNone(self.cards,"Metric cards not implemented")
-
-    def test_card_zero_is_distinct_from_missing_and_stale_is_visible(self):
-        data={"clones":0,"cloners":0,"views":None,"visitors":None,"stars":1,"forks":0,"downloads":None,"status":"stale"}
-        for mobile in [False,True]:
-            root=ET.fromstring(self.cards.render_metric_card(data,0,max_clones=10,mobile=mobile))
-            texts=[t.text for t in root.findall('.//{http://www.w3.org/2000/svg}text')]
-            self.assertIn("0",texts)
-            self.assertIn("—",texts)
-            self.assertIn("stale",texts)
+    def test_native_table_distinguishes_zero_missing_and_stale_values(self):
+        history={'repositories':{'One':{'windows':{'clones':{'count':0,'uniques':0,'observed_at':NOW.isoformat()}}}}}
+        block=renderer.render_block(history,NOW)
+        self.assertIn('**0** / 0',block)
+        self.assertIn('— / —',block)
+        self.assertNotIn('<sub>stale</sub>',block)
+        history['repositories']['One']['errors']={'clones':'HTTP 403'}
+        self.assertIn('**0** / 0 <sub>stale</sub>',renderer.render_block(history,NOW))
 
     def test_palette_is_fixed_distinct_and_contrasts_with_each_background(self):
         def luminance(value):
@@ -85,16 +82,19 @@ class CardTests(unittest.TestCase):
                 fg=luminance(color)
                 self.assertGreaterEqual((max(bg,fg)+.05)/(min(bg,fg)+.05),3.0)
 
-    def test_card_bar_length_represents_clone_ratio_without_false_minimum(self):
-        data={"clones":25,"cloners":2,"views":4,"visitors":1,"stars":0,"forks":0,"downloads":0,"status":None}
-        root=ET.fromstring(self.cards.render_metric_card(data,0,max_clones=100))
+    def test_monochrome_bar_length_represents_clone_ratio_without_false_minimum(self):
+        history={'repositories':{name:{'windows':{'clones':{'count':n}}} for name,n in [('Top',100),('Middle',25),('Zero',0)]}}
+        assets=renderer.render_bar_assets(history)
+        root=ET.fromstring(assets['assets/analytics/clones-2-light.svg'])
         track=root.find('.//*[@id="clone-track"]');bar=root.find('.//*[@id="clone-bar"]')
         self.assertAlmostEqual(float(bar.get("width"))/float(track.get("width")),.25)
-        data['clones']=0
-        root=ET.fromstring(self.cards.render_metric_card(data,0,max_clones=100))
+        root=ET.fromstring(assets['assets/analytics/clones-3-light.svg'])
         self.assertEqual(float(root.find('.//*[@id="clone-bar"]').get('width')),0)
+        for variant in ('light','dark'):
+            fills={ET.fromstring(assets[f'assets/analytics/clones-{i}-{variant}.svg']).find('.//*[@id="clone-bar"]').get('fill') for i in range(1,8)}
+            self.assertEqual(len(fills),1)
 
-    def test_card_and_chart_use_same_color_and_chart_curves_are_solid(self):
+    def test_chart_keeps_its_palette_and_solid_smooth_curves(self):
         history={"repositories":{"One":{"windows":{"clones":{"count":2}},"daily":{
             "2026-12-01":{"clones":0,"clones_observed_at":"2026-12-04T10:00:00Z"},
             "2026-12-02":{"clones":10,"clones_observed_at":"2026-12-04T10:00:00Z"},
@@ -109,10 +109,9 @@ class CardTests(unittest.TestCase):
 
     def test_all_rank_assets_are_refreshed_when_the_display_cohort_shrinks(self):
         history={"repositories": {f"Repo{i}":{"windows":{"clones":{"count":i+1}}} for i in range(7)}}
-        first=renderer.render_card_assets(history,NOW)
-        self.assertEqual(len(first),28)
-        second=renderer.render_card_assets({"repositories":{"OnlyOne":{}}},NOW)
+        first=renderer.render_bar_assets(history)
+        self.assertEqual(len(first),14)
+        second=renderer.render_bar_assets({"repositories":{"OnlyOne":{}}})
         self.assertEqual(set(first),set(second))
-        text=' '.join(ET.fromstring(second['assets/analytics/card-7-light.svg']).itertext())
-        self.assertIn('unavailable',text)
-        self.assertNotIn('Clones 7 /',text)
+        root=ET.fromstring(second['assets/analytics/clones-7-light.svg'])
+        self.assertEqual(float(root.find('.//*[@id="clone-bar"]').get('width')),0)
