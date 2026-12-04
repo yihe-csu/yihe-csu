@@ -43,20 +43,21 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 
 ### Research software
 
-| Project | What it does |
-| --- | --- |
-| **CoProjNet**<br>[Code](https://github.com/yihe-csu/CoProjNet) · [Docs](https://coprojnet-tutorials.readthedocs.io/en/latest/) · [Data](https://doi.org/10.6084/m9.figshare.35214241) | Neuronal projection prediction, spatial mapping and unmeasured-target candidate prioritization |
-| **SAGE**<br>[Code](https://github.com/yihe-csu/SAGE) | Spatially aware gene selection and dual-view spatial domain identification |
-| **stEDGE**<br>[Code](https://github.com/yihe-csu/stEDGE) · [Docs](https://stedge-tutorials.readthedocs.io/en/latest/) | Boundary-guided tissue hierarchies and transition interfaces |
-| **NicheMap**<br>[Code](https://github.com/yihe-csu/NicheMap) · [Docs](https://nichemap-tutorials.readthedocs.io/en/latest/) | Spatial niche identification and cell-type neighborhood analysis |
+| Logo | Project | What it does |
+| :---: | --- | --- |
+| [<img src="./assets/logos/coprojnet.png" width="112" alt="CoProjNet logo">](https://github.com/yihe-csu/CoProjNet) | **CoProjNet**<br>[Code](https://github.com/yihe-csu/CoProjNet) · [Docs](https://coprojnet-tutorials.readthedocs.io/en/latest/) · [Data](https://doi.org/10.6084/m9.figshare.35214241) | Neuronal projection prediction, spatial mapping and unmeasured-target candidate prioritization |
+| [<img src="./assets/logos/sage.png" width="112" alt="SAGE logo">](https://github.com/yihe-csu/SAGE) | **SAGE**<br>[Code](https://github.com/yihe-csu/SAGE) | Spatially aware gene selection and dual-view spatial domain identification |
+| [<img src="./assets/logos/stedge.png" width="112" alt="stEDGE logo">](https://github.com/yihe-csu/stEDGE) | **stEDGE**<br>[Code](https://github.com/yihe-csu/stEDGE) · [Docs](https://stedge-tutorials.readthedocs.io/en/latest/) | Boundary-guided tissue hierarchies and transition interfaces |
+| [<img src="./assets/logos/nichemap.png" width="112" alt="NicheMap logo">](https://github.com/yihe-csu/NicheMap) | **NicheMap**<br>[Code](https://github.com/yihe-csu/NicheMap) · [Docs](https://nichemap-tutorials.readthedocs.io/en/latest/) | Spatial niche identification and cell-type neighborhood analysis |
 
 ### Developer tools
 
-| Project | What it does |
-| --- | --- |
-| **AgentBar**<br>[Code](https://github.com/yihe-csu/AgentBar) · [Releases](https://github.com/yihe-csu/AgentBar/releases) | Windows taskbar monitor for Antigravity and Codex quotas and task status |
-| **GravityHUD**<br>[Code](https://github.com/yihe-csu/GravityHUD) · [Releases](https://github.com/yihe-csu/GravityHUD/releases) | Lightweight Antigravity title-bar HUD for local quota and usage visibility |
-| **CodexHUD**<br>[Code](https://github.com/yihe-csu/CodexHUD) · [Releases](https://github.com/yihe-csu/CodexHUD/releases) | Native Windows Codex HUD for quota and session usage visibility |
+| Logo | Project | What it does |
+| :---: | --- | --- |
+| [<img src="./assets/logos/agentbar.png" width="48" alt="AgentBar logo">](https://github.com/yihe-csu/AgentBar) | **AgentBar**<br>[Code](https://github.com/yihe-csu/AgentBar) · [Releases](https://github.com/yihe-csu/AgentBar/releases) | Windows taskbar monitor for Antigravity and Codex quotas and task status |
+| [<img src="./assets/logos/gravityhud.png" width="48" alt="GravityHUD logo">](https://github.com/yihe-csu/GravityHUD) | **GravityHUD**<br>[Code](https://github.com/yihe-csu/GravityHUD) · [Releases](https://github.com/yihe-csu/GravityHUD/releases) | Lightweight Antigravity title-bar HUD for local quota and usage visibility |
+| [<img src="./assets/logos/codexhud.png" width="48" alt="CodexHUD logo">](https://github.com/yihe-csu/CodexHUD) | **CodexHUD**<br>[Code](https://github.com/yihe-csu/CodexHUD) · [Releases](https://github.com/yihe-csu/CodexHUD/releases) | Native Windows Codex HUD for quota and session usage visibility |
+| [<img src="./assets/logos/agentnotifier.svg" width="48" alt="AgentNotifier logo">](https://github.com/yihe-csu/AgentNotifier) | **AgentNotifier**<br>[Code](https://github.com/yihe-csu/AgentNotifier) | Mobile notifications for Codex and Antigravity progress, completion, approval prompts and quota status |
 
 ### Latest releases & activity
 

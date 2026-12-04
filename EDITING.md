@@ -7,6 +7,7 @@
 - `README.md`：手工维护简介、代表成果、科研软件及完整题录。`ACTIVITY:START/END`之间的活动表由脚本自动更新。
 - `data/papers.json`：题录参考数据；更改论文信息时，与README及独立主页的同名记录同步。
 - `assets/research/`：SAGE、stEDGE、CoProjNet原有缩略图和放大图。
+- `assets/logos/`：两张项目表的官方 logo；科研项目保留横向字标，工具图标以48px展示。来源与缩略规则见`docs/project-logos.md`；新增项目时同步维护图片、表格和文件清单。
 - `scripts/update_activity.py`：从GitHub读取仓库活动；没有Release时显示默认分支，不虚构版本号。
 - `scripts/update_analytics.py`：采集项目级统计并按日期覆盖历史；`render_analytics.py`生成带原生仓库链接的卡片榜单及浅色/深色SVG。统计区只保留榜单与图表，指标说明放在文档。
 - 文末`Project analytics`默认折叠；自动采集本人全部公开非Fork仓库，表格与图表共用Clones降序前7名。图中每条线是一个仓库的每日克隆次数，未上榜项目继续采集和保存历史。
