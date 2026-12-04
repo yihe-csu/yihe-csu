@@ -22,7 +22,7 @@ REPOS = [
     ("CoProjNet", "Research software"),
     ("SAGE", "Research software"),
     ("stEDGE", "Research software"),
-    ("NicheMap", "Research software"),
+    ("AgentNotifier", "AI developer tool"),
     ("AgentBar", "AI developer tool"),
     ("GravityHUD", "AI developer tool"),
     ("CodexHUD", "AI developer tool"),

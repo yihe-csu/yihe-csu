@@ -75,14 +75,14 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 ### Project analytics
 
 <!-- ANALYTICS:START -->
-**7 projects** · **6 stars** · **0 forks** · **— views / — clones** (14d)
+**7 projects** · **— stars** · **— forks** · **— views / — clones** (reported windows)
 
 | Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
 | --- | ---: | ---: | ---: | ---: |
 | [CoProjNet](https://github.com/yihe-csu/CoProjNet) | 0 / 0 | 0 / 0 | 0 · 0 | 0 |
 | [SAGE](https://github.com/yihe-csu/SAGE) | — / — | — / — | 1 · 0 | 0 |
 | [stEDGE](https://github.com/yihe-csu/stEDGE) | — / — | — / — | 2 · 0 | 0 |
-| [NicheMap](https://github.com/yihe-csu/NicheMap) | — / — | — / — | 0 · 0 | 0 |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | — / — | — / — | — · — | — |
 | [AgentBar](https://github.com/yihe-csu/AgentBar) | 3 / 2 | 42 / 27 | 1 · 0 | 3 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | 35 / 2 | 111 / 58 | 1 · 0 | 2 |
 | [CodexHUD](https://github.com/yihe-csu/CodexHUD) | 15 / 3 | 96 / 55 | 1 · 0 | 2 |
@@ -92,7 +92,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
   <img src="./assets/analytics/traffic-light.svg" alt="Daily repository views by project category over the last 28 complete UTC days; gaps indicate missing data" width="760">
 </picture>
 
-<sub>¹ GitHub's rolling 14-day window; unique visitors/cloners are per repository, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
+<sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. Unique visitors/cloners are per repository/window, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
 
 <sub>Comparison awaits 28 complete UTC days of coverage. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T07:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
 <!-- ANALYTICS:END -->

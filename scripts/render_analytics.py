@@ -64,10 +64,14 @@ def render_block(history, now):
     def total(metric):
         values = [get_metric(repos.get(name, {}), metric) for name, _ in REPOS]
         available = all(value is not None and not stale(repos.get(name, {}), metric, now) for (name, _), value in zip(REPOS, values))
+        if metric in ("views", "clones"):
+            bounds = {(repos.get(name, {}).get("windows", {}).get(metric, {}).get("start_date"),
+                       repos.get(name, {}).get("windows", {}).get(metric, {}).get("end_date")) for name, _ in REPOS}
+            available = available and len(bounds) == 1 and all(start and end for start, end in bounds)
         return number(sum(values)) if available else "—"
 
     lines = [f"**{len(REPOS)} projects** · **{total('stars')} stars** · **{total('forks')} forks** · "
-             f"**{total('views')} views / {total('clones')} clones** (14d)", "",
+             f"**{total('views')} views / {total('clones')} clones** (reported windows)", "",
              "| Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |",
              "| --- | ---: | ---: | ---: | ---: |"]
     for name, _ in REPOS:
@@ -96,7 +100,8 @@ def render_block(history, now):
               '  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">',
               '  <img src="./assets/analytics/traffic-light.svg" alt="Daily repository views by project category over the last 28 complete UTC days; gaps indicate missing data" width="760">',
               "</picture>", "",
-              "<sub>¹ GitHub's rolling 14-day window; unique visitors/cloners are per repository, not summed across days or projects. "
+              "<sub>¹ Latest reported ~14d windows; reporting may lag. Totals hidden when windows differ; exact UTC bounds in saved data. "
+              "Unique visitors/cloners are per repository/window, not summed across days or projects. "
               "² Published release-asset downloads, including prereleases; source archives excluded. "
               "— unavailable; † last successful value, currently stale.</sub>", "",
               f"<sub>{trend} Scheduled hourly via GitHub Actions; latest collection attempt: {updated}. "

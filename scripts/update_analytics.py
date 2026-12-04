@@ -85,20 +85,21 @@ def merge_traffic(record, metric, payload, now):
             raise ValueError("Traffic timestamp must be UTC midnight")
         date = timestamp.date()
         value, uniques = count(row["count"]), count(row["uniques"])
-        if uniques > value or date > today or date < today - dt.timedelta(days=14) or date.isoformat() in rows:
+        if uniques > value or date > today or date.isoformat() in rows:
             raise ValueError("Invalid daily traffic")
         rows[date.isoformat()] = {metric: value, unique_key: uniques, metric + "_observed_at": stamp(now)}
     if sum(row[metric] for row in rows.values()) != total:
         raise ValueError("Incomplete traffic response")
-    # A successful window covers these 14 dates, even if GitHub omits zero days.
-    # Older returned boundary dates are kept; no older prehistory is fabricated.
-    for offset in range(14):
-        rows.setdefault((today - dt.timedelta(days=offset)).isoformat(),
-                        {metric: 0, unique_key: 0, metric + "_observed_at": stamp(now)})
+    dates = sorted(rows)
+    if dates and dt.date.fromisoformat(dates[-1]) - dt.date.fromisoformat(dates[0]) > dt.timedelta(days=14):
+        raise ValueError("Traffic response exceeds one reporting window")
+    # GitHub's latest window can lag wall-clock time. Preserve returned dates;
+    # omitted dates are unknown, including successful empty responses.
     for date, row in rows.items():
         record.setdefault("daily", {}).setdefault(date, {}).update(row)
     record.setdefault("windows", {})[metric] = {
-        "count": total, "uniques": unique, "observed_at": stamp(now)}
+        "count": total, "uniques": unique, "observed_at": stamp(now),
+        "start_date": dates[0] if dates else None, "end_date": dates[-1] if dates else None}
 
 
 def pages(api, path):

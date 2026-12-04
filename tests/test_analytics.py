@@ -65,11 +65,31 @@ class AnalyticsTests(unittest.TestCase):
         self.assertEqual(record["daily"]["2026-12-03"]["clones"], 2)
         self.assertEqual(record["windows"]["views"]["uniques"], 4)
 
-    def test_successful_empty_window_is_zero_and_old_history_survives(self):
+    def test_successful_empty_window_does_not_invent_dates(self):
         record = {"daily": {"2026-10-01": {"views": 19}}, "windows": {}}
         self.a.merge_traffic(record, "views", {"count": 0, "uniques": 0, "views": []}, NOW)
-        self.assertEqual(record["daily"]["2026-12-03"]["views"], 0)
+        self.assertNotIn("2026-12-03", record["daily"])
+        self.assertEqual(record["windows"]["views"]["count"], 0)
         self.assertEqual(record["daily"]["2026-10-01"]["views"], 19)
+
+    def test_delayed_api_window_preserves_actual_bounds_without_filling_recent_dates(self):
+        record = {"daily": {}, "windows": {}}
+        payload = {"count": 6, "uniques": 4, "views": [
+            {"timestamp": "2026-11-19T00:00:00Z", "count": 3, "uniques": 3},
+            {"timestamp": "2026-12-02T00:00:00Z", "count": 3, "uniques": 1}]}
+        self.a.merge_traffic(record, "views", payload, NOW)
+        self.assertEqual(record["windows"]["views"]["start_date"], "2026-11-19")
+        self.assertEqual(record["windows"]["views"]["end_date"], "2026-12-02")
+        self.assertNotIn("2026-12-03", record["daily"])
+        self.assertNotIn("2026-12-04", record["daily"])
+
+    def test_different_repository_windows_do_not_produce_a_shared_period_total(self):
+        history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
+        window = history["repositories"]["SAGE"]["windows"]["views"]
+        window.update(start_date="2026-11-19", end_date="2026-12-02")
+        block = self.r.render_block(history, NOW)
+        self.assertIn("**— views / 21 clones**", block)
+        self.assertIn("windows differ", block)
 
     def test_invalid_payload_does_not_partially_modify_history(self):
         record = {"daily": {"2026-12-03": {"views": 8}}, "windows": {}}
@@ -133,7 +153,7 @@ class AnalyticsTests(unittest.TestCase):
     def test_window_unique_count_is_not_sum_of_daily_uniques(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
         record = history["repositories"]["SAGE"]
-        record["daily"]["2026-12-02"]["view_uniques"] = 4
+        record["daily"].setdefault("2026-12-02", {})["view_uniques"] = 4
         block = self.r.render_block(history, NOW)
         self.assertIn("9 / 4", block)
 
@@ -141,7 +161,7 @@ class AnalyticsTests(unittest.TestCase):
         history = {"repositories": {name: {"category": cat, "daily": {"2026-12-03": {"views": 2, "views_observed_at": "2026-12-04T10:00:00Z"}}}
                                     for name, cat in self.a.REPOS}}
         series = self.r.category_series(history, NOW)
-        self.assertEqual(series["Research software"][-1], 8)
+        self.assertEqual(series["Research software"][-1], 6)
         self.assertIsNone(series["Research software"][-2])
         del history["repositories"]["SAGE"]["daily"]["2026-12-03"]
         self.assertIsNone(self.r.category_series(history, NOW)["Research software"][-1])
@@ -218,17 +238,23 @@ class AnalyticsTests(unittest.TestCase):
 
     def test_overnight_failure_does_not_finalize_yesterdays_partial_data(self):
         history = self.a.collect({"schema_version": 1, "repositories": {}}, FixtureAPI(), NOW)
+        partial = traffic(5, 3)
+        partial["views"][0]["timestamp"] = "2026-12-04T00:00:00Z"
+        for record in history["repositories"].values():
+            self.a.merge_traffic(record, "views", partial, NOW)
         tomorrow = NOW + dt.timedelta(days=1)
         failures = {f"/repos/yihe-csu/{name}/traffic/views?per=day": "HTTP 403" for name, _ in self.a.REPOS}
         updated = self.a.collect(history, FixtureAPI(failures), tomorrow)
         series = self.r.category_series(updated, tomorrow)
         self.assertIsNone(series["Research software"][-1])
         self.assertIsNone(series["AI developer tool"][-1])
-        self.assertEqual(series["Research software"][-2], 36)
+        self.assertEqual(series["Research software"][-2], 27)
 
     def test_later_success_confirms_and_replaces_prior_partial_day(self):
         record = {"daily": {}, "windows": {}}
-        self.a.merge_traffic(record, "views", traffic(), NOW)
+        partial = traffic()
+        partial["views"][0]["timestamp"] = "2026-12-04T00:00:00Z"
+        self.a.merge_traffic(record, "views", partial, NOW)
         payload = traffic(11, 5)
         payload["views"][0]["timestamp"] = "2026-12-04T00:00:00Z"
         self.a.merge_traffic(record, "views", payload, NOW + dt.timedelta(days=1))
