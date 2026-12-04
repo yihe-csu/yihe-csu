@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import hashlib
 import os
 import re
 import urllib.error
@@ -18,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 OWNER = "yihe-csu"
 REPOS = [
+    ("CoProjNet", "Research software"),
     ("SAGE", "Research software"),
     ("stEDGE", "Research software"),
     ("NicheMap", "Research software"),
@@ -91,6 +93,22 @@ def build_table() -> str:
     return "\n".join(lines)
 
 
+def refresh_manifest() -> None:
+    """Refresh the maintained snapshot when the activity block changes."""
+    path = ROOT / "MANIFEST.json"
+    if not path.is_file():
+        return
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    for entry in manifest["files"]:
+        target = (ROOT / entry["path"]).resolve()
+        if not target.is_relative_to(ROOT.resolve()) or target == path.resolve():
+            raise ValueError("Unsafe manifest entry")
+        data = target.read_bytes()
+        entry.update(bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
+    manifest["snapshot_date"] = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
 def main() -> None:
     text = README.read_text(encoding="utf-8")
     pattern = re.compile(
@@ -106,6 +124,7 @@ def main() -> None:
         print("README.md updated.")
     else:
         print("README.md already up to date.")
+    refresh_manifest()
 
 
 if __name__ == "__main__":

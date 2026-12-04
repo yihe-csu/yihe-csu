@@ -1,11 +1,41 @@
 {
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-04",
   "local_review_directory_excluded": "_local/",
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 59,
+      "sha256": "b92e5ce98446e7bb60a155fa99ceddf79253cbf580da590f4203263f9b720ca8"
+    },
+    {
+      "path": ".github/workflows/update-readme.yml",
+      "bytes": 978,
+      "sha256": "9c09d740db8d8c92fa10e0362785798e66211757e174d81bd887883593f9f47a"
+    },
+    {
       "path": ".gitignore",
-      "bytes": 41,
-      "sha256": "d510e42fb64a28346289f3ff57abb20932db8506b8b6722456af8d2d0e090f8c"
+      "bytes": 37,
+      "sha256": "567873e86dfaa85df68ac4e7460e7b6734e104c44160c48193726c97a08d1ed5"
+    },
+    {
+      "path": "EDITING.md",
+      "bytes": 2017,
+      "sha256": "e757c0061913734bb4178860422de883a60c77c29ac1914028dc4c684d7a6dd4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10962,
+      "sha256": "6f230b966284ffa1af23669eb81e69f952d872ce994f946c02409522fe42d8c3"
+    },
+    {
+      "path": "assets/header-dark.svg",
+      "bytes": 2923,
+      "sha256": "60a009d01bdfad6a19e9240e2a131eb683e9dcd577c7c51ff89784647dce0ce7"
+    },
+    {
+      "path": "assets/header-light.svg",
+      "bytes": 2923,
+      "sha256": "dd6efb203ab0e45e4e7f1b2459f8f767209257b966880e795e239b79a80b1020"
     },
     {
       "path": "assets/research/coprojnet-full.webp",
@@ -39,18 +69,13 @@
     },
     {
       "path": "data/papers.json",
-      "bytes": 8754,
-      "sha256": "1497a4d57bcbcbbcb898a87abda312d750b3dd6d5b4634c6b283e613d31c481b"
+      "bytes": 8699,
+      "sha256": "14f0998a1ba38a26c38ae2915b3339faf52578e57abcf193e9d77d92a0125254"
     },
     {
-      "path": "EDITING.md",
-      "bytes": 2212,
-      "sha256": "61ebc6deba42fff87b08dd2fb5b92aecd06a4f7830d8d3d19263120a077b5f5e"
-    },
-    {
-      "path": "README.md",
-      "bytes": 8285,
-      "sha256": "726c2f1133fba615e4611eb49a7f546e18babdd7b6f0e7c1ac4b39ff4ba291d3"
+      "path": "scripts/update_activity.py",
+      "bytes": 4303,
+      "sha256": "0ccf1f6798e142b6f22a45046451e5b1ca800220735b0fdf965d385bb8bc21f1"
     }
   ]
 }

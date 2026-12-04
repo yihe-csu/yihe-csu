@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "papers": [
     {
       "id": "sage",
@@ -64,7 +64,11 @@
       "venue": null,
       "year": null,
       "summary_en": "Co-projection-aware learning from gene expression and anatomical position for multi-target neuronal projection prediction.",
-      "public_links": {},
+      "public_links": {
+        "code": "https://github.com/yihe-csu/CoProjNet",
+        "docs": "https://coprojnet-tutorials.readthedocs.io/en/latest/",
+        "data": "https://doi.org/10.6084/m9.figshare.35214241"
+      },
       "relation": null
     },
     {

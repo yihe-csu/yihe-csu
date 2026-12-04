@@ -4,7 +4,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 
 [Website](https://yihe-csu.github.io) ([中文](https://yihe-csu.github.io/zh.html)) · [ORCID](https://orcid.org/0009-0005-7430-428X) · [Email](mailto:yihe_csu@csu.edu.cn) · [Research](#research) · [Research software](#research-software) · [Full paper list](#publications-and-manuscripts)
 
-> **Recent (2026):** **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD** & **CodexHUD**.
+> **Recent (2026):** **CoProjNet** [code](https://github.com/yihe-csu/CoProjNet), [six tutorials](https://coprojnet-tutorials.readthedocs.io/en/latest/) and [data](https://doi.org/10.6084/m9.figshare.35214241) released · **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD** & **CodexHUD**.
 
 ### Research
 
@@ -24,7 +24,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
   </tr>
   <tr>
     <td width="176"><a href="./assets/research/coprojnet-full.webp"><img src="./assets/research/coprojnet.webp" width="176" alt="CoProjNet method overview"></a></td>
-    <td><strong>CoProjNet: Co-projection-aware learning for transcriptome-based neuronal projection prediction</strong><br><em>Preparing for submission</em> · <strong>Yi He</strong> et al.<br><a href="./assets/research/coprojnet-full.webp">Figure</a></td>
+    <td><strong>CoProjNet: Co-projection-aware learning for transcriptome-based neuronal projection prediction</strong><br><em>Preparing for submission</em> · <strong>Yi He</strong> et al.<br><a href="https://github.com/yihe-csu/CoProjNet">Code</a> · <a href="https://coprojnet-tutorials.readthedocs.io/en/latest/">Docs</a> · <a href="https://doi.org/10.6084/m9.figshare.35214241">Data</a> · <a href="./assets/research/coprojnet-full.webp">Figure</a></td>
   </tr>
 </table>
 
@@ -43,6 +43,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 
 | Project | What it does |
 | --- | --- |
+| **CoProjNet**<br>[Code](https://github.com/yihe-csu/CoProjNet) · [Docs](https://coprojnet-tutorials.readthedocs.io/en/latest/) · [Data](https://doi.org/10.6084/m9.figshare.35214241) | Neuronal projection prediction, spatial mapping and unmeasured-target candidate prioritization |
 | **SAGE**<br>[Code](https://github.com/yihe-csu/SAGE) | Spatially aware gene selection and dual-view spatial domain identification |
 | **stEDGE**<br>[Code](https://github.com/yihe-csu/stEDGE) · [Docs](https://stedge-tutorials.readthedocs.io/en/latest/) | Boundary-guided tissue hierarchies and transition interfaces |
 | **NicheMap**<br>[Code](https://github.com/yihe-csu/NicheMap) · [Docs](https://nichemap-tutorials.readthedocs.io/en/latest/) | Spatial niche identification and cell-type neighborhood analysis |
@@ -60,6 +61,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 <!-- ACTIVITY:START -->
 | Repository | Category | Latest | Updated | Stars |
 | --- | --- | --- | --- | ---: |
+| [**CoProjNet**](https://github.com/yihe-csu/CoProjNet) | Research software | `main` | `2026-12-04` | 0 |
 | [**AgentBar**](https://github.com/yihe-csu/AgentBar) | AI developer tool | [`v1.0.0`](https://github.com/yihe-csu/AgentBar/releases/tag/v1.0.0) | `2026-12-03` | 1 |
 | [**GravityHUD**](https://github.com/yihe-csu/GravityHUD) | AI developer tool | [`v1.3.0`](https://github.com/yihe-csu/GravityHUD/releases/tag/v1.3.0) | `2026-12-03` | 1 |
 | [**CodexHUD**](https://github.com/yihe-csu/CodexHUD) | AI developer tool | [`v1.1.1`](https://github.com/yihe-csu/CodexHUD/releases/tag/v1.1.1) | `2026-12-02` | 1 |
@@ -87,7 +89,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 
 3. **CoProjNet: Co-projection-aware learning for transcriptome-based neuronal projection prediction**  
    **Yi He** et al.  
-   **Preparing for submission**.
+   **Preparing for submission**. [Code](https://github.com/yihe-csu/CoProjNet) · [Docs](https://coprojnet-tutorials.readthedocs.io/en/latest/) · [Data](https://doi.org/10.6084/m9.figshare.35214241).
 
 #### Datacenter networks and distributed training
 

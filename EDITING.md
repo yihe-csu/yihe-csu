@@ -1,31 +1,31 @@
-# GitHub README 成稿维护说明
+# GitHub个人主页README维护
 
-本目录保存2026年12月2日整理的紧凑学术README成稿，后续以此处的README.md和配图为修改对象。
+正式目录：`F:/GitHub_Item/yihe-csu-readme`。远端：`https://github.com/yihe-csu/yihe-csu`，分支`main`。
 
-## 文件
+## 内容入口
 
-- `README.md`：GitHub个人主页正文。直接修改此文件即可；没有后台生成器覆盖它。
-- `assets/research/`：SAGE、stEDGE、CoProjNet的三组缩略图与放大图。保留相对路径，随README一同上传。
-- `data/papers.json`：12条公开展示题录的参考数据，便于核对。修改该文件不会自动改写README。
-- `_local/preview.html`：当前成稿的本地渲染快照，双击可看；修改README后，该快照不会自动同步。
-- `_local/`中的浅色、深色和手机截图：本地审阅材料。`.gitignore`已排除此目录。
+- `README.md`：手工维护简介、代表成果、科研软件及完整题录。`ACTIVITY:START/END`之间的活动表由脚本自动更新。
+- `data/papers.json`：题录参考数据；更改论文信息时，与README及独立主页的同名记录同步。
+- `assets/research/`：SAGE、stEDGE、CoProjNet原有缩略图和放大图。
+- `scripts/update_activity.py`：从GitHub读取仓库活动；没有Release时显示默认分支，不虚构版本号。
+- `.github/workflows/update-readme.yml`：每日02:00 UTC（北京时间10:00）更新活动表，也可手动触发；README和文件清单一并提交。
+- `MANIFEST.json`：公开文件快照；自动活动更新会刷新现有条目哈希。新增文件时应先加入清单。
+- `_local/`：本地备份、预览与QA，已被Git忽略；旧预览不会随README自动刷新。
 
-## 维护方式
+## CoProjNet展示口径
 
-修改简介、代表成果、工具介绍或链接时，直接编辑README.md。更新论文状态时，同时核对代表成果区和折叠的完整题录；如保留参考JSON，也同步修改对应记录。
+论文状态仍为**Preparing for submission／投稿准备中**。公开资源：
 
-四篇展示署名按已确认口径使用`Yi He et al.`：CoProjNet、QuietPath、IteraPred、StepStagger。其余论文保留真实作者顺序。会议版与期刊扩展版分别维护。
+- Code：https://github.com/yihe-csu/CoProjNet
+- Docs：https://coprojnet-tutorials.readthedocs.io/en/latest/
+- Data：https://doi.org/10.6084/m9.figshare.35214241
 
-当前口径：SAGE已发表；stEDGE为预印本；CoProjNet准备投稿；CLB、RLB会议及期刊版、TaLB会议版已发表；TaLB期刊扩展二审；CoLB已录用；QuietPath、IteraPred、StepStagger在投。教育和奖项不展示。
+Figshare链接属于数据，不作为论文链接或论文DOI。CoProjNet、QuietPath、IteraPred、StepStagger保留已确认的`Yi He et al.`展示署名；其他论文保留真实作者顺序。
 
-## 后续上传
+## 修改与发布
 
-个人主页README对应公开仓库`yihe-csu/yihe-csu`：README.md应位于仓库根目录，assets目录与它同级。文件夹的本地名称不必等于仓库名称。
+1. 先检查工作区并同步远端，保留GitHub Actions自动提交。
+2. 手改README正文，同时更新题录JSON；`python scripts/update_activity.py`只更新活动表和现有清单条目。
+3. 检查浅色/深色和移动端显示、图片及链接，更新公开文件清单后提交并推送。
 
-上传README.md和assets/即可展示当前主页；EDITING.md、data/及MANIFEST.json可一同保留为维护资料。手动网页上传时，跳过_local目录；Git会按.gitignore忽略它。
-
-独立学术主页获得实际公开地址后，再在README顶部加入Academic homepage链接；目前未填入任何假定地址。
-
-本次仅整理本地文件，没有创建仓库、提交、推送或发布。
-
-参考：[GitHub个人主页README要求](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)。
+独立学术主页：https://yihe-csu.github.io/（英文）和https://yihe-csu.github.io/zh.html（中文）；源码另在`F:/GitHub_Item/yihe-csu-profile`维护。两项目不共用生成器。
