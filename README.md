@@ -142,19 +142,21 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 <summary><strong>Project analytics</strong></summary>
 
 <!-- ANALYTICS:START -->
-| Repository | Clones&nbsp;/&nbsp;cloners<br><sub>~14d</sub> | Views&nbsp;/&nbsp;visitors<br><sub>~14d</sub> | Stars | Downloads |
-| --- | ---: | ---: | ---: | ---: |
-| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **111** / 58 | 35 / 2 | 1 | 2 |
-| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **96** / 55 | 15 / 3 | 1 | 2 |
-| [AgentBar](https://github.com/yihe-csu/AgentBar) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-3-dark.svg"><img src="./assets/analytics/clones-3-light.svg" width="48" height="4" alt=""></picture> **42** / 27 | 3 / 2 | 1 | 3 |
-| [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **39** / 22 | 39 / 1 | 1 | 0 |
-| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **33** / 23 | 3 / 2 | 1 | 0 |
-| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-6-dark.svg"><img src="./assets/analytics/clones-6-light.svg" width="48" height="4" alt=""></picture> **31** / 23 | 5 / 1 | 1 | 0 |
-| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **22** / 15 | 0 / 0 | 1 | 0 |
+<sub>Recorded traffic totals · since 2026-11-19</sub>
+
+| Repository | Clones | Views | Stars | Downloads |
+| --- | :--- | ---: | ---: | ---: |
+| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **111** | 35 | 1 | 2 |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **96** | 15 | 1 | 2 |
+| [AgentBar](https://github.com/yihe-csu/AgentBar) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-3-dark.svg"><img src="./assets/analytics/clones-3-light.svg" width="48" height="4" alt=""></picture> **42** | 3 | 1 | 3 |
+| [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **39** | 39 | 1 | 0 |
+| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **33** | 3 | 1 | 0 |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-6-dark.svg"><img src="./assets/analytics/clones-6-light.svg" width="48" height="4" alt=""></picture> **31** | 5 | 1 | 0 |
+| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **22** | 0 | 1 | 0 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
-  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top-ranked repositories by latest reported clone counts; gaps indicate missing data" width="760">
+  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top repositories by recorded cumulative clones; gaps indicate missing data" width="760">
 </picture>
 <!-- ANALYTICS:END -->
 

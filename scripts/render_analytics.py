@@ -35,7 +35,9 @@ def repository_series(history, now):
 
 def get_metric(record, metric):
     if metric in ("views", "clones"):
-        return record.get("windows", {}).get(metric, {}).get("count")
+        # Sum latest saved daily observations, never overlapping API-window totals.
+        values = [row[metric] for row in record.get("daily", {}).values() if row.get(metric) is not None]
+        return sum(values) if values else None
     return record.get("metadata", {}).get(metric)
 
 
@@ -61,8 +63,6 @@ def metric_cell(record, metric, now, *, bold=False):
     text = number(value)
     if bold and value is not None:
         text = f'**{text}**'
-    if metric in ('clones', 'views'):
-        text += ' / ' + number(record.get('windows', {}).get(metric, {}).get('uniques'))
     if value is not None and stale(record, metric, now):
         text += ' <sub>stale</sub>'
     return text
@@ -89,8 +89,12 @@ def render_bar_assets(history):
 
 def render_block(history, now):
     repos=history.get('repositories',{})
-    lines=['| Repository | Clones&nbsp;/&nbsp;cloners<br><sub>~14d</sub> | Views&nbsp;/&nbsp;visitors<br><sub>~14d</sub> | Stars | Downloads |',
-           '| --- | ---: | ---: | ---: | ---: |']
+    dates = [date for name, _ in projects(history) for date, row in repos.get(name, {}).get('daily', {}).items()
+             if row.get('clones') is not None or row.get('views') is not None]
+    period = f' · since {min(dates)}' if dates else ''
+    lines=[f'<sub>Recorded traffic totals{period}</sub>', '',
+           '| Repository | Clones | Views | Stars | Downloads |',
+           '| --- | :--- | ---: | ---: | ---: |']
     for index,(name,_) in enumerate(selected_projects(history)):
         prefix=f'./assets/analytics/clones-{index+1}'
         bar=(f'<picture><source media="(prefers-color-scheme: dark)" srcset="{prefix}-dark.svg">'
@@ -99,7 +103,7 @@ def render_block(history, now):
         lines.append(f'| [{name}](https://github.com/{OWNER}/{name}) | {bar} {values[0]} | ' + ' | '.join(values[1:]) + ' |')
     lines += ["", "<picture>",
               '  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">',
-              '  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top-ranked repositories by latest reported clone counts; gaps indicate missing data" width="760">',
+              '  <img src="./assets/analytics/traffic-light.svg" alt="Daily clones for the top repositories by recorded cumulative clones; gaps indicate missing data" width="760">',
               "</picture>"]
     return "\n".join(lines)
 
