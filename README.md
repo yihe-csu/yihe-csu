@@ -72,6 +72,31 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 <sub>Updated automatically via GitHub Actions · 2026-12-04 UTC</sub>
 <!-- ACTIVITY:END -->
 
+### Project analytics
+
+<!-- ANALYTICS:START -->
+**7 projects** · **6 stars** · **0 forks** · **— views / — clones** (14d)
+
+| Project | Views / visitors¹ | Clones / cloners¹ | Stars · forks | Downloads² |
+| --- | ---: | ---: | ---: | ---: |
+| [CoProjNet](https://github.com/yihe-csu/CoProjNet) | — / — | — / — | 0 · 0 | 0 |
+| [SAGE](https://github.com/yihe-csu/SAGE) | — / — | — / — | 1 · 0 | 0 |
+| [stEDGE](https://github.com/yihe-csu/stEDGE) | — / — | — / — | 2 · 0 | 0 |
+| [NicheMap](https://github.com/yihe-csu/NicheMap) | — / — | — / — | 0 · 0 | 0 |
+| [AgentBar](https://github.com/yihe-csu/AgentBar) | — / — | — / — | 1 · 0 | 3 |
+| [GravityHUD](https://github.com/yihe-csu/GravityHUD) | — / — | — / — | 1 · 0 | 2 |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | — / — | — / — | 1 · 0 | 2 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
+  <img src="./assets/analytics/traffic-light.svg" alt="Daily repository views by project category over the last 28 complete UTC days; gaps indicate missing data" width="760">
+</picture>
+
+<sub>¹ GitHub's rolling 14-day window; unique visitors/cloners are per repository, not summed across days or projects. ² Published release-asset downloads, including prereleases; source archives excluded. — unavailable; † last successful value, currently stale.</sub>
+
+<sub>Comparison awaits 28 complete UTC days of coverage. Scheduled hourly via GitHub Actions; latest collection attempt: 2026-12-04T07:00:00Z. <a href="./docs/analytics.md">Metric definitions &amp; setup</a>.</sub>
+<!-- ANALYTICS:END -->
+
 ### Publications and manuscripts
 
 <details>

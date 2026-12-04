@@ -8,9 +8,14 @@
       "sha256": "b92e5ce98446e7bb60a155fa99ceddf79253cbf580da590f4203263f9b720ca8"
     },
     {
+      "path": ".github/workflows/test-analytics.yml",
+      "bytes": 365,
+      "sha256": "c82aa8ad5a9dd115494eb79653ec2f89fd93d6aa5f99bc637546fe20ad13382e"
+    },
+    {
       "path": ".github/workflows/update-readme.yml",
-      "bytes": 978,
-      "sha256": "9c09d740db8d8c92fa10e0362785798e66211757e174d81bd887883593f9f47a"
+      "bytes": 1712,
+      "sha256": "5c21f863815bbb8f114909e3cc979081659cf9db1678a916f5c863bdfa3ea3e1"
     },
     {
       "path": ".gitignore",
@@ -18,14 +23,14 @@
       "sha256": "567873e86dfaa85df68ac4e7460e7b6734e104c44160c48193726c97a08d1ed5"
     },
     {
-      "path": "EDITING.md",
-      "bytes": 2017,
-      "sha256": "e757c0061913734bb4178860422de883a60c77c29ac1914028dc4c684d7a6dd4"
+      "path": "assets/analytics/traffic-dark.svg",
+      "bytes": 1529,
+      "sha256": "a78909433103ddb94f109da734417143d3c985f51b87e661b0512f91830e53f4"
     },
     {
-      "path": "README.md",
-      "bytes": 10962,
-      "sha256": "6f230b966284ffa1af23669eb81e69f952d872ce994f946c02409522fe42d8c3"
+      "path": "assets/analytics/traffic-light.svg",
+      "bytes": 1529,
+      "sha256": "08d360a34630ffab352de5377f8c29a0a987bc60e87468f18b50abf9ad88bdb8"
     },
     {
       "path": "assets/header-dark.svg",
@@ -73,9 +78,44 @@
       "sha256": "14f0998a1ba38a26c38ae2915b3339faf52578e57abcf193e9d77d92a0125254"
     },
     {
+      "path": "data/traffic_history.json",
+      "bytes": 3706,
+      "sha256": "b19584bddb7b95e53c44b93e8f19a33482dfa0e70cccf7829ef66ebd207135a1"
+    },
+    {
+      "path": "docs/analytics.md",
+      "bytes": 6450,
+      "sha256": "57298e24079895c8e51239ed75b1bbdd6cbec792f9683a08f229f175583e7195"
+    },
+    {
+      "path": "EDITING.md",
+      "bytes": 2381,
+      "sha256": "a47a7913698df942e7f2bf3ea8549155615fe59548e7ddbee4c9a398109f751f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12642,
+      "sha256": "331852c4612703a465aa11845133ddca4ee6f65aab3b303f743c9ef595dfbd44"
+    },
+    {
+      "path": "scripts/render_analytics.py",
+      "bytes": 7980,
+      "sha256": "ab0d63b87b8d66d7dbf15e7eb80da4700091456d47f2cf130501f8f0b6bd55cc"
+    },
+    {
       "path": "scripts/update_activity.py",
       "bytes": 4303,
       "sha256": "0ccf1f6798e142b6f22a45046451e5b1ca800220735b0fdf965d385bb8bc21f1"
+    },
+    {
+      "path": "scripts/update_analytics.py",
+      "bytes": 10151,
+      "sha256": "03bcd7eaa8fcb4f7390e5e832ef9391d2834055c389669e73464bb06a476353f"
+    },
+    {
+      "path": "tests/test_analytics.py",
+      "bytes": 14357,
+      "sha256": "62704d25dac56d3a1b704504c4ce1c824b9fad79e41f337709d6261249763b43"
     }
   ]
 }

@@ -8,7 +8,10 @@
 - `data/papers.json`：题录参考数据；更改论文信息时，与README及独立主页的同名记录同步。
 - `assets/research/`：SAGE、stEDGE、CoProjNet原有缩略图和放大图。
 - `scripts/update_activity.py`：从GitHub读取仓库活动；没有Release时显示默认分支，不虚构版本号。
-- `.github/workflows/update-readme.yml`：每日02:00 UTC（北京时间10:00）更新活动表，也可手动触发；README和文件清单一并提交。
+- `scripts/update_analytics.py`：采集项目级统计并按日期覆盖历史；`render_analytics.py`生成紧凑表格及浅色/深色SVG。
+- `data/traffic_history.json`：公开的项目汇总历史，不含访问来源或页面细节。
+- `.github/workflows/update-readme.yml`：每小时第17分钟更新活动和统计，也可手动触发；README、统计历史、SVG和文件清单一并提交。
+- `docs/analytics.md`：Token配置、指标口径、异常处理及维护说明。
 - `MANIFEST.json`：公开文件快照；自动活动更新会刷新现有条目哈希。新增文件时应先加入清单。
 - `_local/`：本地备份、预览与QA，已被Git忽略；旧预览不会随README自动刷新。
 
@@ -25,7 +28,7 @@ Figshare链接属于数据，不作为论文链接或论文DOI。CoProjNet、Qui
 ## 修改与发布
 
 1. 先检查工作区并同步远端，保留GitHub Actions自动提交。
-2. 手改README正文，同时更新题录JSON；`python scripts/update_activity.py`只更新活动表和现有清单条目。
+2. 手改README正文，同时更新题录JSON。两个自动更新脚本分别只改`ACTIVITY`和`ANALYTICS`标记区块及其数据、素材和清单。
 3. 检查浅色/深色和移动端显示、图片及链接，更新公开文件清单后提交并推送。
 
 独立学术主页：https://yihe-csu.github.io/（英文）和https://yihe-csu.github.io/zh.html（中文）；源码另在`F:/GitHub_Item/yihe-csu-profile`维护。两项目不共用生成器。

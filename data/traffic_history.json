@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "repositories": {
+    "CoProjNet": {
+      "category": "Research software",
+      "errors": {
+        "views": "traffic token not configured",
+        "clones": "traffic token not configured"
+      },
+      "metadata": {
+        "stars": 0,
+        "forks": 0,
+        "observed_at": "2026-12-04T07:00:00Z",
+        "downloads": 0,
+        "downloads_observed_at": "2026-12-04T07:00:00Z"
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "stars": 0,
+          "forks": 0,
+          "downloads": 0
+        }
+      }
+    },
+    "SAGE": {
+      "category": "Research software",
+      "errors": {
+        "views": "traffic token not configured",
+        "clones": "traffic token not configured"
+      },
+      "metadata": {
+        "stars": 1,
+        "forks": 0,
+        "observed_at": "2026-12-04T07:00:00Z",
+        "downloads": 0,
+        "downloads_observed_at": "2026-12-04T07:00:00Z"
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "stars": 1,
+          "forks": 0,
+          "downloads": 0
+        }
+      }
+    },
+    "stEDGE": {
+      "category": "Research software",
+      "errors": {
+        "views": "traffic token not configured",
+        "clones": "traffic token not configured"
+      },
+      "metadata": {
+        "stars": 2,
+        "forks": 0,
+        "observed_at": "2026-12-04T07:00:00Z",
+        "downloads": 0,
+        "downloads_observed_at": "2026-12-04T07:00:00Z"
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "stars": 2,
+          "forks": 0,
+          "downloads": 0
+        }
+      }
+    },
+    "NicheMap": {
+      "category": "Research software",
+      "errors": {
+        "views": "traffic token not configured",
+        "clones": "traffic token not configured"
+      },
+      "metadata": {
+        "stars": 0,
+        "forks": 0,
+        "observed_at": "2026-12-04T07:00:00Z",
+        "downloads": 0,
+        "downloads_observed_at": "2026-12-04T07:00:00Z"
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "stars": 0,
+          "forks": 0,
+          "downloads": 0
+        }
+      }
+    },
+    "AgentBar": {
+      "category": "AI developer tool",
+      "errors": {
+        "views": "traffic token not configured",
+        "clones": "traffic token not configured"
+      },
+      "metadata": {
+        "stars": 1,
+        "forks": 0,
+        "observed_at": "2026-12-04T07:00:00Z",
+        "downloads": 3,
+        "downloads_observed_at": "2026-12-04T07:00:00Z"
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "stars": 1,
+          "forks": 0,
+          "downloads": 3
+        }
+      }
+    },
+    "GravityHUD": {
+      "category": "AI developer tool",
+      "errors": {
+        "views": "traffic token not configured",
+        "clones": "traffic token not configured"
+      },
+      "metadata": {
+        "stars": 1,
+        "forks": 0,
+        "observed_at": "2026-12-04T07:00:00Z",
+        "downloads": 2,
+        "downloads_observed_at": "2026-12-04T07:00:00Z"
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "stars": 1,
+          "forks": 0,
+          "downloads": 2
+        }
+      }
+    },
+    "CodexHUD": {
+      "category": "AI developer tool",
+      "errors": {
+        "views": "traffic token not configured",
+        "clones": "traffic token not configured"
+      },
+      "metadata": {
+        "stars": 1,
+        "forks": 0,
+        "observed_at": "2026-12-04T07:00:00Z",
+        "downloads": 2,
+        "downloads_observed_at": "2026-12-04T07:00:00Z"
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "stars": 1,
+          "forks": 0,
+          "downloads": 2
+        }
+      }
+    }
+  },
+  "updated_at": "2026-12-04T07:00:00Z"
+}
