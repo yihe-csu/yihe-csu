@@ -280,6 +280,14 @@
           "clones": 0,
           "clone_uniques": 0,
           "clones_observed_at": "2026-12-04T13:00:00Z"
+        },
+        "2026-12-03": {
+          "views": 0,
+          "view_uniques": 0,
+          "views_observed_at": "2026-12-04T13:00:00Z",
+          "clones": 0,
+          "clone_uniques": 0,
+          "clones_observed_at": "2026-12-04T13:00:00Z"
         }
       },
       "windows": {
@@ -287,15 +295,15 @@
           "count": 6,
           "uniques": 4,
           "observed_at": "2026-12-04T13:00:00Z",
-          "start_date": "2026-11-19",
-          "end_date": "2026-12-02"
+          "start_date": "2026-11-20",
+          "end_date": "2026-12-03"
         },
         "clones": {
           "count": 7,
           "uniques": 6,
           "observed_at": "2026-12-04T13:00:00Z",
-          "start_date": "2026-11-19",
-          "end_date": "2026-12-02"
+          "start_date": "2026-11-20",
+          "end_date": "2026-12-03"
         }
       },
       "active": true,
@@ -430,22 +438,30 @@
           "clones": 2,
           "clone_uniques": 2,
           "clones_observed_at": "2026-12-04T13:00:00Z"
+        },
+        "2026-12-03": {
+          "views": 0,
+          "view_uniques": 0,
+          "views_observed_at": "2026-12-04T13:00:00Z",
+          "clones": 0,
+          "clone_uniques": 0,
+          "clones_observed_at": "2026-12-04T13:00:00Z"
         }
       },
       "windows": {
         "views": {
-          "count": 4,
-          "uniques": 3,
+          "count": 2,
+          "uniques": 2,
           "observed_at": "2026-12-04T13:00:00Z",
-          "start_date": "2026-11-19",
-          "end_date": "2026-12-02"
+          "start_date": "2026-11-20",
+          "end_date": "2026-12-03"
         },
         "clones": {
-          "count": 10,
-          "uniques": 9,
+          "count": 9,
+          "uniques": 8,
           "observed_at": "2026-12-04T13:00:00Z",
-          "start_date": "2026-11-19",
-          "end_date": "2026-12-02"
+          "start_date": "2026-11-20",
+          "end_date": "2026-12-03"
         }
       },
       "active": true,
