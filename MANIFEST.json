@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-05",
   "local_review_directory_excluded": "_local/",
   "files": [
     {
@@ -35,72 +35,72 @@
     {
       "path": "assets/analytics/clones-2-dark.svg",
       "bytes": 299,
-      "sha256": "7118192a1ad7e6aca2a75214f89ab20abddae4fbe3e4f4f2b372bf955a27933a"
+      "sha256": "362ecd3b6481328d0924f84eb51e4b29ad272e9d468da7616b730df582fc54cb"
     },
     {
       "path": "assets/analytics/clones-2-light.svg",
       "bytes": 299,
-      "sha256": "2b264baf89b6f7fe610dbc4eaf021479114843290b9f94773d34a7f45f8a585f"
+      "sha256": "cb5b2a28f059dda7bc3e5b38217de84ea3484c921084508822ebd945bb544c51"
     },
     {
       "path": "assets/analytics/clones-3-dark.svg",
       "bytes": 299,
-      "sha256": "a879cdef70c60641763ff7a1d3080587a4c97d1d9451186da5138050d2ede95f"
+      "sha256": "352b0354fa7905a20f56ab65dd94967a44c6ae77c97ce8323dc0742f2acf1a3a"
     },
     {
       "path": "assets/analytics/clones-3-light.svg",
       "bytes": 299,
-      "sha256": "a038b9480d324edbc9f932f8148cd94e224b423bd8f75545445f7eeea01e1321"
+      "sha256": "29956b010d4dfee58e3c7a3a0a42e8312b2fe0f6b59091dda52d9cbcc100f821"
     },
     {
       "path": "assets/analytics/clones-4-dark.svg",
       "bytes": 299,
-      "sha256": "90876cfdcf5f695e756228a98f338b833ebcdbb5152b0a97df4665c419bae337"
+      "sha256": "ce5718fcd86e9b19eb1f29c74abcddf97b4aa675ecfa63eef3c884069dc9b0c6"
     },
     {
       "path": "assets/analytics/clones-4-light.svg",
       "bytes": 299,
-      "sha256": "f133b66a08bce24ce973d144d1c0ee5023f9f29971df049d9eb9b20f3c7f0833"
+      "sha256": "d77754a1484fe7b72a354f9635209f4c9a387c385a9bac9c0d0be1828c7f8671"
     },
     {
       "path": "assets/analytics/clones-5-dark.svg",
       "bytes": 299,
-      "sha256": "2baa10d775d59be492b9297db7f8668246d5104f05ff7d38d2bdf926daeef682"
+      "sha256": "93a82095d76ab9a90dc70246496495a5c2bbd2eceff6672d13115694f7b2c362"
     },
     {
       "path": "assets/analytics/clones-5-light.svg",
       "bytes": 299,
-      "sha256": "67a9de53b793b47f6480cb379aa9999327986993cbd1f93b58af0faabcae3d16"
+      "sha256": "ca37de9f1cfd21df82412d4c3926ecfcb2481a3d3302844544d48f8ea648329c"
     },
     {
       "path": "assets/analytics/clones-6-dark.svg",
       "bytes": 299,
-      "sha256": "228026d3f51b4cc7ac7bc62984cc08f2fcbdaa49a61548f815412fe1b3763cdd"
+      "sha256": "14ab6dffd4706322770ca0fb0771a92ea47965a68741527d43bbc22f8ad7e916"
     },
     {
       "path": "assets/analytics/clones-6-light.svg",
       "bytes": 299,
-      "sha256": "b8962aba64bb0a47ac2bbb3dfb860b9d9b9d70241908b2cb843fda2804f67339"
+      "sha256": "6aba0d789d679fe4f05d8d52bed9e1b00e912bb952870f5771df14d092363685"
     },
     {
       "path": "assets/analytics/clones-7-dark.svg",
-      "bytes": 299,
-      "sha256": "e5eb12d62a7b3d4458df07b40a76a02c74dffa984cf1ca6de30467ae2100b0cf"
+      "bytes": 298,
+      "sha256": "6c554b5390964e98031a366080f8de1f8c68b0e74904d9268fcef997c15f2796"
     },
     {
       "path": "assets/analytics/clones-7-light.svg",
-      "bytes": 299,
-      "sha256": "7d13f85a01c7a821c3b3bd65df0c7aad04cbb0de2d68932ee3cd854c78c6f748"
+      "bytes": 298,
+      "sha256": "ffca00af747dca0d841999798bfece87945e6bfa3c981bffcdf9c4adbd6cf1ca"
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 25239,
-      "sha256": "396e8d3aeed376e0d26e0b4e045118f8dd3d2aadea2f4bdf063479a602276db1"
+      "bytes": 25625,
+      "sha256": "e885cdbc1237f03fee5541c028314598f20a9043ace37f4ba2b192258b51310a"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 25239,
-      "sha256": "4121baac86df67532e0f21928538ee2085bb72e07084cb3c7f316ce5cd1e4844"
+      "bytes": 25625,
+      "sha256": "df8a4a64bc7b0802b95624eecfe04b4496f60181ecb3daca0a585ea71d359a85"
     },
     {
       "path": "assets/header-dark.svg",
@@ -189,8 +189,8 @@
     },
     {
       "path": "data/traffic_history.json",
-      "bytes": 59395,
-      "sha256": "1d96142643cd0ce7369faeae764180fc71e807fe7ff21db3c862b2efe095b1ec"
+      "bytes": 62752,
+      "sha256": "bbf682f98efd2f6ec1fd7f00d7450ac63a969bc362c81fb151997f4ae4969352"
     },
     {
       "path": "docs/analytics.md",
@@ -209,8 +209,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14647,
-      "sha256": "33c2348622175aac9771054bf08be094f55dac2ba2d5524f6802142d5236da5b"
+      "bytes": 14648,
+      "sha256": "4d299e367d8bb72e4bcf40723eaf4d2608a484b951e673bd9ad071ff4bfaec1f"
     },
     {
       "path": "scripts/analytics_style.py",
