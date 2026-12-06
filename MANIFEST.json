@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-05",
+  "snapshot_date": "2026-12-06",
   "local_review_directory_excluded": "_local/",
   "files": [
     {
@@ -35,32 +35,32 @@
     {
       "path": "assets/analytics/clones-2-dark.svg",
       "bytes": 299,
-      "sha256": "29cebcf18ae930d3f95b1548fb92d5561f81bf6d65e9d369d3b3396ec3e66306"
+      "sha256": "ae02a934959544ec0daec571f8b98dfe3bcc82fae6fc96534f034f568dee15f5"
     },
     {
       "path": "assets/analytics/clones-2-light.svg",
       "bytes": 299,
-      "sha256": "11fdbb49b30022d09fcd9346fdcc874b7eb59c9bf013537c35d9031b801eed6c"
+      "sha256": "d3f4d00189f10a4b26b7d8e845bbee628713a662e40e222979390ead1f3c9536"
     },
     {
       "path": "assets/analytics/clones-3-dark.svg",
       "bytes": 299,
-      "sha256": "352b0354fa7905a20f56ab65dd94967a44c6ae77c97ce8323dc0742f2acf1a3a"
+      "sha256": "91411b932366d8058566be47fdfe35b07bfea9b6da66d261c9e678b83bad9c8c"
     },
     {
       "path": "assets/analytics/clones-3-light.svg",
       "bytes": 299,
-      "sha256": "29956b010d4dfee58e3c7a3a0a42e8312b2fe0f6b59091dda52d9cbcc100f821"
+      "sha256": "f3b605c915c55bde004b29ae90e69438ded884ee62222b75318cc6cc9f76480d"
     },
     {
       "path": "assets/analytics/clones-4-dark.svg",
       "bytes": 299,
-      "sha256": "ce5718fcd86e9b19eb1f29c74abcddf97b4aa675ecfa63eef3c884069dc9b0c6"
+      "sha256": "e657b2cd5d06318df74d6b2f5950447f82165d7e8b9bdc252931aad5152104e7"
     },
     {
       "path": "assets/analytics/clones-4-light.svg",
       "bytes": 299,
-      "sha256": "d77754a1484fe7b72a354f9635209f4c9a387c385a9bac9c0d0be1828c7f8671"
+      "sha256": "8bb9048c3ae90fbb7d174684b00533117a37e3c3f78b0d9129abe40c69e2f21d"
     },
     {
       "path": "assets/analytics/clones-5-dark.svg",
@@ -94,13 +94,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 25807,
-      "sha256": "1ca01cd72da98c7b312f53d225fbc8f01426e8cad3948dc80292080cba3e9e64"
+      "bytes": 26539,
+      "sha256": "4a4bd173f0bbfd661f086f7013404614cfc41ae169f016f23ca404b9ba5effff"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 25807,
-      "sha256": "8530a437e96b9a63bc8ba32c67fa3311c5c92adfd9129ef31197ea0ed16e885d"
+      "bytes": 26539,
+      "sha256": "c0df5a7861632ca8cdf02a41bdef53c40a827bd4f8852010bc227d6db1a4b871"
     },
     {
       "path": "assets/header-dark.svg",
@@ -189,8 +189,8 @@
     },
     {
       "path": "data/traffic_history.json",
-      "bytes": 63003,
-      "sha256": "42100b2a09ccbf73cb032708400d6e6827ee783e498bc93e6080e0ee8dc33281"
+      "bytes": 66350,
+      "sha256": "7728edc817fce9f40ccc20ca21c28347311a36e2bd3e656bf7261146ece61bc9"
     },
     {
       "path": "docs/analytics.md",
@@ -209,8 +209,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14648,
-      "sha256": "efc16508488b9fb1af3c23b0f88a313ae86dfc36200b9d3daee18284de5d2902"
+      "bytes": 14649,
+      "sha256": "2ed726f4a40895eff106b7604b054c58e3c4648b38417f9207f1822e80f3215d"
     },
     {
       "path": "scripts/analytics_style.py",
