@@ -64,7 +64,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 <!-- ACTIVITY:START -->
 | Repository | Category | Latest | Updated | Stars |
 | --- | --- | --- | --- | ---: |
-| [**CoProjNet**](https://github.com/yihe-csu/CoProjNet) | Research software | `main` | `2026-12-04` | 0 |
+| [**CoProjNet**](https://github.com/yihe-csu/CoProjNet) | Research software | [`v0.1.0`](https://github.com/yihe-csu/CoProjNet/releases/tag/v0.1.0) | `2026-12-06` | 0 |
 | [**AgentNotifier**](https://github.com/yihe-csu/AgentNotifier) | AI developer tool | `main` | `2026-12-03` | 1 |
 | [**AgentBar**](https://github.com/yihe-csu/AgentBar) | AI developer tool | [`v1.0.0`](https://github.com/yihe-csu/AgentBar/releases/tag/v1.0.0) | `2026-12-03` | 1 |
 | [**GravityHUD**](https://github.com/yihe-csu/GravityHUD) | AI developer tool | [`v1.3.0`](https://github.com/yihe-csu/GravityHUD/releases/tag/v1.3.0) | `2026-12-03` | 1 |
@@ -146,13 +146,13 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 
 | Repository | Clones | Views | Stars | Downloads |
 | --- | :--- | ---: | ---: | ---: |
-| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **173** | 8 | 1 | 0 |
+| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **255** | 8 | 1 | 0 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **116** | 40 | 1 | 2 |
 | [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-3-dark.svg"><img src="./assets/analytics/clones-3-light.svg" width="48" height="4" alt=""></picture> **101** | 15 | 1 | 2 |
 | [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **89** | 52 | 1 | 0 |
-| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **50** | 0 | 1 | 0 |
+| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **51** | 0 | 1 | 0 |
 | [AgentBar](https://github.com/yihe-csu/AgentBar) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-6-dark.svg"><img src="./assets/analytics/clones-6-light.svg" width="48" height="4" alt=""></picture> **48** | 3 | 1 | 3 |
-| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **45** | 6 | 1 | 0 |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **47** | 6 | 1 | 0 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
