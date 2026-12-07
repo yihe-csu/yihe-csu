@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-08",
   "local_review_directory_excluded": "_local/",
   "files": [
     {
@@ -21,6 +21,26 @@
       "path": ".gitignore",
       "bytes": 37,
       "sha256": "567873e86dfaa85df68ac4e7460e7b6734e104c44160c48193726c97a08d1ed5"
+    },
+    {
+      "path": ".pytest_cache/.gitignore",
+      "bytes": 37,
+      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+    },
+    {
+      "path": ".pytest_cache/CACHEDIR.TAG",
+      "bytes": 191,
+      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
+    },
+    {
+      "path": ".pytest_cache/README.md",
+      "bytes": 302,
+      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
+    },
+    {
+      "path": ".pytest_cache/v/cache/nodeids",
+      "bytes": 7070,
+      "sha256": "8d950cf041603b7877b3986dba2222baf8b77b1ce8aa55733e19f93274f1fafd"
     },
     {
       "path": "assets/analytics/clones-1-dark.svg",
@@ -101,6 +121,46 @@
       "path": "assets/analytics/traffic-light.svg",
       "bytes": 28184,
       "sha256": "022c2baf738d613628d9e9dcb6233e9ce74d1784d46eb4b362872b40a948b331"
+    },
+    {
+      "path": "assets/badges/email-dark.svg",
+      "bytes": 673,
+      "sha256": "6c7281fe25ec23f77ae66646ff94c2da6be55fb0fb7b9fd1aea4ed6bdfc073b8"
+    },
+    {
+      "path": "assets/badges/email-light.svg",
+      "bytes": 673,
+      "sha256": "7bcf87c06ff56178f9b0bda47b8db222c1d39808a6abdbb80d644451a4f281cc"
+    },
+    {
+      "path": "assets/badges/orcid-dark.svg",
+      "bytes": 720,
+      "sha256": "ffb304ba7174cfcfde4e4b5f26257749c557e48689b0678097665e61c3580466"
+    },
+    {
+      "path": "assets/badges/orcid-light.svg",
+      "bytes": 720,
+      "sha256": "a39d68759d17859e4073f3db48bb561ed77d133909785b1ca224a1aa57f42be7"
+    },
+    {
+      "path": "assets/badges/website-dark.svg",
+      "bytes": 1549,
+      "sha256": "2ed7aa9f5a3ac62d1c169bd52234903aa6c59a90ce389143aafa689e5b738a4d"
+    },
+    {
+      "path": "assets/badges/website-light.svg",
+      "bytes": 1549,
+      "sha256": "11dcfda112cb8a878c459222b31997d7b6a1361bf84d48f04fbbc5a4bd2589b4"
+    },
+    {
+      "path": "assets/badges/website-zh-dark.svg",
+      "bytes": 650,
+      "sha256": "8c9fd896b140669bd7fbbf1ed2b02fd95a0914330c081f4bb66e65549b442ad1"
+    },
+    {
+      "path": "assets/badges/website-zh-light.svg",
+      "bytes": 650,
+      "sha256": "84e7d8d89a828906688ad0b46a2b4ce67d9e9ad0f29f0d05be9bc6279b8af851"
     },
     {
       "path": "assets/header-dark.svg",
@@ -209,8 +269,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14713,
-      "sha256": "7a8cafc35c4bc67e34da947a39572fa24f4a8ca145b07d2170a9aea147be498a"
+      "bytes": 15659,
+      "sha256": "78f734c25b6c9ae2f492fc4a677cf63c833e375e609bac82912e121ebca426e6"
     },
     {
       "path": "scripts/analytics_style.py",

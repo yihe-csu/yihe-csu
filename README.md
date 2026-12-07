@@ -2,9 +2,16 @@
 
 Ph.D. student at **Central South University**. I develop interpretable computational methods for spatial transcriptomics and work on datacenter networking and communication optimization for distributed training.
 
-[Website](https://yihe-csu.github.io) ([中文](https://yihe-csu.github.io/zh.html)) · [ORCID](https://orcid.org/0009-0005-7430-428X) · [Email](mailto:yihe_csu@csu.edu.cn) · [Research](#research) · [Research software](#research-software) · [Full paper list](#publications-and-manuscripts)
+<p>
+  <a href="https://yihe-csu.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/website-dark.svg"><img src="./assets/badges/website-light.svg" height="36" alt="Academic Website · yihe-csu.github.io"></picture></a>&nbsp;
+  <a href="https://yihe-csu.github.io/zh.html"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/website-zh-dark.svg"><img src="./assets/badges/website-zh-light.svg" height="36" alt="中文主页"></picture></a>&nbsp;
+  <a href="https://orcid.org/0009-0005-7430-428X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/orcid-dark.svg"><img src="./assets/badges/orcid-light.svg" height="36" alt="ORCID"></picture></a>&nbsp;
+  <a href="mailto:yihe_csu@csu.edu.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/email-dark.svg"><img src="./assets/badges/email-light.svg" height="36" alt="Email"></picture></a>
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=yihe-csu&label=Profile+views&color=64748b&style=flat-square)
+<p>
+  <img src="https://komarev.com/ghpvc/?username=yihe-csu&amp;label=Profile+views&amp;color=64748b&amp;style=flat-square" alt="Profile views" align="absmiddle">&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#research">Research</a> · <a href="#research-software">Research software</a> · <a href="#developer-tools">Developer tools</a> · <a href="#publications-and-manuscripts">Full paper list</a>
+</p>
 
 > **Recent (2026):** **CoProjNet** [code](https://github.com/yihe-csu/CoProjNet), [six tutorials](https://coprojnet-tutorials.readthedocs.io/en/latest/) and [data](https://doi.org/10.6084/m9.figshare.35214241) released · **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD** & **CodexHUD**.
 

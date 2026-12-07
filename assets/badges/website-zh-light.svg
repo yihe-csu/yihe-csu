@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" role="img" aria-label="中文主页">
+  <rect x="0.5" y="0.5" width="107" height="35" rx="8.5" fill="#eef2ff" stroke="#c2d0fb"/>
+  <text x="45" y="22.6" text-anchor="middle" fill="#1e43c2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">中文主页</text>
+  <g transform="translate(83,11.5)" fill="none" stroke="#1e43c2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 10L10 2"/>
+    <path d="M4 2h6v6"/>
+  </g>
+</svg>
