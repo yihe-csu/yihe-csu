@@ -19,28 +19,18 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 37,
-      "sha256": "567873e86dfaa85df68ac4e7460e7b6734e104c44160c48193726c97a08d1ed5"
+      "bytes": 52,
+      "sha256": "2e7080bbef9e4d0dbdfb796f73d2c534f366b1855cb273417932b47b60d26ed6"
     },
     {
-      "path": ".pytest_cache/.gitignore",
-      "bytes": 37,
-      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+      "path": "EDITING.md",
+      "bytes": 4884,
+      "sha256": "786a566e90bf16b4d530aba18ba5117429505df76b4495fb26d2f485405e6e58"
     },
     {
-      "path": ".pytest_cache/CACHEDIR.TAG",
-      "bytes": 191,
-      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
-    },
-    {
-      "path": ".pytest_cache/README.md",
-      "bytes": 302,
-      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
-    },
-    {
-      "path": ".pytest_cache/v/cache/nodeids",
-      "bytes": 7070,
-      "sha256": "8d950cf041603b7877b3986dba2222baf8b77b1ce8aa55733e19f93274f1fafd"
+      "path": "README.md",
+      "bytes": 15659,
+      "sha256": "78f734c25b6c9ae2f492fc4a677cf63c833e375e609bac82912e121ebca426e6"
     },
     {
       "path": "assets/analytics/clones-1-dark.svg",
@@ -261,16 +251,6 @@
       "path": "docs/project-logos.md",
       "bytes": 2712,
       "sha256": "ec3d61a36d81f746e33ce02b360824b5f7e2b433653e700e12b05eababd405b0"
-    },
-    {
-      "path": "EDITING.md",
-      "bytes": 4884,
-      "sha256": "786a566e90bf16b4d530aba18ba5117429505df76b4495fb26d2f485405e6e58"
-    },
-    {
-      "path": "README.md",
-      "bytes": 15659,
-      "sha256": "78f734c25b6c9ae2f492fc4a677cf63c833e375e609bac82912e121ebca426e6"
     },
     {
       "path": "scripts/analytics_style.py",
