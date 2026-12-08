@@ -153,13 +153,13 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 
 | Repository | Clones | Views | Stars | Downloads |
 | --- | :--- | ---: | ---: | ---: |
-| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **330** | 9 | 1 | 0 |
+| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **370** | 10 | 1 | 0 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **118** | 40 | 1 | 2 |
 | [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-3-dark.svg"><img src="./assets/analytics/clones-3-light.svg" width="48" height="4" alt=""></picture> **108** | 52 | 1 | 0 |
 | [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **102** | 15 | 1 | 2 |
 | [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **52** | 0 | 1 | 0 |
 | [AgentBar](https://github.com/yihe-csu/AgentBar) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-6-dark.svg"><img src="./assets/analytics/clones-6-light.svg" width="48" height="4" alt=""></picture> **50** | 3 | 1 | 3 |
-| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **48** | 6 | 1 | 0 |
+| [AgentNotifier](https://github.com/yihe-csu/AgentNotifier) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **49** | 6 | 1 | 0 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
