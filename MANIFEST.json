@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-09",
   "local_review_directory_excluded": "_local/",
   "files": [
     {
@@ -30,7 +30,7 @@
     {
       "path": "README.md",
       "bytes": 15660,
-      "sha256": "47ae8cc4b7fd86e0c09cc2d165dccada4626f2bc9404355bda4404cccacda71c"
+      "sha256": "6b9c8888c63d3b9ca6678631332a931f607fe06a3f15bcc3e03ebcad3c25168b"
     },
     {
       "path": "assets/analytics/clones-1-dark.svg",
@@ -65,12 +65,12 @@
     {
       "path": "assets/analytics/clones-4-dark.svg",
       "bytes": 299,
-      "sha256": "3f786d17794c429a060cf222b5a2d21d21ccbb0cc0f734a7fb8b1c050737e7a2"
+      "sha256": "2de8c5a6ace1bc9222fdbba74253560a53404dd1fd5c719685d8d0f386d8ed54"
     },
     {
       "path": "assets/analytics/clones-4-light.svg",
       "bytes": 299,
-      "sha256": "e655619b584f968e4230e7431892d8e5fe4a152e153ec231f59f0f843ad4ea36"
+      "sha256": "9edc229e76c8c93cd491a01ec0b47037ec3d40f750e80c186e823c974b3a68b9"
     },
     {
       "path": "assets/analytics/clones-5-dark.svg",
@@ -104,13 +104,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 29638,
-      "sha256": "7b5a3958672d78de87e25d0c724dcfbe546fca61c8ec22d31c0a7e503241cd48"
+      "bytes": 29821,
+      "sha256": "a4412fab54e21a4fc9d41a652e3666f5790ed083e20a86c1e03a9538ab718b0b"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 29638,
-      "sha256": "849f0c171b8aa46b438854df34934616a0243fd2f1bacc18fe6eed7ee292f104"
+      "bytes": 29821,
+      "sha256": "73d4476be7e43afcde32c36bd26a76100b1c8d42e8d45d245aad21f230cdf773"
     },
     {
       "path": "assets/badges/email-dark.svg",
@@ -239,8 +239,8 @@
     },
     {
       "path": "data/traffic_history.json",
-      "bytes": 76786,
-      "sha256": "d5c739b2abad672042e6ff86431b04ec1428b393734205b8a1b9f0335f6c627e"
+      "bytes": 78638,
+      "sha256": "b9137a386a016a034a93cbb6bf515731caddb7798405c058a26e0b2e99cde7df"
     },
     {
       "path": "docs/analytics.md",
