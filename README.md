@@ -80,7 +80,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 | [**SAGE**](https://github.com/yihe-csu/SAGE) | Research software | `main` | `2026-10-03` | 1 |
 | [**stEDGE**](https://github.com/yihe-csu/stEDGE) | Research software | [`v1.1.2`](https://github.com/yihe-csu/stEDGE/releases/tag/v1.1.2) | `2026-09-16` | 2 |
 
-<sub>Updated automatically via GitHub Actions · 2026-12-10 UTC</sub>
+<sub>Updated automatically via GitHub Actions · 2026-12-11 UTC</sub>
 <!-- ACTIVITY:END -->
 
 ### Publications and manuscripts
