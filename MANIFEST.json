@@ -30,7 +30,7 @@
     {
       "path": "README.md",
       "bytes": 15851,
-      "sha256": "7c0f93a679f5f7598676c7deba43fee05ee84b1612232d239440b7ba0181554f"
+      "sha256": "10c7b46ed29988d1e9a53bed03d5e8b210d108656a5923c61eaf827e966a97a0"
     },
     {
       "path": "assets/analytics/clones-1-dark.svg",
@@ -240,7 +240,7 @@
     {
       "path": "data/traffic_history.json",
       "bytes": 113515,
-      "sha256": "8ba45c616840be0df59161bdb7a9c4cab586aecef88fe52d67a823b0aff2bfd8"
+      "sha256": "00ed31d80663b1896f767f6b4d48f93eaadba6ba5c2688043b918beba622b467"
     },
     {
       "path": "docs/analytics.md",
