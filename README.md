@@ -13,7 +13,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
   <img src="https://komarev.com/ghpvc/?username=yihe-csu&amp;label=Profile+views&amp;color=64748b&amp;style=flat-square" alt="Profile views" align="absmiddle">&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#research">Research</a> · <a href="#research-software">Research software</a> · <a href="#developer-tools">Developer tools</a> · <a href="#publications-and-manuscripts">Full paper list</a>
 </p>
 
-> **Recent (2026):** **QuietPath** accepted in *Computer Networks* · **CoProjNet** [code](https://github.com/yihe-csu/CoProjNet), [six tutorials](https://coprojnet-tutorials.readthedocs.io/en/latest/) and [data](https://doi.org/10.6084/m9.figshare.35214241) released · **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD** & **CodexHUD**.
+> **Recent (2026):** **QuietPath** published in *Computer Networks* · **CoProjNet** [code](https://github.com/yihe-csu/CoProjNet), [six tutorials](https://coprojnet-tutorials.readthedocs.io/en/latest/) and [data](https://doi.org/10.6084/m9.figshare.35214241) released · **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD** & **CodexHUD**.
 
 ### Research
 
@@ -45,7 +45,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 | **TaLB** · [Tensor-aware Load Balancing for Distributed DNN Training Acceleration](https://ieeexplore.ieee.org/document/10682910/) | IWQoS 2024 · Published |
 | **CLB** · [A Novel Load Balancing Scheme Based on PFC Prediction in Lossless Datacenter Networks](https://doi.org/10.22967/HCIS.2024.14.059) | HCIS 2024 · Published |
 | **CoLB** · Collective-Aware Load Balancing for RDMA Networks | [ISPA 2026 · ANS Special Session · Accepted](https://ieee-ai-for-science.org/2026/ispa/ISPA_Accepted_Paper_List.php) |
-| **QuietPath** · Synchronization-Aware Path Exposure Control for Distributed Training | Computer Networks 2026 · Accepted |
+| **QuietPath** · [Synchronization-Aware Path Exposure Control for Distributed Training](https://doi.org/10.1016/j.comnet.2026.113040) | Computer Networks 2026 · Published |
 
 **Under review:** IteraPred and StepStagger. The **TaLB journal extension** is in second-round review. Full titles and author lists are included below, or browse the [interactive paper gallery & BibTeX](https://yihe-csu.github.io/#yp-spatial).
 
@@ -128,9 +128,9 @@ Ph.D. student at **Central South University**. I develop interpretable computati
    Wangqing Luo, Jinbin Hu, **Yi He**, Pradip Kumar Sharma, Jin Wang.  
    *ISPA 2026 · ANS Special Session* · **Accepted**. [Acceptance notice](https://ieee-ai-for-science.org/2026/ispa/ISPA_Accepted_Paper_List.php).
 
-7. **QuietPath: Synchronization-Aware Path Exposure Control for Distributed Training**  
-   **Yi He** et al.  
-   *Computer Networks, 2026* · **Accepted**.
+7. **[QuietPath: Synchronization-Aware Path Exposure Control for Distributed Training](https://doi.org/10.1016/j.comnet.2026.113040)**  
+   Jifang Rong, Chengke Ran, Fengjuan Zhang, **Yi He**, Xuchong Liu, Qiangying Xiao, Hua Sun.  
+   *Computer Networks, 2026* · **Published**.
 
 8. **IteraPred: Iteration-Aware Predictive Load Balancing for Distributed DNN Training**  
    **Yi He** et al.  
