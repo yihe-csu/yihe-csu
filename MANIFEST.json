@@ -240,7 +240,7 @@
     {
       "path": "data/traffic_history.json",
       "bytes": 122710,
-      "sha256": "cbd4cc0c7135f03fcd909f9046941afa8503d1b71ca5dc9f7e9657f481cd84fe"
+      "sha256": "b5edf08089ecb393cd600e676b4a8004cd441159c1719bd2172573a43cfd54c1"
     },
     {
       "path": "docs/analytics.md",
