@@ -80,7 +80,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 | [**CodexHUD**](https://github.com/yihe-csu/CodexHUD) | AI developer tool | [`v1.1.1`](https://github.com/yihe-csu/CodexHUD/releases/tag/v1.1.1) | `2026-12-02` | 1 |
 | [**SAGE**](https://github.com/yihe-csu/SAGE) | Research software | `main` | `2026-10-03` | 1 |
 
-<sub>Updated automatically via GitHub Actions · 2026-12-19 UTC</sub>
+<sub>Updated automatically via GitHub Actions · 2026-12-20 UTC</sub>
 <!-- ACTIVITY:END -->
 
 ### Publications and manuscripts
