@@ -72,7 +72,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 <!-- ACTIVITY:START -->
 | Repository | Category | Latest | Updated | Stars |
 | --- | --- | --- | --- | ---: |
-| [**SAGE**](https://github.com/yihe-csu/SAGE) | Research software | [`v1.2.0`](https://github.com/yihe-csu/SAGE/releases/tag/v1.2.0) | `2026-12-23` | 1 |
+| [**SAGE**](https://github.com/yihe-csu/SAGE) | Research software | [`v1.2.0`](https://github.com/yihe-csu/SAGE/releases/tag/v1.2.0) | `2026-12-24` | 1 |
 | [**stEDGE**](https://github.com/yihe-csu/stEDGE) | Research software | [`v1.1.2`](https://github.com/yihe-csu/stEDGE/releases/tag/v1.1.2) | `2026-12-17` | 2 |
 | [**CoProjNet**](https://github.com/yihe-csu/CoProjNet) | Research software | [`v0.1.0`](https://github.com/yihe-csu/CoProjNet/releases/tag/v0.1.0) | `2026-12-06` | 0 |
 | [**AgentNotifier**](https://github.com/yihe-csu/AgentNotifier) | AI developer tool | `main` | `2026-12-03` | 1 |
@@ -80,7 +80,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 | [**GravityHUD**](https://github.com/yihe-csu/GravityHUD) | AI developer tool | [`v1.3.0`](https://github.com/yihe-csu/GravityHUD/releases/tag/v1.3.0) | `2026-12-03` | 1 |
 | [**CodexHUD**](https://github.com/yihe-csu/CodexHUD) | AI developer tool | [`v1.1.1`](https://github.com/yihe-csu/CodexHUD/releases/tag/v1.1.1) | `2026-12-02` | 1 |
 
-<sub>Updated automatically via GitHub Actions · 2026-12-23 UTC</sub>
+<sub>Updated automatically via GitHub Actions · 2026-12-24 UTC</sub>
 <!-- ACTIVITY:END -->
 
 ### Publications and manuscripts
