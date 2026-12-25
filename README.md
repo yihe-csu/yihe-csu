@@ -80,7 +80,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 | [**GravityHUD**](https://github.com/yihe-csu/GravityHUD) | AI developer tool | [`v1.3.0`](https://github.com/yihe-csu/GravityHUD/releases/tag/v1.3.0) | `2026-12-03` | 1 |
 | [**CodexHUD**](https://github.com/yihe-csu/CodexHUD) | AI developer tool | [`v1.1.1`](https://github.com/yihe-csu/CodexHUD/releases/tag/v1.1.1) | `2026-12-02` | 1 |
 
-<sub>Updated automatically via GitHub Actions · 2026-12-24 UTC</sub>
+<sub>Updated automatically via GitHub Actions · 2026-12-25 UTC</sub>
 <!-- ACTIVITY:END -->
 
 ### Publications and manuscripts
@@ -154,7 +154,7 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 
 | Repository | Clones | Views | Stars | Downloads |
 | --- | :--- | ---: | ---: | ---: |
-| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **904** | 26 | 1 | 0 |
+| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **936** | 26 | 1 | 0 |
 | [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **315** | 11 | 1 | 0 |
 | [stEDGE](https://github.com/yihe-csu/stEDGE) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-3-dark.svg"><img src="./assets/analytics/clones-3-light.svg" width="48" height="4" alt=""></picture> **128** | 36 | 2 | 0 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **127** | 42 | 1 | 2 |
