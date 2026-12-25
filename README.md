@@ -13,7 +13,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
   <img src="https://komarev.com/ghpvc/?username=yihe-csu&amp;label=Profile+views&amp;color=64748b&amp;style=flat-square" alt="Profile views" align="absmiddle">&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#research">Research</a> · <a href="#research-software">Research software</a> · <a href="#developer-tools">Developer tools</a> · <a href="#publications-and-manuscripts">Full paper list</a>
 </p>
 
-> **Recent (2026):** **QuietPath** published in *Computer Networks* · **CoProjNet** [code](https://github.com/yihe-csu/CoProjNet), [six tutorials](https://coprojnet-tutorials.readthedocs.io/en/latest/) and [data](https://doi.org/10.6084/m9.figshare.35214241) released · **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD** & **CodexHUD**.
+> **Recent (2026):** **CoProjNet** [preprint](https://doi.org/10.64898/2026.12.20.775671) on *bioRxiv* ([code](https://github.com/yihe-csu/CoProjNet), [docs](https://coprojnet-tutorials.readthedocs.io/en/latest/), [data](https://doi.org/10.6084/m9.figshare.35214241)) · **QuietPath** published in *Computer Networks* · **SAGE** published in *Advanced Science* · **CoLB** accepted at *ISPA 2026* · **stEDGE** preprint on *bioRxiv* · Released **AgentBar**, **GravityHUD**, **CodexHUD** & **AgentNotifier**.
 
 ### Research
 
@@ -33,7 +33,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
   </tr>
   <tr>
     <td width="176"><a href="./assets/research/coprojnet-full.webp"><img src="./assets/research/coprojnet.webp" width="176" alt="CoProjNet method overview"></a></td>
-    <td><strong>CoProjNet: Co-projection-aware learning for transcriptome-based neuronal projection prediction</strong><br><em>Preparing for submission</em> · <strong>Yi He</strong> et al.<br><a href="https://github.com/yihe-csu/CoProjNet">Code</a> · <a href="https://coprojnet-tutorials.readthedocs.io/en/latest/">Docs</a> · <a href="https://doi.org/10.6084/m9.figshare.35214241">Data</a> · <a href="./assets/research/coprojnet-full.webp">Figure</a></td>
+    <td><strong><a href="https://doi.org/10.64898/2026.12.20.775671">Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet</a></strong><br><em>bioRxiv, 2026</em> · Preprint · Shuqi Chen, <strong>Yi He</strong><sup>*</sup>, Jianxin Wang<br><a href="https://doi.org/10.64898/2026.12.20.775671">Paper</a> · <a href="https://github.com/yihe-csu/CoProjNet">Code</a> · <a href="https://coprojnet-tutorials.readthedocs.io/en/latest/">Docs</a> · <a href="https://doi.org/10.6084/m9.figshare.35214241">Data</a> · <a href="./assets/research/coprojnet-full.webp">Figure</a></td>
   </tr>
 </table>
 
@@ -98,9 +98,9 @@ Ph.D. student at **Central South University**. I develop interpretable computati
    **Yi He**, Shuqi Chen, Liqing Ding, Ruimin He, Xiaoqing Peng, Guihua Duan, Honglin Zhu, Hong-Dong Li, Shaokai Wang, Jianxin Wang.  
    *bioRxiv, 2026* · **Preprint**. [Code](https://github.com/yihe-csu/stEDGE) · [Docs](https://stedge-tutorials.readthedocs.io/en/latest/).
 
-3. **CoProjNet: Co-projection-aware learning for transcriptome-based neuronal projection prediction**  
-   **Yi He** et al.  
-   **Preparing for submission**. [Code](https://github.com/yihe-csu/CoProjNet) · [Docs](https://coprojnet-tutorials.readthedocs.io/en/latest/) · [Data](https://doi.org/10.6084/m9.figshare.35214241).
+3. **[Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet](https://doi.org/10.64898/2026.12.20.775671)**  
+   Shuqi Chen, **Yi He**<sup>\*</sup>, Jianxin Wang.  
+   *bioRxiv, 2026* · **Preprint**. [Code](https://github.com/yihe-csu/CoProjNet) · [Docs](https://coprojnet-tutorials.readthedocs.io/en/latest/) · [Data](https://doi.org/10.6084/m9.figshare.35214241).
 
 #### Datacenter networks and distributed training
 
