@@ -33,7 +33,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
   </tr>
   <tr>
     <td width="176"><a href="./assets/research/coprojnet-full.webp"><img src="./assets/research/coprojnet.webp" width="176" alt="CoProjNet method overview"></a></td>
-    <td><strong><a href="https://doi.org/10.64898/2026.12.20.775671">Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet</a></strong><br><em>bioRxiv, 2026</em> · Preprint · Shuqi Chen, <strong>Yi He</strong><sup>*</sup>, Jianxin Wang<br><a href="https://doi.org/10.64898/2026.12.20.775671">Paper</a> · <a href="https://github.com/yihe-csu/CoProjNet">Code</a> · <a href="https://coprojnet-tutorials.readthedocs.io/en/latest/">Docs</a> · <a href="https://doi.org/10.6084/m9.figshare.35214241">Data</a> · <a href="./assets/research/coprojnet-full.webp">Figure</a></td>
+    <td><strong><a href="https://doi.org/10.64898/2026.12.20.775671">Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet</a></strong><br><em>bioRxiv, 2026</em> · Preprint<br><a href="https://doi.org/10.64898/2026.12.20.775671">Paper</a> · <a href="https://github.com/yihe-csu/CoProjNet">Code</a> · <a href="https://coprojnet-tutorials.readthedocs.io/en/latest/">Docs</a> · <a href="https://doi.org/10.6084/m9.figshare.35214241">Data</a> · <a href="./assets/research/coprojnet-full.webp">Figure</a></td>
   </tr>
 </table>
 
