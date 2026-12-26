@@ -4,32 +4,32 @@
 <rect x="0.5" y="0.5" width="759" height="349" rx="6" fill="#0d1117" stroke="#212b37"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
 <text x="20" y="25" fill="#e6edf3" font-size="16" font-weight="650">Cumulative clones</text>
-<text x="20" y="44" fill="#9198a1" font-size="11">19 Nov – 24 Dec 2026 · UTC</text>
+<text x="20" y="44" fill="#9198a1" font-size="11">19 Nov – 25 Dec 2026 · UTC</text>
 <g><title>yihe-csu</title>
-<desc>Recorded cumulative total: 936 clones</desc>
+<desc>Recorded cumulative total: 987 clones</desc>
 <defs><clipPath id="legend-0"><rect x="42" y="52" width="148" height="18"/></clipPath></defs>
 <path d="M20 64h14" stroke="#1c94ff" stroke-width="2.4" stroke-linecap="round"/>
-<text x="42" y="68" fill="#e6edf3" font-size="11" clip-path="url(#legend-0)">yihe-csu<tspan dx="4" fill="#9198a1" font-weight="600">· 936</tspan></text></g>
+<text x="42" y="68" fill="#e6edf3" font-size="11" clip-path="url(#legend-0)">yihe-csu<tspan dx="4" fill="#9198a1" font-weight="600">· 987</tspan></text></g>
 <g><title>yihe-csu.github.io</title>
-<desc>Recorded cumulative total: 327 clones</desc>
+<desc>Recorded cumulative total: 340 clones</desc>
 <defs><clipPath id="legend-1"><rect x="222" y="52" width="148" height="18"/></clipPath></defs>
 <path d="M200 64h14" stroke="#06ff06" stroke-width="2.4" stroke-linecap="round"/>
-<text x="222" y="68" fill="#e6edf3" font-size="11" clip-path="url(#legend-1)">yihe-csu.github.io<tspan dx="4" fill="#9198a1" font-weight="600">· 327</tspan></text></g>
+<text x="222" y="68" fill="#e6edf3" font-size="11" clip-path="url(#legend-1)">yihe-csu.github.io<tspan dx="4" fill="#9198a1" font-weight="600">· 340</tspan></text></g>
 <g><title>SAGE</title>
 <desc>Recorded cumulative total: 143 clones</desc>
 <defs><clipPath id="legend-2"><rect x="402" y="52" width="148" height="18"/></clipPath></defs>
 <path d="M380 64h14" stroke="#ff1179" stroke-width="2.4" stroke-linecap="round"/>
 <text x="402" y="68" fill="#e6edf3" font-size="11" clip-path="url(#legend-2)">SAGE<tspan dx="4" fill="#9198a1" font-weight="600">· 143</tspan></text></g>
-<g><title>GravityHUD</title>
-<desc>Recorded cumulative total: 130 clones</desc>
+<g><title>stEDGE</title>
+<desc>Recorded cumulative total: 132 clones</desc>
 <defs><clipPath id="legend-3"><rect x="582" y="52" width="148" height="18"/></clipPath></defs>
 <path d="M560 64h14" stroke="#00fbe9" stroke-width="2.4" stroke-linecap="round"/>
-<text x="582" y="68" fill="#e6edf3" font-size="11" clip-path="url(#legend-3)">GravityHUD<tspan dx="4" fill="#9198a1" font-weight="600">· 130</tspan></text></g>
-<g><title>stEDGE</title>
-<desc>Recorded cumulative total: 128 clones</desc>
+<text x="582" y="68" fill="#e6edf3" font-size="11" clip-path="url(#legend-3)">stEDGE<tspan dx="4" fill="#9198a1" font-weight="600">· 132</tspan></text></g>
+<g><title>GravityHUD</title>
+<desc>Recorded cumulative total: 131 clones</desc>
 <defs><clipPath id="legend-4"><rect x="42" y="72" width="148" height="18"/></clipPath></defs>
 <path d="M20 84h14" stroke="#d27313" stroke-width="2.4" stroke-linecap="round"/>
-<text x="42" y="88" fill="#e6edf3" font-size="11" clip-path="url(#legend-4)">stEDGE<tspan dx="4" fill="#9198a1" font-weight="600">· 128</tspan></text></g>
+<text x="42" y="88" fill="#e6edf3" font-size="11" clip-path="url(#legend-4)">GravityHUD<tspan dx="4" fill="#9198a1" font-weight="600">· 131</tspan></text></g>
 <g><title>CoProjNet_Tutorials</title>
 <desc>Recorded cumulative total: 123 clones</desc>
 <defs><clipPath id="legend-5"><rect x="222" y="72" width="148" height="18"/></clipPath></defs>
@@ -53,286 +53,293 @@
 <path d="M48 106.0H740" stroke="#212b37" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="36" y="110.0" fill="#9198a1" font-size="11" text-anchor="end">1,000</text>
 <text x="48.0" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Nov 19</text>
-<text x="186.4" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Nov 26</text>
-<text x="324.8" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 03</text>
-<text x="463.2" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 10</text>
-<text x="601.6" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 17</text>
-<text x="740.0" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 24</text>
+<text x="182.6" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Nov 26</text>
+<text x="317.1" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 03</text>
+<text x="470.9" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 11</text>
+<text x="605.4" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 18</text>
+<text x="740.0" y="342" fill="#9198a1" font-size="11" text-anchor="middle">Dec 25</text>
 </g>
 <g aria-label="yihe-csu">
-<path d="M67.771,320.000 C74.362,320.000 80.952,320.000 87.543,320.000 C94.133,320.000 100.724,320.000 107.314,320.000 C113.905,320.000 120.495,320.000 127.086,320.000 C133.676,320.000 140.267,320.000 146.857,320.000 C153.448,320.000 160.038,320.000 166.629,320.000 C173.219,320.000 179.810,320.000 186.400,320.000 C192.990,320.000 199.581,320.000 206.171,320.000 C212.762,320.000 219.352,320.000 225.943,320.000 C232.533,320.000 239.124,320.000 245.714,320.000 C252.305,320.000 258.895,320.000 265.486,320.000 C272.076,320.000 278.667,320.000 285.257,320.000 C291.848,320.000 298.438,316.844 305.029,315.720 C311.619,314.596 318.210,314.635 324.800,312.938 C331.390,311.241 337.981,290.356 344.571,282.978 C351.162,275.600 357.752,271.019 364.343,265.430 C370.933,259.841 377.524,253.102 384.114,249.380 C390.705,245.658 397.295,244.244 403.886,240.820 C410.476,237.396 417.067,230.637 423.657,227.980 C430.248,225.323 436.838,223.974 443.429,222.202 C450.019,220.430 456.610,219.082 463.200,217.280 C469.790,215.478 476.381,212.176 482.971,211.288 C489.562,210.400 496.152,210.489 502.743,209.576 C509.333,208.663 515.924,203.730 522.514,202.728 C529.105,201.726 535.695,201.536 542.286,200.802 C548.876,200.068 555.467,199.543 562.057,198.234 C568.648,196.925 575.238,193.067 581.829,189.888 C588.419,186.709 595.010,182.282 601.600,178.760 C608.190,175.238 614.781,172.192 621.371,168.702 C627.962,165.212 634.552,160.593 641.143,157.788 C647.733,154.983 654.324,153.418 660.914,150.940 C667.505,148.462 674.095,145.717 680.686,142.808 C687.276,139.899 693.867,136.035 700.457,133.392 C707.048,130.749 713.638,128.827 720.229,126.544 C726.819,124.261 733.410,121.979 740.000,119.696" fill="none" stroke="#1c94ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="67.8" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
-<circle cx="87.5" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
-<circle cx="107.3" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
-<circle cx="127.1" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
-<circle cx="146.9" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
-<circle cx="166.6" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
-<circle cx="186.4" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
-<circle cx="206.2" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
-<circle cx="225.9" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
-<circle cx="245.7" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
-<circle cx="265.5" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
-<circle cx="285.3" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 0 clones</title></circle>
-<circle cx="305.0" cy="315.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 20 clones</title></circle>
-<circle cx="324.8" cy="312.9" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 33 clones</title></circle>
-<circle cx="344.6" cy="283.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 173 clones</title></circle>
-<circle cx="364.3" cy="265.4" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 255 clones</title></circle>
-<circle cx="384.1" cy="249.4" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 330 clones</title></circle>
-<circle cx="403.9" cy="240.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 370 clones</title></circle>
-<circle cx="423.7" cy="228.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 430 clones</title></circle>
-<circle cx="443.4" cy="222.2" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 457 clones</title></circle>
-<circle cx="463.2" cy="217.3" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 480 clones</title></circle>
-<circle cx="483.0" cy="211.3" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 508 clones</title></circle>
-<circle cx="502.7" cy="209.6" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 516 clones</title></circle>
-<circle cx="522.5" cy="202.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 548 clones</title></circle>
-<circle cx="542.3" cy="200.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 557 clones</title></circle>
-<circle cx="562.1" cy="198.2" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 569 clones</title></circle>
-<circle cx="581.8" cy="189.9" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 608 clones</title></circle>
-<circle cx="601.6" cy="178.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 660 clones</title></circle>
-<circle cx="621.4" cy="168.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 707 clones</title></circle>
-<circle cx="641.1" cy="157.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 758 clones</title></circle>
-<circle cx="660.9" cy="150.9" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 790 clones</title></circle>
-<circle cx="680.7" cy="142.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 828 clones</title></circle>
-<circle cx="700.5" cy="133.4" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 872 clones</title></circle>
-<circle cx="720.2" cy="126.5" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 904 clones</title></circle>
-<circle cx="740.0" cy="119.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 936 clones</title></circle>
-<circle cx="740.0" cy="119.7" r="3.8" fill="#1c94ff" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M67.222,320.000 C73.630,320.000 80.037,320.000 86.444,320.000 C92.852,320.000 99.259,320.000 105.667,320.000 C112.074,320.000 118.481,320.000 124.889,320.000 C131.296,320.000 137.704,320.000 144.111,320.000 C150.519,320.000 156.926,320.000 163.333,320.000 C169.741,320.000 176.148,320.000 182.556,320.000 C188.963,320.000 195.370,320.000 201.778,320.000 C208.185,320.000 214.593,320.000 221.000,320.000 C227.407,320.000 233.815,320.000 240.222,320.000 C246.630,320.000 253.037,320.000 259.444,320.000 C265.852,320.000 272.259,320.000 278.667,320.000 C285.074,320.000 291.481,316.844 297.889,315.720 C304.296,314.596 310.704,314.635 317.111,312.938 C323.519,311.241 329.926,290.356 336.333,282.978 C342.741,275.600 349.148,271.019 355.556,265.430 C361.963,259.841 368.370,253.102 374.778,249.380 C381.185,245.658 387.593,244.244 394.000,240.820 C400.407,237.396 406.815,230.637 413.222,227.980 C419.630,225.323 426.037,223.974 432.444,222.202 C438.852,220.430 445.259,219.082 451.667,217.280 C458.074,215.478 464.481,212.176 470.889,211.288 C477.296,210.400 483.704,210.489 490.111,209.576 C496.519,208.663 502.926,203.730 509.333,202.728 C515.741,201.726 522.148,201.536 528.556,200.802 C534.963,200.068 541.370,199.543 547.778,198.234 C554.185,196.925 560.593,193.067 567.000,189.888 C573.407,186.709 579.815,182.282 586.222,178.760 C592.630,175.238 599.037,172.192 605.444,168.702 C611.852,165.212 618.259,160.593 624.667,157.788 C631.074,154.983 637.481,153.418 643.889,150.940 C650.296,148.462 656.704,145.717 663.111,142.808 C669.519,139.899 675.926,136.035 682.333,133.392 C688.741,130.749 695.148,128.827 701.556,126.544 C707.963,124.261 714.370,122.501 720.778,119.696 C727.185,116.891 733.593,113.098 740.000,108.782" fill="none" stroke="#1c94ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="67.2" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="86.4" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="105.7" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="124.9" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="144.1" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="163.3" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="182.6" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="201.8" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="221.0" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="240.2" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="259.4" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="278.7" cy="320.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="297.9" cy="315.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 20 clones</title></circle>
+<circle cx="317.1" cy="312.9" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 33 clones</title></circle>
+<circle cx="336.3" cy="283.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 173 clones</title></circle>
+<circle cx="355.6" cy="265.4" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 255 clones</title></circle>
+<circle cx="374.8" cy="249.4" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 330 clones</title></circle>
+<circle cx="394.0" cy="240.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 370 clones</title></circle>
+<circle cx="413.2" cy="228.0" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 430 clones</title></circle>
+<circle cx="432.4" cy="222.2" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 457 clones</title></circle>
+<circle cx="451.7" cy="217.3" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 480 clones</title></circle>
+<circle cx="470.9" cy="211.3" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 508 clones</title></circle>
+<circle cx="490.1" cy="209.6" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 516 clones</title></circle>
+<circle cx="509.3" cy="202.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 548 clones</title></circle>
+<circle cx="528.6" cy="200.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 557 clones</title></circle>
+<circle cx="547.8" cy="198.2" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 569 clones</title></circle>
+<circle cx="567.0" cy="189.9" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 608 clones</title></circle>
+<circle cx="586.2" cy="178.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 660 clones</title></circle>
+<circle cx="605.4" cy="168.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 707 clones</title></circle>
+<circle cx="624.7" cy="157.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 758 clones</title></circle>
+<circle cx="643.9" cy="150.9" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 790 clones</title></circle>
+<circle cx="663.1" cy="142.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 828 clones</title></circle>
+<circle cx="682.3" cy="133.4" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 872 clones</title></circle>
+<circle cx="701.6" cy="126.5" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 904 clones</title></circle>
+<circle cx="720.8" cy="119.7" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 936 clones</title></circle>
+<circle cx="740.0" cy="108.8" r="2.7" fill="#1c94ff" stroke="#0d1117" stroke-width="1"><title>2026-12-25: 987 clones</title></circle>
+<circle cx="740.0" cy="108.8" r="3.8" fill="#1c94ff" stroke="#0d1117" stroke-width="1.5"/>
 </g>
 <g aria-label="yihe-csu.github.io">
-<path d="M48.000,320.000 C54.590,320.000 61.181,320.000 67.771,320.000 C74.362,320.000 80.952,320.000 87.543,320.000 C94.133,320.000 100.724,320.000 107.314,320.000 C113.905,320.000 120.495,320.000 127.086,320.000 C133.676,320.000 140.267,320.000 146.857,320.000 C153.448,320.000 160.038,320.000 166.629,320.000 C173.219,320.000 179.810,320.000 186.400,320.000 C192.990,320.000 199.581,320.000 206.171,320.000 C212.762,320.000 219.352,320.000 225.943,320.000 C232.533,320.000 239.124,320.000 245.714,320.000 C252.305,320.000 258.895,320.000 265.486,320.000 C272.076,320.000 278.667,320.000 285.257,320.000 C291.848,320.000 298.438,315.554 305.029,315.292 C311.619,315.030 318.210,315.129 324.800,314.864 C331.390,314.599 337.981,309.437 344.571,309.300 C351.162,309.163 357.752,309.157 364.343,309.086 C370.933,309.015 377.524,308.991 384.114,308.872 C390.705,308.753 397.295,308.439 403.886,307.802 C410.476,307.165 417.067,300.146 423.657,298.814 C430.248,297.482 436.838,297.295 443.429,296.246 C450.019,295.197 456.610,292.316 463.200,292.180 C469.790,292.044 476.381,292.037 482.971,291.966 C489.562,291.895 496.152,291.752 502.743,291.752 C509.333,291.752 515.924,291.752 522.514,291.752 C529.105,291.752 535.695,290.810 542.286,290.468 C548.876,290.126 555.467,290.007 562.057,289.612 C568.648,289.217 575.238,288.713 581.829,287.686 C588.419,286.659 595.010,282.273 601.600,279.982 C608.190,277.691 614.781,275.561 621.371,273.776 C627.962,271.991 634.552,270.928 641.143,269.068 C647.733,267.208 654.324,263.804 660.914,262.220 C667.505,260.636 674.095,259.719 680.686,258.582 C687.276,257.445 693.867,256.366 700.457,255.372 C707.048,254.378 713.638,253.480 720.229,252.590 C726.819,251.700 733.410,250.842 740.000,250.022" fill="none" stroke="#06ff06" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48.000,320.000 C54.407,320.000 60.815,320.000 67.222,320.000 C73.630,320.000 80.037,320.000 86.444,320.000 C92.852,320.000 99.259,320.000 105.667,320.000 C112.074,320.000 118.481,320.000 124.889,320.000 C131.296,320.000 137.704,320.000 144.111,320.000 C150.519,320.000 156.926,320.000 163.333,320.000 C169.741,320.000 176.148,320.000 182.556,320.000 C188.963,320.000 195.370,320.000 201.778,320.000 C208.185,320.000 214.593,320.000 221.000,320.000 C227.407,320.000 233.815,320.000 240.222,320.000 C246.630,320.000 253.037,320.000 259.444,320.000 C265.852,320.000 272.259,320.000 278.667,320.000 C285.074,320.000 291.481,315.554 297.889,315.292 C304.296,315.030 310.704,315.129 317.111,314.864 C323.519,314.599 329.926,309.437 336.333,309.300 C342.741,309.163 349.148,309.157 355.556,309.086 C361.963,309.015 368.370,308.991 374.778,308.872 C381.185,308.753 387.593,308.439 394.000,307.802 C400.407,307.165 406.815,300.146 413.222,298.814 C419.630,297.482 426.037,297.295 432.444,296.246 C438.852,295.197 445.259,292.316 451.667,292.180 C458.074,292.044 464.481,292.037 470.889,291.966 C477.296,291.895 483.704,291.752 490.111,291.752 C496.519,291.752 502.926,291.752 509.333,291.752 C515.741,291.752 522.148,290.810 528.556,290.468 C534.963,290.126 541.370,290.007 547.778,289.612 C554.185,289.217 560.593,288.713 567.000,287.686 C573.407,286.659 579.815,282.273 586.222,279.982 C592.630,277.691 599.037,275.561 605.444,273.776 C611.852,271.991 618.259,270.928 624.667,269.068 C631.074,267.208 637.481,263.804 643.889,262.220 C650.296,260.636 656.704,259.719 663.111,258.582 C669.519,257.445 675.926,256.366 682.333,255.372 C688.741,254.378 695.148,253.480 701.556,252.590 C707.963,251.700 714.370,250.912 720.778,250.022 C727.185,249.132 733.593,248.203 740.000,247.240" fill="none" stroke="#06ff06" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="48.0" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-19: 0 clones</title></circle>
-<circle cx="67.8" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
-<circle cx="87.5" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
-<circle cx="107.3" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
-<circle cx="127.1" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
-<circle cx="146.9" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
-<circle cx="166.6" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
-<circle cx="186.4" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
-<circle cx="206.2" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
-<circle cx="225.9" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
-<circle cx="245.7" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
-<circle cx="265.5" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
-<circle cx="285.3" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 0 clones</title></circle>
-<circle cx="305.0" cy="315.3" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 22 clones</title></circle>
-<circle cx="324.8" cy="314.9" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 24 clones</title></circle>
-<circle cx="344.6" cy="309.3" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 50 clones</title></circle>
-<circle cx="364.3" cy="309.1" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 51 clones</title></circle>
-<circle cx="384.1" cy="308.9" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 52 clones</title></circle>
-<circle cx="403.9" cy="307.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 57 clones</title></circle>
-<circle cx="423.7" cy="298.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 99 clones</title></circle>
-<circle cx="443.4" cy="296.2" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 111 clones</title></circle>
-<circle cx="463.2" cy="292.2" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 130 clones</title></circle>
-<circle cx="483.0" cy="292.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 131 clones</title></circle>
-<circle cx="502.7" cy="291.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 132 clones</title></circle>
-<circle cx="522.5" cy="291.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 132 clones</title></circle>
-<circle cx="542.3" cy="290.5" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 138 clones</title></circle>
-<circle cx="562.1" cy="289.6" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 142 clones</title></circle>
-<circle cx="581.8" cy="287.7" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 151 clones</title></circle>
-<circle cx="601.6" cy="280.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 187 clones</title></circle>
-<circle cx="621.4" cy="273.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 216 clones</title></circle>
-<circle cx="641.1" cy="269.1" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 238 clones</title></circle>
-<circle cx="660.9" cy="262.2" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 270 clones</title></circle>
-<circle cx="680.7" cy="258.6" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 287 clones</title></circle>
-<circle cx="700.5" cy="255.4" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 302 clones</title></circle>
-<circle cx="720.2" cy="252.6" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 315 clones</title></circle>
-<circle cx="740.0" cy="250.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 327 clones</title></circle>
-<circle cx="740.0" cy="250.0" r="3.8" fill="#06ff06" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="67.2" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="86.4" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="105.7" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="124.9" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="144.1" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="163.3" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="182.6" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="201.8" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="221.0" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="240.2" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="259.4" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="278.7" cy="320.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="297.9" cy="315.3" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 22 clones</title></circle>
+<circle cx="317.1" cy="314.9" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 24 clones</title></circle>
+<circle cx="336.3" cy="309.3" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 50 clones</title></circle>
+<circle cx="355.6" cy="309.1" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 51 clones</title></circle>
+<circle cx="374.8" cy="308.9" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 52 clones</title></circle>
+<circle cx="394.0" cy="307.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 57 clones</title></circle>
+<circle cx="413.2" cy="298.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 99 clones</title></circle>
+<circle cx="432.4" cy="296.2" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 111 clones</title></circle>
+<circle cx="451.7" cy="292.2" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 130 clones</title></circle>
+<circle cx="470.9" cy="292.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 131 clones</title></circle>
+<circle cx="490.1" cy="291.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 132 clones</title></circle>
+<circle cx="509.3" cy="291.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 132 clones</title></circle>
+<circle cx="528.6" cy="290.5" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 138 clones</title></circle>
+<circle cx="547.8" cy="289.6" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 142 clones</title></circle>
+<circle cx="567.0" cy="287.7" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 151 clones</title></circle>
+<circle cx="586.2" cy="280.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 187 clones</title></circle>
+<circle cx="605.4" cy="273.8" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 216 clones</title></circle>
+<circle cx="624.7" cy="269.1" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 238 clones</title></circle>
+<circle cx="643.9" cy="262.2" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 270 clones</title></circle>
+<circle cx="663.1" cy="258.6" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 287 clones</title></circle>
+<circle cx="682.3" cy="255.4" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 302 clones</title></circle>
+<circle cx="701.6" cy="252.6" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 315 clones</title></circle>
+<circle cx="720.8" cy="250.0" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 327 clones</title></circle>
+<circle cx="740.0" cy="247.2" r="2.7" fill="#06ff06" stroke="#0d1117" stroke-width="1"><title>2026-12-25: 340 clones</title></circle>
+<circle cx="740.0" cy="247.2" r="3.8" fill="#06ff06" stroke="#0d1117" stroke-width="1.5"/>
 </g>
 <g aria-label="SAGE">
-<path d="M48.000,320.000 C54.590,319.786 61.181,319.572 67.771,319.572 C74.362,319.572 80.952,319.572 87.543,319.572 C94.133,319.572 100.724,319.572 107.314,319.572 C113.905,319.572 120.495,319.572 127.086,319.572 C133.676,319.572 140.267,319.239 146.857,319.144 C153.448,319.049 160.038,318.930 166.629,318.930 C173.219,318.930 179.810,318.930 186.400,318.930 C192.990,318.930 199.581,318.930 206.171,318.930 C212.762,318.930 219.352,318.930 225.943,318.930 C232.533,318.930 239.124,318.716 245.714,318.716 C252.305,318.716 258.895,318.716 265.486,318.716 C272.076,318.716 278.667,318.502 285.257,318.502 C291.848,318.502 298.438,318.502 305.029,318.502 C311.619,318.502 318.210,318.502 324.800,318.502 C331.390,318.502 337.981,317.860 344.571,317.860 C351.162,317.860 357.752,317.860 364.343,317.860 C370.933,317.860 377.524,317.717 384.114,317.646 C390.705,317.575 397.295,317.432 403.886,317.432 C410.476,317.432 417.067,317.432 423.657,317.432 C430.248,317.432 436.838,317.004 443.429,317.004 C450.019,317.004 456.610,317.004 463.200,317.004 C469.790,317.004 476.381,316.671 482.971,316.576 C489.562,316.481 496.152,316.362 502.743,316.362 C509.333,316.362 515.924,316.362 522.514,316.362 C529.105,316.362 535.695,316.077 542.286,315.934 C548.876,315.791 555.467,315.506 562.057,315.506 C568.648,315.506 575.238,315.506 581.829,315.506 C588.419,315.506 595.010,315.292 601.600,315.292 C608.190,315.292 614.781,315.292 621.371,315.292 C627.962,315.292 634.552,315.217 641.143,315.078 C647.733,314.939 654.324,308.754 660.914,305.876 C667.505,302.998 674.095,299.126 680.686,297.744 C687.276,296.362 693.867,295.548 700.457,294.962 C707.048,294.376 713.638,294.336 720.229,293.678 C726.819,293.020 733.410,291.324 740.000,289.398" fill="none" stroke="#ff1179" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48.000,320.000 C54.407,319.786 60.815,319.572 67.222,319.572 C73.630,319.572 80.037,319.572 86.444,319.572 C92.852,319.572 99.259,319.572 105.667,319.572 C112.074,319.572 118.481,319.572 124.889,319.572 C131.296,319.572 137.704,319.239 144.111,319.144 C150.519,319.049 156.926,318.930 163.333,318.930 C169.741,318.930 176.148,318.930 182.556,318.930 C188.963,318.930 195.370,318.930 201.778,318.930 C208.185,318.930 214.593,318.930 221.000,318.930 C227.407,318.930 233.815,318.716 240.222,318.716 C246.630,318.716 253.037,318.716 259.444,318.716 C265.852,318.716 272.259,318.502 278.667,318.502 C285.074,318.502 291.481,318.502 297.889,318.502 C304.296,318.502 310.704,318.502 317.111,318.502 C323.519,318.502 329.926,317.860 336.333,317.860 C342.741,317.860 349.148,317.860 355.556,317.860 C361.963,317.860 368.370,317.717 374.778,317.646 C381.185,317.575 387.593,317.432 394.000,317.432 C400.407,317.432 406.815,317.432 413.222,317.432 C419.630,317.432 426.037,317.004 432.444,317.004 C438.852,317.004 445.259,317.004 451.667,317.004 C458.074,317.004 464.481,316.671 470.889,316.576 C477.296,316.481 483.704,316.362 490.111,316.362 C496.519,316.362 502.926,316.362 509.333,316.362 C515.741,316.362 522.148,316.077 528.556,315.934 C534.963,315.791 541.370,315.506 547.778,315.506 C554.185,315.506 560.593,315.506 567.000,315.506 C573.407,315.506 579.815,315.292 586.222,315.292 C592.630,315.292 599.037,315.292 605.444,315.292 C611.852,315.292 618.259,315.217 624.667,315.078 C631.074,314.939 637.481,308.754 643.889,305.876 C650.296,302.998 656.704,299.126 663.111,297.744 C669.519,296.362 675.926,295.548 682.333,294.962 C688.741,294.376 695.148,294.336 701.556,293.678 C707.963,293.020 714.370,289.398 720.778,289.398 C727.185,289.398 733.593,289.398 740.000,289.398" fill="none" stroke="#ff1179" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="48.0" cy="320.0" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-19: 0 clones</title></circle>
-<circle cx="67.8" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 2 clones</title></circle>
-<circle cx="87.5" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 2 clones</title></circle>
-<circle cx="107.3" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 2 clones</title></circle>
-<circle cx="127.1" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 2 clones</title></circle>
-<circle cx="146.9" cy="319.1" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 4 clones</title></circle>
-<circle cx="166.6" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 5 clones</title></circle>
-<circle cx="186.4" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 5 clones</title></circle>
-<circle cx="206.2" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 5 clones</title></circle>
-<circle cx="225.9" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 5 clones</title></circle>
-<circle cx="245.7" cy="318.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 6 clones</title></circle>
-<circle cx="265.5" cy="318.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 6 clones</title></circle>
-<circle cx="285.3" cy="318.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 7 clones</title></circle>
-<circle cx="305.0" cy="318.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 7 clones</title></circle>
-<circle cx="324.8" cy="318.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 7 clones</title></circle>
-<circle cx="344.6" cy="317.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 10 clones</title></circle>
-<circle cx="364.3" cy="317.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 10 clones</title></circle>
-<circle cx="384.1" cy="317.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 11 clones</title></circle>
-<circle cx="403.9" cy="317.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 12 clones</title></circle>
-<circle cx="423.7" cy="317.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 12 clones</title></circle>
-<circle cx="443.4" cy="317.0" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 14 clones</title></circle>
-<circle cx="463.2" cy="317.0" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 14 clones</title></circle>
-<circle cx="483.0" cy="316.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 16 clones</title></circle>
-<circle cx="502.7" cy="316.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 17 clones</title></circle>
-<circle cx="522.5" cy="316.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 17 clones</title></circle>
-<circle cx="542.3" cy="315.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 19 clones</title></circle>
-<circle cx="562.1" cy="315.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 21 clones</title></circle>
-<circle cx="581.8" cy="315.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 21 clones</title></circle>
-<circle cx="601.6" cy="315.3" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 22 clones</title></circle>
-<circle cx="621.4" cy="315.3" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 22 clones</title></circle>
-<circle cx="641.1" cy="315.1" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 23 clones</title></circle>
-<circle cx="660.9" cy="305.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 66 clones</title></circle>
-<circle cx="680.7" cy="297.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 104 clones</title></circle>
-<circle cx="700.5" cy="295.0" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 117 clones</title></circle>
-<circle cx="720.2" cy="293.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 123 clones</title></circle>
-<circle cx="740.0" cy="289.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 143 clones</title></circle>
+<circle cx="67.2" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 2 clones</title></circle>
+<circle cx="86.4" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 2 clones</title></circle>
+<circle cx="105.7" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 2 clones</title></circle>
+<circle cx="124.9" cy="319.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 2 clones</title></circle>
+<circle cx="144.1" cy="319.1" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 4 clones</title></circle>
+<circle cx="163.3" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 5 clones</title></circle>
+<circle cx="182.6" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 5 clones</title></circle>
+<circle cx="201.8" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 5 clones</title></circle>
+<circle cx="221.0" cy="318.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 5 clones</title></circle>
+<circle cx="240.2" cy="318.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 6 clones</title></circle>
+<circle cx="259.4" cy="318.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 6 clones</title></circle>
+<circle cx="278.7" cy="318.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 7 clones</title></circle>
+<circle cx="297.9" cy="318.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 7 clones</title></circle>
+<circle cx="317.1" cy="318.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 7 clones</title></circle>
+<circle cx="336.3" cy="317.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 10 clones</title></circle>
+<circle cx="355.6" cy="317.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 10 clones</title></circle>
+<circle cx="374.8" cy="317.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 11 clones</title></circle>
+<circle cx="394.0" cy="317.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 12 clones</title></circle>
+<circle cx="413.2" cy="317.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 12 clones</title></circle>
+<circle cx="432.4" cy="317.0" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 14 clones</title></circle>
+<circle cx="451.7" cy="317.0" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 14 clones</title></circle>
+<circle cx="470.9" cy="316.6" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 16 clones</title></circle>
+<circle cx="490.1" cy="316.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 17 clones</title></circle>
+<circle cx="509.3" cy="316.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 17 clones</title></circle>
+<circle cx="528.6" cy="315.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 19 clones</title></circle>
+<circle cx="547.8" cy="315.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 21 clones</title></circle>
+<circle cx="567.0" cy="315.5" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 21 clones</title></circle>
+<circle cx="586.2" cy="315.3" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 22 clones</title></circle>
+<circle cx="605.4" cy="315.3" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 22 clones</title></circle>
+<circle cx="624.7" cy="315.1" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 23 clones</title></circle>
+<circle cx="643.9" cy="305.9" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 66 clones</title></circle>
+<circle cx="663.1" cy="297.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 104 clones</title></circle>
+<circle cx="682.3" cy="295.0" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 117 clones</title></circle>
+<circle cx="701.6" cy="293.7" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 123 clones</title></circle>
+<circle cx="720.8" cy="289.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 143 clones</title></circle>
+<circle cx="740.0" cy="289.4" r="2.7" fill="#ff1179" stroke="#0d1117" stroke-width="1"><title>2026-12-25: 143 clones</title></circle>
 <circle cx="740.0" cy="289.4" r="3.8" fill="#ff1179" stroke="#0d1117" stroke-width="1.5"/>
 </g>
-<g aria-label="GravityHUD">
-<path d="M67.771,320.000 C74.362,320.000 80.952,320.000 87.543,320.000 C94.133,320.000 100.724,320.000 107.314,320.000 C113.905,320.000 120.495,320.000 127.086,320.000 C133.676,320.000 140.267,320.000 146.857,320.000 C153.448,320.000 160.038,320.000 166.629,320.000 C173.219,320.000 179.810,320.000 186.400,320.000 C192.990,320.000 199.581,320.000 206.171,320.000 C212.762,320.000 219.352,320.000 225.943,320.000 C232.533,320.000 239.124,320.000 245.714,320.000 C252.305,320.000 258.895,320.000 265.486,320.000 C272.076,320.000 278.667,300.014 285.257,298.600 C291.848,297.186 298.438,296.246 305.029,296.246 C311.619,296.246 318.210,296.246 324.800,296.246 C331.390,296.246 337.981,295.504 344.571,295.390 C351.162,295.276 357.752,295.271 364.343,295.176 C370.933,295.081 377.524,294.748 384.114,294.748 C390.705,294.748 397.295,294.748 403.886,294.748 C410.476,294.748 417.067,294.629 423.657,294.534 C430.248,294.439 436.838,294.106 443.429,294.106 C450.019,294.106 456.610,294.106 463.200,294.106 C469.790,294.106 476.381,293.892 482.971,293.892 C489.562,293.892 496.152,293.892 502.743,293.892 C509.333,293.892 515.924,293.892 522.514,293.892 C529.105,293.892 535.695,293.892 542.286,293.892 C548.876,293.892 555.467,293.892 562.057,293.892 C568.648,293.892 575.238,293.678 581.829,293.678 C588.419,293.678 595.010,293.678 601.600,293.678 C608.190,293.678 614.781,293.535 621.371,293.464 C627.962,293.393 634.552,293.250 641.143,293.250 C647.733,293.250 654.324,293.250 660.914,293.250 C667.505,293.250 674.095,292.822 680.686,292.822 C687.276,292.822 693.867,292.822 700.457,292.822 C707.048,292.822 713.638,292.489 720.229,292.394 C726.819,292.299 733.410,292.216 740.000,292.180" fill="none" stroke="#00fbe9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="67.8" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
-<circle cx="87.5" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
-<circle cx="107.3" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
-<circle cx="127.1" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
-<circle cx="146.9" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
-<circle cx="166.6" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
-<circle cx="186.4" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
-<circle cx="206.2" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
-<circle cx="225.9" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
-<circle cx="245.7" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
-<circle cx="265.5" cy="320.0" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
-<circle cx="285.3" cy="298.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 100 clones</title></circle>
-<circle cx="305.0" cy="296.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 111 clones</title></circle>
-<circle cx="324.8" cy="296.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 111 clones</title></circle>
-<circle cx="344.6" cy="295.4" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 115 clones</title></circle>
-<circle cx="364.3" cy="295.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 116 clones</title></circle>
-<circle cx="384.1" cy="294.7" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 118 clones</title></circle>
-<circle cx="403.9" cy="294.7" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 118 clones</title></circle>
-<circle cx="423.7" cy="294.5" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 119 clones</title></circle>
-<circle cx="443.4" cy="294.1" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 121 clones</title></circle>
-<circle cx="463.2" cy="294.1" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 121 clones</title></circle>
-<circle cx="483.0" cy="293.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 122 clones</title></circle>
-<circle cx="502.7" cy="293.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 122 clones</title></circle>
-<circle cx="522.5" cy="293.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 122 clones</title></circle>
-<circle cx="542.3" cy="293.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 122 clones</title></circle>
-<circle cx="562.1" cy="293.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 122 clones</title></circle>
-<circle cx="581.8" cy="293.7" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 123 clones</title></circle>
-<circle cx="601.6" cy="293.7" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 123 clones</title></circle>
-<circle cx="621.4" cy="293.5" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 124 clones</title></circle>
-<circle cx="641.1" cy="293.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 125 clones</title></circle>
-<circle cx="660.9" cy="293.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 125 clones</title></circle>
-<circle cx="680.7" cy="292.8" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 127 clones</title></circle>
-<circle cx="700.5" cy="292.8" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 127 clones</title></circle>
-<circle cx="720.2" cy="292.4" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 129 clones</title></circle>
-<circle cx="740.0" cy="292.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 130 clones</title></circle>
-<circle cx="740.0" cy="292.2" r="3.8" fill="#00fbe9" stroke="#0d1117" stroke-width="1.5"/>
-</g>
 <g aria-label="stEDGE">
-<path d="M48.000,319.786 C54.590,319.786 61.181,319.786 67.771,319.786 C74.362,319.786 80.952,319.786 87.543,319.786 C94.133,319.786 100.724,319.667 107.314,319.572 C113.905,319.477 120.495,319.144 127.086,319.144 C133.676,319.144 140.267,319.144 146.857,319.144 C153.448,319.144 160.038,319.001 166.629,318.930 C173.219,318.859 179.810,318.787 186.400,318.716 C192.990,318.645 199.581,318.502 206.171,318.502 C212.762,318.502 219.352,318.502 225.943,318.502 C232.533,318.502 239.124,318.502 245.714,318.502 C252.305,318.502 258.895,318.288 265.486,318.288 C272.076,318.288 278.667,318.288 285.257,318.288 C291.848,318.288 298.438,317.860 305.029,317.860 C311.619,317.860 318.210,317.860 324.800,317.860 C331.390,317.860 337.981,317.646 344.571,317.646 C351.162,317.646 357.752,317.646 364.343,317.646 C370.933,317.646 377.524,317.432 384.114,317.432 C390.705,317.432 397.295,317.432 403.886,317.432 C410.476,317.432 417.067,316.576 423.657,316.576 C430.248,316.576 436.838,316.576 443.429,316.576 C450.019,316.576 456.610,316.576 463.200,316.576 C469.790,316.576 476.381,316.576 482.971,316.576 C489.562,316.576 496.152,315.965 502.743,315.720 C509.333,315.475 515.924,315.185 522.514,315.078 C529.105,314.971 535.695,314.959 542.286,314.864 C548.876,314.769 555.467,314.710 562.057,314.436 C568.648,314.162 575.238,306.673 581.829,303.736 C588.419,300.799 595.010,296.246 601.600,296.246 C608.190,296.246 614.781,296.246 621.371,296.246 C627.962,296.246 634.552,294.514 641.143,294.106 C647.733,293.698 654.324,293.440 660.914,293.250 C667.505,293.060 674.095,292.917 680.686,292.822 C687.276,292.727 693.867,292.608 700.457,292.608 C707.048,292.608 713.638,292.608 720.229,292.608 C726.819,292.608 733.410,292.608 740.000,292.608" fill="none" stroke="#d27313" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="48.0" cy="319.8" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-19: 1 clone</title></circle>
-<circle cx="67.8" cy="319.8" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 1 clone</title></circle>
-<circle cx="87.5" cy="319.8" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 1 clone</title></circle>
-<circle cx="107.3" cy="319.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 2 clones</title></circle>
-<circle cx="127.1" cy="319.1" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 4 clones</title></circle>
-<circle cx="146.9" cy="319.1" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 4 clones</title></circle>
-<circle cx="166.6" cy="318.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 5 clones</title></circle>
-<circle cx="186.4" cy="318.7" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 6 clones</title></circle>
-<circle cx="206.2" cy="318.5" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 7 clones</title></circle>
-<circle cx="225.9" cy="318.5" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 7 clones</title></circle>
-<circle cx="245.7" cy="318.5" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 7 clones</title></circle>
-<circle cx="265.5" cy="318.3" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 8 clones</title></circle>
-<circle cx="285.3" cy="318.3" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 8 clones</title></circle>
-<circle cx="305.0" cy="317.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 10 clones</title></circle>
-<circle cx="324.8" cy="317.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 10 clones</title></circle>
-<circle cx="344.6" cy="317.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 11 clones</title></circle>
-<circle cx="364.3" cy="317.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 11 clones</title></circle>
-<circle cx="384.1" cy="317.4" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 12 clones</title></circle>
-<circle cx="403.9" cy="317.4" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 12 clones</title></circle>
-<circle cx="423.7" cy="316.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 16 clones</title></circle>
-<circle cx="443.4" cy="316.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 16 clones</title></circle>
-<circle cx="463.2" cy="316.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 16 clones</title></circle>
-<circle cx="483.0" cy="316.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 16 clones</title></circle>
-<circle cx="502.7" cy="315.7" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 20 clones</title></circle>
-<circle cx="522.5" cy="315.1" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 23 clones</title></circle>
-<circle cx="542.3" cy="314.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 24 clones</title></circle>
-<circle cx="562.1" cy="314.4" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 26 clones</title></circle>
-<circle cx="581.8" cy="303.7" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 76 clones</title></circle>
-<circle cx="601.6" cy="296.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 111 clones</title></circle>
-<circle cx="621.4" cy="296.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 111 clones</title></circle>
-<circle cx="641.1" cy="294.1" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 121 clones</title></circle>
-<circle cx="660.9" cy="293.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 125 clones</title></circle>
-<circle cx="680.7" cy="292.8" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 127 clones</title></circle>
-<circle cx="700.5" cy="292.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 128 clones</title></circle>
-<circle cx="720.2" cy="292.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 128 clones</title></circle>
-<circle cx="740.0" cy="292.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 128 clones</title></circle>
-<circle cx="740.0" cy="292.6" r="3.8" fill="#d27313" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M48.000,319.786 C54.407,319.786 60.815,319.786 67.222,319.786 C73.630,319.786 80.037,319.786 86.444,319.786 C92.852,319.786 99.259,319.667 105.667,319.572 C112.074,319.477 118.481,319.144 124.889,319.144 C131.296,319.144 137.704,319.144 144.111,319.144 C150.519,319.144 156.926,319.001 163.333,318.930 C169.741,318.859 176.148,318.787 182.556,318.716 C188.963,318.645 195.370,318.502 201.778,318.502 C208.185,318.502 214.593,318.502 221.000,318.502 C227.407,318.502 233.815,318.502 240.222,318.502 C246.630,318.502 253.037,318.288 259.444,318.288 C265.852,318.288 272.259,318.288 278.667,318.288 C285.074,318.288 291.481,317.860 297.889,317.860 C304.296,317.860 310.704,317.860 317.111,317.860 C323.519,317.860 329.926,317.646 336.333,317.646 C342.741,317.646 349.148,317.646 355.556,317.646 C361.963,317.646 368.370,317.432 374.778,317.432 C381.185,317.432 387.593,317.432 394.000,317.432 C400.407,317.432 406.815,316.576 413.222,316.576 C419.630,316.576 426.037,316.576 432.444,316.576 C438.852,316.576 445.259,316.576 451.667,316.576 C458.074,316.576 464.481,316.576 470.889,316.576 C477.296,316.576 483.704,315.965 490.111,315.720 C496.519,315.475 502.926,315.185 509.333,315.078 C515.741,314.971 522.148,314.959 528.556,314.864 C534.963,314.769 541.370,314.710 547.778,314.436 C554.185,314.162 560.593,306.673 567.000,303.736 C573.407,300.799 579.815,296.246 586.222,296.246 C592.630,296.246 599.037,296.246 605.444,296.246 C611.852,296.246 618.259,294.514 624.667,294.106 C631.074,293.698 637.481,293.440 643.889,293.250 C650.296,293.060 656.704,292.917 663.111,292.822 C669.519,292.727 675.926,292.608 682.333,292.608 C688.741,292.608 695.148,292.608 701.556,292.608 C707.963,292.608 714.370,292.608 720.778,292.608 C727.185,292.608 733.593,292.180 740.000,291.752" fill="none" stroke="#00fbe9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="48.0" cy="319.8" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-19: 1 clone</title></circle>
+<circle cx="67.2" cy="319.8" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 1 clone</title></circle>
+<circle cx="86.4" cy="319.8" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 1 clone</title></circle>
+<circle cx="105.7" cy="319.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 2 clones</title></circle>
+<circle cx="124.9" cy="319.1" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 4 clones</title></circle>
+<circle cx="144.1" cy="319.1" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 4 clones</title></circle>
+<circle cx="163.3" cy="318.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 5 clones</title></circle>
+<circle cx="182.6" cy="318.7" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 6 clones</title></circle>
+<circle cx="201.8" cy="318.5" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 7 clones</title></circle>
+<circle cx="221.0" cy="318.5" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 7 clones</title></circle>
+<circle cx="240.2" cy="318.5" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 7 clones</title></circle>
+<circle cx="259.4" cy="318.3" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 8 clones</title></circle>
+<circle cx="278.7" cy="318.3" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 8 clones</title></circle>
+<circle cx="297.9" cy="317.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 10 clones</title></circle>
+<circle cx="317.1" cy="317.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 10 clones</title></circle>
+<circle cx="336.3" cy="317.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 11 clones</title></circle>
+<circle cx="355.6" cy="317.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 11 clones</title></circle>
+<circle cx="374.8" cy="317.4" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 12 clones</title></circle>
+<circle cx="394.0" cy="317.4" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 12 clones</title></circle>
+<circle cx="413.2" cy="316.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 16 clones</title></circle>
+<circle cx="432.4" cy="316.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 16 clones</title></circle>
+<circle cx="451.7" cy="316.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 16 clones</title></circle>
+<circle cx="470.9" cy="316.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 16 clones</title></circle>
+<circle cx="490.1" cy="315.7" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 20 clones</title></circle>
+<circle cx="509.3" cy="315.1" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 23 clones</title></circle>
+<circle cx="528.6" cy="314.9" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 24 clones</title></circle>
+<circle cx="547.8" cy="314.4" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 26 clones</title></circle>
+<circle cx="567.0" cy="303.7" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 76 clones</title></circle>
+<circle cx="586.2" cy="296.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 111 clones</title></circle>
+<circle cx="605.4" cy="296.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 111 clones</title></circle>
+<circle cx="624.7" cy="294.1" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 121 clones</title></circle>
+<circle cx="643.9" cy="293.2" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 125 clones</title></circle>
+<circle cx="663.1" cy="292.8" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 127 clones</title></circle>
+<circle cx="682.3" cy="292.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 128 clones</title></circle>
+<circle cx="701.6" cy="292.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 128 clones</title></circle>
+<circle cx="720.8" cy="292.6" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 128 clones</title></circle>
+<circle cx="740.0" cy="291.8" r="2.7" fill="#00fbe9" stroke="#0d1117" stroke-width="1"><title>2026-12-25: 132 clones</title></circle>
+<circle cx="740.0" cy="291.8" r="3.8" fill="#00fbe9" stroke="#0d1117" stroke-width="1.5"/>
+</g>
+<g aria-label="GravityHUD">
+<path d="M67.222,320.000 C73.630,320.000 80.037,320.000 86.444,320.000 C92.852,320.000 99.259,320.000 105.667,320.000 C112.074,320.000 118.481,320.000 124.889,320.000 C131.296,320.000 137.704,320.000 144.111,320.000 C150.519,320.000 156.926,320.000 163.333,320.000 C169.741,320.000 176.148,320.000 182.556,320.000 C188.963,320.000 195.370,320.000 201.778,320.000 C208.185,320.000 214.593,320.000 221.000,320.000 C227.407,320.000 233.815,320.000 240.222,320.000 C246.630,320.000 253.037,320.000 259.444,320.000 C265.852,320.000 272.259,300.014 278.667,298.600 C285.074,297.186 291.481,296.246 297.889,296.246 C304.296,296.246 310.704,296.246 317.111,296.246 C323.519,296.246 329.926,295.504 336.333,295.390 C342.741,295.276 349.148,295.271 355.556,295.176 C361.963,295.081 368.370,294.748 374.778,294.748 C381.185,294.748 387.593,294.748 394.000,294.748 C400.407,294.748 406.815,294.629 413.222,294.534 C419.630,294.439 426.037,294.106 432.444,294.106 C438.852,294.106 445.259,294.106 451.667,294.106 C458.074,294.106 464.481,293.892 470.889,293.892 C477.296,293.892 483.704,293.892 490.111,293.892 C496.519,293.892 502.926,293.892 509.333,293.892 C515.741,293.892 522.148,293.892 528.556,293.892 C534.963,293.892 541.370,293.892 547.778,293.892 C554.185,293.892 560.593,293.678 567.000,293.678 C573.407,293.678 579.815,293.678 586.222,293.678 C592.630,293.678 599.037,293.535 605.444,293.464 C611.852,293.393 618.259,293.250 624.667,293.250 C631.074,293.250 637.481,293.250 643.889,293.250 C650.296,293.250 656.704,292.822 663.111,292.822 C669.519,292.822 675.926,292.822 682.333,292.822 C688.741,292.822 695.148,292.489 701.556,292.394 C707.963,292.299 714.370,292.251 720.778,292.180 C727.185,292.109 733.593,292.037 740.000,291.966" fill="none" stroke="#d27313" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="67.2" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="86.4" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="105.7" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="124.9" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="144.1" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="163.3" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="182.6" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="201.8" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="221.0" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="240.2" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="259.4" cy="320.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="278.7" cy="298.6" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 100 clones</title></circle>
+<circle cx="297.9" cy="296.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 111 clones</title></circle>
+<circle cx="317.1" cy="296.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 111 clones</title></circle>
+<circle cx="336.3" cy="295.4" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 115 clones</title></circle>
+<circle cx="355.6" cy="295.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 116 clones</title></circle>
+<circle cx="374.8" cy="294.7" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 118 clones</title></circle>
+<circle cx="394.0" cy="294.7" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 118 clones</title></circle>
+<circle cx="413.2" cy="294.5" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 119 clones</title></circle>
+<circle cx="432.4" cy="294.1" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 121 clones</title></circle>
+<circle cx="451.7" cy="294.1" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 121 clones</title></circle>
+<circle cx="470.9" cy="293.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 122 clones</title></circle>
+<circle cx="490.1" cy="293.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 122 clones</title></circle>
+<circle cx="509.3" cy="293.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 122 clones</title></circle>
+<circle cx="528.6" cy="293.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 122 clones</title></circle>
+<circle cx="547.8" cy="293.9" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 122 clones</title></circle>
+<circle cx="567.0" cy="293.7" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 123 clones</title></circle>
+<circle cx="586.2" cy="293.7" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 123 clones</title></circle>
+<circle cx="605.4" cy="293.5" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 124 clones</title></circle>
+<circle cx="624.7" cy="293.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 125 clones</title></circle>
+<circle cx="643.9" cy="293.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 125 clones</title></circle>
+<circle cx="663.1" cy="292.8" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 127 clones</title></circle>
+<circle cx="682.3" cy="292.8" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 127 clones</title></circle>
+<circle cx="701.6" cy="292.4" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 129 clones</title></circle>
+<circle cx="720.8" cy="292.2" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 130 clones</title></circle>
+<circle cx="740.0" cy="292.0" r="2.7" fill="#d27313" stroke="#0d1117" stroke-width="1"><title>2026-12-25: 131 clones</title></circle>
+<circle cx="740.0" cy="292.0" r="3.8" fill="#d27313" stroke="#0d1117" stroke-width="1.5"/>
 </g>
 <g aria-label="CoProjNet_Tutorials">
-<path d="M67.771,320.000 C74.362,320.000 80.952,320.000 87.543,320.000 C94.133,320.000 100.724,320.000 107.314,320.000 C113.905,320.000 120.495,320.000 127.086,320.000 C133.676,320.000 140.267,320.000 146.857,320.000 C153.448,320.000 160.038,320.000 166.629,320.000 C173.219,320.000 179.810,320.000 186.400,320.000 C192.990,320.000 199.581,320.000 206.171,320.000 C212.762,320.000 219.352,320.000 225.943,320.000 C232.533,320.000 239.124,320.000 245.714,320.000 C252.305,320.000 258.895,320.000 265.486,320.000 C272.076,320.000 278.667,320.000 285.257,320.000 C291.848,320.000 298.438,320.000 305.029,320.000 C311.619,320.000 318.210,313.273 324.800,311.654 C331.390,310.035 337.981,309.782 344.571,308.230 C351.162,306.678 357.752,302.693 364.343,300.954 C370.933,299.215 377.524,296.888 384.114,296.888 C390.705,296.888 397.295,296.888 403.886,296.888 C410.476,296.888 417.067,296.888 423.657,296.888 C430.248,296.888 436.838,296.674 443.429,296.674 C450.019,296.674 456.610,296.674 463.200,296.674 C469.790,296.674 476.381,296.139 482.971,296.032 C489.562,295.925 496.152,295.818 502.743,295.818 C509.333,295.818 515.924,295.818 522.514,295.818 C529.105,295.818 535.695,295.818 542.286,295.818 C548.876,295.818 555.467,295.818 562.057,295.818 C568.648,295.818 575.238,295.818 581.829,295.818 C588.419,295.818 595.010,295.675 601.600,295.604 C608.190,295.533 614.781,295.461 621.371,295.390 C627.962,295.319 634.552,295.295 641.143,295.176 C647.733,295.057 654.324,294.310 660.914,294.106 C667.505,293.902 674.095,293.678 680.686,293.678 C687.276,293.678 693.867,293.678 700.457,293.678 C707.048,293.678 713.638,293.678 720.229,293.678 C726.819,293.678 733.410,293.678 740.000,293.678" fill="none" stroke="#b55bb5" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="67.8" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
-<circle cx="87.5" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
-<circle cx="107.3" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
-<circle cx="127.1" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
-<circle cx="146.9" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
-<circle cx="166.6" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
-<circle cx="186.4" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
-<circle cx="206.2" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
-<circle cx="225.9" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
-<circle cx="245.7" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
-<circle cx="265.5" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
-<circle cx="285.3" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 0 clones</title></circle>
-<circle cx="305.0" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 0 clones</title></circle>
-<circle cx="324.8" cy="311.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 39 clones</title></circle>
-<circle cx="344.6" cy="308.2" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 55 clones</title></circle>
-<circle cx="364.3" cy="301.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 89 clones</title></circle>
-<circle cx="384.1" cy="296.9" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 108 clones</title></circle>
-<circle cx="403.9" cy="296.9" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 108 clones</title></circle>
-<circle cx="423.7" cy="296.9" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 108 clones</title></circle>
-<circle cx="443.4" cy="296.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 109 clones</title></circle>
-<circle cx="463.2" cy="296.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 109 clones</title></circle>
-<circle cx="483.0" cy="296.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 112 clones</title></circle>
-<circle cx="502.7" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 113 clones</title></circle>
-<circle cx="522.5" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 113 clones</title></circle>
-<circle cx="542.3" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 113 clones</title></circle>
-<circle cx="562.1" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 113 clones</title></circle>
-<circle cx="581.8" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 113 clones</title></circle>
-<circle cx="601.6" cy="295.6" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 114 clones</title></circle>
-<circle cx="621.4" cy="295.4" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 115 clones</title></circle>
-<circle cx="641.1" cy="295.2" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 116 clones</title></circle>
-<circle cx="660.9" cy="294.1" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 121 clones</title></circle>
-<circle cx="680.7" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 123 clones</title></circle>
-<circle cx="700.5" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 123 clones</title></circle>
-<circle cx="720.2" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 123 clones</title></circle>
-<circle cx="740.0" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 123 clones</title></circle>
+<path d="M67.222,320.000 C73.630,320.000 80.037,320.000 86.444,320.000 C92.852,320.000 99.259,320.000 105.667,320.000 C112.074,320.000 118.481,320.000 124.889,320.000 C131.296,320.000 137.704,320.000 144.111,320.000 C150.519,320.000 156.926,320.000 163.333,320.000 C169.741,320.000 176.148,320.000 182.556,320.000 C188.963,320.000 195.370,320.000 201.778,320.000 C208.185,320.000 214.593,320.000 221.000,320.000 C227.407,320.000 233.815,320.000 240.222,320.000 C246.630,320.000 253.037,320.000 259.444,320.000 C265.852,320.000 272.259,320.000 278.667,320.000 C285.074,320.000 291.481,320.000 297.889,320.000 C304.296,320.000 310.704,313.273 317.111,311.654 C323.519,310.035 329.926,309.782 336.333,308.230 C342.741,306.678 349.148,302.693 355.556,300.954 C361.963,299.215 368.370,296.888 374.778,296.888 C381.185,296.888 387.593,296.888 394.000,296.888 C400.407,296.888 406.815,296.888 413.222,296.888 C419.630,296.888 426.037,296.674 432.444,296.674 C438.852,296.674 445.259,296.674 451.667,296.674 C458.074,296.674 464.481,296.139 470.889,296.032 C477.296,295.925 483.704,295.818 490.111,295.818 C496.519,295.818 502.926,295.818 509.333,295.818 C515.741,295.818 522.148,295.818 528.556,295.818 C534.963,295.818 541.370,295.818 547.778,295.818 C554.185,295.818 560.593,295.818 567.000,295.818 C573.407,295.818 579.815,295.675 586.222,295.604 C592.630,295.533 599.037,295.461 605.444,295.390 C611.852,295.319 618.259,295.295 624.667,295.176 C631.074,295.057 637.481,294.310 643.889,294.106 C650.296,293.902 656.704,293.678 663.111,293.678 C669.519,293.678 675.926,293.678 682.333,293.678 C688.741,293.678 695.148,293.678 701.556,293.678 C707.963,293.678 714.370,293.678 720.778,293.678 C727.185,293.678 733.593,293.678 740.000,293.678" fill="none" stroke="#b55bb5" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="67.2" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="86.4" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="105.7" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="124.9" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="144.1" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="163.3" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="182.6" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="201.8" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="221.0" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="240.2" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="259.4" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="278.7" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 0 clones</title></circle>
+<circle cx="297.9" cy="320.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 0 clones</title></circle>
+<circle cx="317.1" cy="311.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 39 clones</title></circle>
+<circle cx="336.3" cy="308.2" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 55 clones</title></circle>
+<circle cx="355.6" cy="301.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 89 clones</title></circle>
+<circle cx="374.8" cy="296.9" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 108 clones</title></circle>
+<circle cx="394.0" cy="296.9" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 108 clones</title></circle>
+<circle cx="413.2" cy="296.9" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 108 clones</title></circle>
+<circle cx="432.4" cy="296.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 109 clones</title></circle>
+<circle cx="451.7" cy="296.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 109 clones</title></circle>
+<circle cx="470.9" cy="296.0" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 112 clones</title></circle>
+<circle cx="490.1" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 113 clones</title></circle>
+<circle cx="509.3" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 113 clones</title></circle>
+<circle cx="528.6" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 113 clones</title></circle>
+<circle cx="547.8" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 113 clones</title></circle>
+<circle cx="567.0" cy="295.8" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 113 clones</title></circle>
+<circle cx="586.2" cy="295.6" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 114 clones</title></circle>
+<circle cx="605.4" cy="295.4" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 115 clones</title></circle>
+<circle cx="624.7" cy="295.2" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 116 clones</title></circle>
+<circle cx="643.9" cy="294.1" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 121 clones</title></circle>
+<circle cx="663.1" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 123 clones</title></circle>
+<circle cx="682.3" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 123 clones</title></circle>
+<circle cx="701.6" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 123 clones</title></circle>
+<circle cx="720.8" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 123 clones</title></circle>
+<circle cx="740.0" cy="293.7" r="2.7" fill="#b55bb5" stroke="#0d1117" stroke-width="1"><title>2026-12-25: 123 clones</title></circle>
 <circle cx="740.0" cy="293.7" r="3.8" fill="#b55bb5" stroke="#0d1117" stroke-width="1.5"/>
 </g>
 <g aria-label="CodexHUD">
-<path d="M67.771,320.000 C74.362,320.000 80.952,320.000 87.543,320.000 C94.133,320.000 100.724,320.000 107.314,320.000 C113.905,320.000 120.495,320.000 127.086,320.000 C133.676,320.000 140.267,320.000 146.857,320.000 C153.448,320.000 160.038,320.000 166.629,320.000 C173.219,320.000 179.810,320.000 186.400,320.000 C192.990,320.000 199.581,320.000 206.171,320.000 C212.762,320.000 219.352,320.000 225.943,320.000 C232.533,320.000 239.124,320.000 245.714,320.000 C252.305,320.000 258.895,320.000 265.486,320.000 C272.076,320.000 278.667,315.684 285.257,313.580 C291.848,311.476 298.438,309.693 305.029,307.374 C311.619,305.055 318.210,299.852 324.800,299.456 C331.390,299.060 337.981,298.985 344.571,298.814 C351.162,298.643 357.752,298.481 364.343,298.386 C370.933,298.291 377.524,298.172 384.114,298.172 C390.705,298.172 397.295,298.172 403.886,298.172 C410.476,298.172 417.067,298.053 423.657,297.958 C430.248,297.863 436.838,297.530 443.429,297.530 C450.019,297.530 456.610,297.530 463.200,297.530 C469.790,297.530 476.381,297.530 482.971,297.530 C489.562,297.530 496.152,297.316 502.743,297.316 C509.333,297.316 515.924,297.316 522.514,297.316 C529.105,297.316 535.695,297.316 542.286,297.316 C548.876,297.316 555.467,297.102 562.057,297.102 C568.648,297.102 575.238,297.102 581.829,297.102 C588.419,297.102 595.010,297.102 601.600,297.102 C608.190,297.102 614.781,296.959 621.371,296.888 C627.962,296.817 634.552,296.745 641.143,296.674 C647.733,296.603 654.324,296.555 660.914,296.460 C667.505,296.365 674.095,296.127 680.686,296.032 C687.276,295.937 693.867,295.818 700.457,295.818 C707.048,295.818 713.638,295.818 720.229,295.818 C726.819,295.818 733.410,295.818 740.000,295.818" fill="none" stroke="#9dbe72" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="67.8" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
-<circle cx="87.5" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
-<circle cx="107.3" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
-<circle cx="127.1" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
-<circle cx="146.9" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
-<circle cx="166.6" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
-<circle cx="186.4" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
-<circle cx="206.2" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
-<circle cx="225.9" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
-<circle cx="245.7" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
-<circle cx="265.5" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
-<circle cx="285.3" cy="313.6" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 30 clones</title></circle>
-<circle cx="305.0" cy="307.4" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 59 clones</title></circle>
-<circle cx="324.8" cy="299.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 96 clones</title></circle>
-<circle cx="344.6" cy="298.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 99 clones</title></circle>
-<circle cx="364.3" cy="298.4" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 101 clones</title></circle>
-<circle cx="384.1" cy="298.2" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 102 clones</title></circle>
-<circle cx="403.9" cy="298.2" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 102 clones</title></circle>
-<circle cx="423.7" cy="298.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 103 clones</title></circle>
-<circle cx="443.4" cy="297.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 105 clones</title></circle>
-<circle cx="463.2" cy="297.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 105 clones</title></circle>
-<circle cx="483.0" cy="297.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 105 clones</title></circle>
-<circle cx="502.7" cy="297.3" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 106 clones</title></circle>
-<circle cx="522.5" cy="297.3" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 106 clones</title></circle>
-<circle cx="542.3" cy="297.3" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 106 clones</title></circle>
-<circle cx="562.1" cy="297.1" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 107 clones</title></circle>
-<circle cx="581.8" cy="297.1" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 107 clones</title></circle>
-<circle cx="601.6" cy="297.1" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 107 clones</title></circle>
-<circle cx="621.4" cy="296.9" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 108 clones</title></circle>
-<circle cx="641.1" cy="296.7" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 109 clones</title></circle>
-<circle cx="660.9" cy="296.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 110 clones</title></circle>
-<circle cx="680.7" cy="296.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 112 clones</title></circle>
-<circle cx="700.5" cy="295.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 113 clones</title></circle>
-<circle cx="720.2" cy="295.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 113 clones</title></circle>
-<circle cx="740.0" cy="295.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 113 clones</title></circle>
+<path d="M67.222,320.000 C73.630,320.000 80.037,320.000 86.444,320.000 C92.852,320.000 99.259,320.000 105.667,320.000 C112.074,320.000 118.481,320.000 124.889,320.000 C131.296,320.000 137.704,320.000 144.111,320.000 C150.519,320.000 156.926,320.000 163.333,320.000 C169.741,320.000 176.148,320.000 182.556,320.000 C188.963,320.000 195.370,320.000 201.778,320.000 C208.185,320.000 214.593,320.000 221.000,320.000 C227.407,320.000 233.815,320.000 240.222,320.000 C246.630,320.000 253.037,320.000 259.444,320.000 C265.852,320.000 272.259,315.684 278.667,313.580 C285.074,311.476 291.481,309.693 297.889,307.374 C304.296,305.055 310.704,299.852 317.111,299.456 C323.519,299.060 329.926,298.985 336.333,298.814 C342.741,298.643 349.148,298.481 355.556,298.386 C361.963,298.291 368.370,298.172 374.778,298.172 C381.185,298.172 387.593,298.172 394.000,298.172 C400.407,298.172 406.815,298.053 413.222,297.958 C419.630,297.863 426.037,297.530 432.444,297.530 C438.852,297.530 445.259,297.530 451.667,297.530 C458.074,297.530 464.481,297.530 470.889,297.530 C477.296,297.530 483.704,297.316 490.111,297.316 C496.519,297.316 502.926,297.316 509.333,297.316 C515.741,297.316 522.148,297.316 528.556,297.316 C534.963,297.316 541.370,297.102 547.778,297.102 C554.185,297.102 560.593,297.102 567.000,297.102 C573.407,297.102 579.815,297.102 586.222,297.102 C592.630,297.102 599.037,296.959 605.444,296.888 C611.852,296.817 618.259,296.745 624.667,296.674 C631.074,296.603 637.481,296.555 643.889,296.460 C650.296,296.365 656.704,296.127 663.111,296.032 C669.519,295.937 675.926,295.818 682.333,295.818 C688.741,295.818 695.148,295.818 701.556,295.818 C707.963,295.818 714.370,295.818 720.778,295.818 C727.185,295.818 733.593,295.818 740.000,295.818" fill="none" stroke="#9dbe72" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="67.2" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-20: 0 clones</title></circle>
+<circle cx="86.4" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-21: 0 clones</title></circle>
+<circle cx="105.7" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-22: 0 clones</title></circle>
+<circle cx="124.9" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-23: 0 clones</title></circle>
+<circle cx="144.1" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-24: 0 clones</title></circle>
+<circle cx="163.3" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-25: 0 clones</title></circle>
+<circle cx="182.6" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-26: 0 clones</title></circle>
+<circle cx="201.8" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-27: 0 clones</title></circle>
+<circle cx="221.0" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-28: 0 clones</title></circle>
+<circle cx="240.2" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-29: 0 clones</title></circle>
+<circle cx="259.4" cy="320.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-11-30: 0 clones</title></circle>
+<circle cx="278.7" cy="313.6" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-01: 30 clones</title></circle>
+<circle cx="297.9" cy="307.4" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-02: 59 clones</title></circle>
+<circle cx="317.1" cy="299.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-03: 96 clones</title></circle>
+<circle cx="336.3" cy="298.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-04: 99 clones</title></circle>
+<circle cx="355.6" cy="298.4" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-05: 101 clones</title></circle>
+<circle cx="374.8" cy="298.2" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-06: 102 clones</title></circle>
+<circle cx="394.0" cy="298.2" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-07: 102 clones</title></circle>
+<circle cx="413.2" cy="298.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-08: 103 clones</title></circle>
+<circle cx="432.4" cy="297.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-09: 105 clones</title></circle>
+<circle cx="451.7" cy="297.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-10: 105 clones</title></circle>
+<circle cx="470.9" cy="297.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-11: 105 clones</title></circle>
+<circle cx="490.1" cy="297.3" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-12: 106 clones</title></circle>
+<circle cx="509.3" cy="297.3" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-13: 106 clones</title></circle>
+<circle cx="528.6" cy="297.3" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-14: 106 clones</title></circle>
+<circle cx="547.8" cy="297.1" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-15: 107 clones</title></circle>
+<circle cx="567.0" cy="297.1" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-16: 107 clones</title></circle>
+<circle cx="586.2" cy="297.1" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-17: 107 clones</title></circle>
+<circle cx="605.4" cy="296.9" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-18: 108 clones</title></circle>
+<circle cx="624.7" cy="296.7" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-19: 109 clones</title></circle>
+<circle cx="643.9" cy="296.5" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-20: 110 clones</title></circle>
+<circle cx="663.1" cy="296.0" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-21: 112 clones</title></circle>
+<circle cx="682.3" cy="295.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-22: 113 clones</title></circle>
+<circle cx="701.6" cy="295.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-23: 113 clones</title></circle>
+<circle cx="720.8" cy="295.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-24: 113 clones</title></circle>
+<circle cx="740.0" cy="295.8" r="2.7" fill="#9dbe72" stroke="#0d1117" stroke-width="1"><title>2026-12-25: 113 clones</title></circle>
 <circle cx="740.0" cy="295.8" r="3.8" fill="#9dbe72" stroke="#0d1117" stroke-width="1.5"/>
 </g>
 </svg>
