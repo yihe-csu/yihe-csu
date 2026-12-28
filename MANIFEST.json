@@ -30,7 +30,7 @@
     {
       "path": "README.md",
       "bytes": 16310,
-      "sha256": "c6e87fd57b6f7c6da5a5dfabb876ebec2844d11bee58eb2b9f22e71d326d119a"
+      "sha256": "8d29bd57a550f428210e25356b17f519f5254aa5f9abe1191a8a622d8f2fdd10"
     },
     {
       "path": "assets/analytics/clones-1-dark.svg",
@@ -104,13 +104,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 55517,
-      "sha256": "2fd5472ed702e04bad69d6c71ff8203fa6457d75debf59ef7b197c9fd442375b"
+      "bytes": 55700,
+      "sha256": "c47f09d54a95bc5d31f9892d2acf2260f244383d91c8b07a774d53e9d4c28cf7"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 55517,
-      "sha256": "83bc6a3770b4c906aa4d59a755b3fbaab0b7f3244fd96806631f420c5986a248"
+      "bytes": 55700,
+      "sha256": "fb2917ac624fa025a40e80bc32cc2f986be79aa1e7cc4a9afc5b226740f2a955"
     },
     {
       "path": "assets/badges/email-dark.svg",
@@ -239,8 +239,8 @@
     },
     {
       "path": "data/traffic_history.json",
-      "bytes": 167885,
-      "sha256": "a03f17a92b31e85e9e95a873007a96c39820dac96d9bb223ef59ee4939807c94"
+      "bytes": 168632,
+      "sha256": "9133cfb25476593fe87d709815f43c3b96fd38221620710309f0f5104078b03d"
     },
     {
       "path": "docs/analytics.md",
