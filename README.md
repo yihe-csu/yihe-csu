@@ -154,13 +154,13 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 
 | Repository | Clones | Views | Stars | Downloads |
 | --- | :--- | ---: | ---: | ---: |
-| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **1,086** | 26 | 1 | 0 |
-| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **391** | 11 | 1 | 0 |
-| [SAGE](https://github.com/yihe-csu/SAGE) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-3-dark.svg"><img src="./assets/analytics/clones-3-light.svg" width="48" height="4" alt=""></picture> **149** | 57 | 1 | 3 |
-| [stEDGE](https://github.com/yihe-csu/stEDGE) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **133** | 38 | 2 | 0 |
+| [yihe-csu](https://github.com/yihe-csu/yihe-csu) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-1-dark.svg"><img src="./assets/analytics/clones-1-light.svg" width="48" height="4" alt=""></picture> **1,135** | 26 | 1 | 0 |
+| [yihe-csu.github.io](https://github.com/yihe-csu/yihe-csu.github.io) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-2-dark.svg"><img src="./assets/analytics/clones-2-light.svg" width="48" height="4" alt=""></picture> **405** | 11 | 1 | 0 |
+| [SAGE](https://github.com/yihe-csu/SAGE) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-3-dark.svg"><img src="./assets/analytics/clones-3-light.svg" width="48" height="4" alt=""></picture> **150** | 57 | 1 | 3 |
+| [stEDGE](https://github.com/yihe-csu/stEDGE) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **139** | 46 | 2 | 0 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **132** | 43 | 1 | 2 |
 | [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-6-dark.svg"><img src="./assets/analytics/clones-6-light.svg" width="48" height="4" alt=""></picture> **123** | 52 | 1 | 0 |
-| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **117** | 17 | 1 | 2 |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **117** | 19 | 1 | 2 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
