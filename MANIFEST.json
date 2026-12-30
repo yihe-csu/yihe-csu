@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-29",
+  "snapshot_date": "2026-12-30",
   "local_review_directory_excluded": "_local/",
   "files": [
     {
@@ -30,7 +30,7 @@
     {
       "path": "README.md",
       "bytes": 16310,
-      "sha256": "6085316a9d057c33b335ee8ba7de809827f6af88650c7be571749f61598a5b67"
+      "sha256": "f2de002de6611b3ef7a92491f767d560411a9bc9c2aeeafd5a6fb3661f631212"
     },
     {
       "path": "assets/analytics/clones-1-dark.svg",
@@ -239,8 +239,8 @@
     },
     {
       "path": "data/traffic_history.json",
-      "bytes": 173225,
-      "sha256": "8fef854b27581d797e123ff6d93a9ef40331efd748ec332ce24f1f669be44732"
+      "bytes": 174577,
+      "sha256": "46cbebba294bc8428a88165eee5fe1e7ce68d858d0921b563f20a5224d679e0c"
     },
     {
       "path": "docs/analytics.md",
