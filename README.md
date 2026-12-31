@@ -80,7 +80,7 @@ Ph.D. student at **Central South University**. I develop interpretable computati
 | [**GravityHUD**](https://github.com/yihe-csu/GravityHUD) | AI developer tool | [`v1.3.0`](https://github.com/yihe-csu/GravityHUD/releases/tag/v1.3.0) | `2026-12-03` | 1 |
 | [**CodexHUD**](https://github.com/yihe-csu/CodexHUD) | AI developer tool | [`v1.1.1`](https://github.com/yihe-csu/CodexHUD/releases/tag/v1.1.1) | `2026-12-02` | 1 |
 
-<sub>Updated automatically via GitHub Actions · 2026-12-30 UTC</sub>
+<sub>Updated automatically via GitHub Actions · 2026-12-31 UTC</sub>
 <!-- ACTIVITY:END -->
 
 ### Publications and manuscripts
@@ -160,7 +160,7 @@ I welcome discussions on interpretable spatial transcriptomics, neuronal project
 | [stEDGE](https://github.com/yihe-csu/stEDGE) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-4-dark.svg"><img src="./assets/analytics/clones-4-light.svg" width="48" height="4" alt=""></picture> **139** | 46 | 2 | 0 |
 | [GravityHUD](https://github.com/yihe-csu/GravityHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-5-dark.svg"><img src="./assets/analytics/clones-5-light.svg" width="48" height="4" alt=""></picture> **132** | 43 | 1 | 2 |
 | [CoProjNet_Tutorials](https://github.com/yihe-csu/CoProjNet_Tutorials) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-6-dark.svg"><img src="./assets/analytics/clones-6-light.svg" width="48" height="4" alt=""></picture> **124** | 52 | 1 | 0 |
-| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **117** | 19 | 1 | 2 |
+| [CodexHUD](https://github.com/yihe-csu/CodexHUD) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/clones-7-dark.svg"><img src="./assets/analytics/clones-7-light.svg" width="48" height="4" alt=""></picture> **117** | 19 | 1 | 3 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/traffic-dark.svg">
