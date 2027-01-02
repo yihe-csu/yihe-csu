@@ -30,7 +30,7 @@
     {
       "path": "README.md",
       "bytes": 16310,
-      "sha256": "2042435121c408a3b6dca165dd24bfebb138c396a5b060872635261f4076347b"
+      "sha256": "211e79d5e0d243870bd3481d40d8c79e9edb6441aa1bdc265f401bd8769d397d"
     },
     {
       "path": "assets/analytics/clones-1-dark.svg",
@@ -45,12 +45,12 @@
     {
       "path": "assets/analytics/clones-2-dark.svg",
       "bytes": 299,
-      "sha256": "217e449ea8fa36c638c2dede26bb9d47e0906924d2e39663e4f197031f6d8267"
+      "sha256": "af132bf3238209cada3b7760f0a78192bf6c3ebcd015f2c9d6df56db9796973b"
     },
     {
       "path": "assets/analytics/clones-2-light.svg",
       "bytes": 299,
-      "sha256": "7d07335818def9ddff900fbd1513e4cd9445d128dc72a90126e65b5f6c480a7d"
+      "sha256": "580f7fb081d93b785756c87a279487781b1e9f8e33ea775f49316cfe2f402070"
     },
     {
       "path": "assets/analytics/clones-3-dark.svg",
@@ -75,12 +75,12 @@
     {
       "path": "assets/analytics/clones-5-dark.svg",
       "bytes": 298,
-      "sha256": "3d736145478b41705e72b7f80ad603c1566a270191f6b495dd7d0b3a27dc0ac7"
+      "sha256": "cbbd2a18543b78584a6a12e8174fbc4c3f7428e845122fb2071c11c27dd0f5c4"
     },
     {
       "path": "assets/analytics/clones-5-light.svg",
       "bytes": 298,
-      "sha256": "3a5bc0183730cccba98317e5a1891a52f7f2526d2fce961f350b05fbdbdbd9a0"
+      "sha256": "746051f82b2bff77a3a0e1e8696a0e7db79efd43b4e26f619cfeb8e5f4a35dc8"
     },
     {
       "path": "assets/analytics/clones-6-dark.svg",
@@ -104,13 +104,13 @@
     },
     {
       "path": "assets/analytics/traffic-dark.svg",
-      "bytes": 61044,
-      "sha256": "6051a3ed46b7eb9af59105ec5388756a2e82acff018f703e157491e6819a4d11"
+      "bytes": 61776,
+      "sha256": "063eb0e2fae2604ac53995178b182b194d87d7ca8099acebc49895070a55a56e"
     },
     {
       "path": "assets/analytics/traffic-light.svg",
-      "bytes": 61044,
-      "sha256": "06cac2f1c874355197f4fdc62838d0be79f049aede7018187ffd74b15ef8db23"
+      "bytes": 61776,
+      "sha256": "4397b726a4f1af9d04344c572aa105494ab474bb7cfb46e76e243f59f5dbe34e"
     },
     {
       "path": "assets/badges/email-dark.svg",
@@ -239,8 +239,8 @@
     },
     {
       "path": "data/traffic_history.json",
-      "bytes": 190093,
-      "sha256": "b590930ee12941005e2b426affe9e33aaf51d786fcfc7de0e0839973792720a4"
+      "bytes": 191587,
+      "sha256": "2081c8b50972cc7a0c5698a68eb52ea1fdbd3f364a06b18e764f8fc0dfaa69f2"
     },
     {
       "path": "docs/analytics.md",
